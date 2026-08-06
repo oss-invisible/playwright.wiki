@@ -51,7 +51,8 @@ find-and-replace. The concepts line up:
 The names shift from camelCase to snake_case in Python, and Playwright leans on
 locators and auto-waiting where Puppeteer leans on explicit waits, but the operation
 you were performing has a direct equivalent. Nothing about the task changes. What
-changes is that Playwright can target Firefox as a first-class engine, not an
+changes is that Playwright can target
+[Firefox as a first-class engine](https://playwright.dev/python/docs/browsers), not an
 experimental one, which is the door the rest of this page walks through. For the
 broader engine comparison see
 [Firefox versus Chromium for anti-detect work](firefox-vs-chromium-antidetect).

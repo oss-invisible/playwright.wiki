@@ -1,4 +1,4 @@
-# Resume an interrupted scrape with Playwright
+# How to resume an interrupted scrape with Playwright
 
 To resume an interrupted Playwright scrape, write a small durable checkpoint after each
 unit of work, then on restart skip the work already done, re-validate the boundary item,
