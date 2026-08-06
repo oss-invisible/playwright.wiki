@@ -41,9 +41,10 @@ caught. It sits in the same family as the other small, OS-backed surfaces covere
 
 ## Why an empty array is the correct answer
 
-The instinct when hardening a browser is to make every surface look busy and populated.
-For the Gamepad API that instinct is wrong, and acting on it is more detectable than
-doing nothing.
+An empty array is the correct answer: it is what a real, unmodified Firefox returns
+whenever no controller is reporting input. The instinct when hardening a browser is
+instead to make every surface look busy and populated; for the Gamepad API that instinct
+is wrong, and acting on it is more detectable than doing nothing.
 
 A real person driving a real Firefox, with no controller in use, produces an empty
 result from `getGamepads()`. That is the overwhelmingly common case: most desktop
