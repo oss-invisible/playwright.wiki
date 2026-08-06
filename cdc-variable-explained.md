@@ -1,9 +1,13 @@
 # The ChromeDriver `cdc_` variable, and why renaming it fails
 
+**The `cdc_` variable is a property that ChromeDriver injects into every page it
+controls, and its presence is a one-line test for Selenium automation. Renaming the
+string in the binary hides it from a check that greps for the exact prefix, but not
+from one that looks for the pattern, because the properties are still on the page.**
+
 If you have automated Chrome with Selenium and been detected, you have probably met
-the `cdc_` variable: a property ChromeDriver leaves on the document, whose presence
-is a one-line test for automation. This is what it is, why renaming it in the binary
-does not remove it, and what that generalises to.
+this variable. This is what it is, why renaming it in the binary does not remove it,
+and what that generalises to.
 
 The check looks like this:
 
@@ -38,9 +42,9 @@ in order to function.
 
 ## Why the usual fix is a rename
 
-The well-known remedy, and what `undetected-chromedriver` does, is to patch the
-binary and replace that literal with a different random-looking string of the same
-length. Same length matters: it is an in-place patch of a compiled file, so the
+The well-known remedy, and what [`undetected-chromedriver`](vs-undetected-chromedriver)
+does, is to patch the binary and replace that literal with a different random-looking
+string of the same length. Same length matters: it is an in-place patch of a compiled file, so the
 replacement has to fit.
 
 That works against the check at the top of this page, because the check greps for

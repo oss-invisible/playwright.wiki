@@ -40,6 +40,14 @@ network layer, which is compiled C++ and does not read the JavaScript you inject
 the request that fetched the page carried whatever the underlying browser's real
 preference was, while the property in the page now claims something else.
 
+The split lines up field by field like this:
+
+| Surface | Real browser | Injection-only spoof |
+|---|---|---|
+| `Accept-Language` header | formatted from the language preference | unchanged real value (sent by the network layer) |
+| `navigator.languages` | parsed from the same preference | overridden in the page |
+| Do the two agree? | yes, one shared source | no, they diverge |
+
 A detector does not need to be clever to catch this. It reads the `Accept-Language` it
 received on the request, reads `navigator.languages` from a script it served, and
 compares the two strings. When the header says one language set and the property says
@@ -186,10 +194,16 @@ slightly unusual.
 
 - Firefox's `intl.accept_languages` preference, which is the single value both the request
   header and the `navigator.languages` array are formatted from.
+- [MDN: `Navigator.languages`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/languages)
+  and [MDN: `navigator.language`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/language),
+  the page-facing properties an injection redefines.
+- [MDN: the `Accept-Language` request header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Accept-Language),
+  including the quality (`q`) values a browser attaches, sent by the network stack before any page script runs.
 - This project's own realness gates, which compare request headers against in-page
   properties field by field rather than reading either in isolation.
 
 **See also:** [when the timezone does not match the proxy](timezone-proxy-mismatch),
+[when the TLS fingerprint and the user agent disagree](tls-fingerprint-user-agent-mismatch),
 [the checklist for being detected on one site](playwright-detected-as-bot), and
 [how to test whether your browser is detected](how-to-test-bot-detection).
 

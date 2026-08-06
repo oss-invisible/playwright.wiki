@@ -1,5 +1,11 @@
 # How to scrape car listings with Playwright
 
+To scrape car listings with Playwright, drive the faceted filter sidebar with real inputs,
+wait on the results XHR keyed to each filter state and read the typed JSON it returns,
+follow the listing ids to each detail page for the VIN and specs, and dedupe on the VIN
+because overlapping filters return the same car many times. The rest of this page is how
+each of those steps works.
+
 A car marketplace does not look like a list of pages you can walk. It looks like a
 faceted filter sidebar: make, model and year checkboxes, plus mileage and price as range
 sliders. Change any of them and the results grid updates in place, over an XHR, with no

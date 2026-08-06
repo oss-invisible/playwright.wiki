@@ -1,5 +1,10 @@
 # AI browser agents and stealth: what fits and what does not
 
+Most AI browser agents cannot run a stealth Firefox, because they speak the Chrome
+DevTools Protocol (CDP) and Firefox does not answer it. The few built on Playwright can
+select Firefox in principle, but rarely expose a custom binary. And on a server the engine
+is usually not what gets the agent blocked in the first place.
+
 If your agent works on your laptop and gets challenge pages on a server, there are two
 separate questions and they get answered as one. The first is whether you can swap the
 browser underneath. The second is whether swapping it would fix your problem.
@@ -31,8 +36,9 @@ choice, since CDP gives fine-grained control that agent loops want, and it is al
 
 ## What each project actually exposes
 
-Read from each repository, 2026-07-27 and 2026-07-28. Star counts are from the same
-check.
+Only two of these five projects expose a custom-binary option, and both expect a Chromium
+build. The table below is read from each repository on 2026-07-27 and 2026-07-28, with
+star counts from the same check.
 
 | Project | Stars | Family | Custom binary | Firefox |
 |---|---|---|---|---|
@@ -85,10 +91,10 @@ that is a coherent product decision rather than an oversight.
 
 ## What applies regardless of the engine
 
-Here is the part that matters more than any of the above, because it is true for every
-row in that table.
-
-On a server, all of these are true at once and none of them is about automation:
+Swapping the browser engine changes none of the tells a server leaks, and those tells
+matter more than the binary question because they are true for every tool, CDP or
+Playwright. On a server, all of these are true at once and none of them is about
+automation:
 
 - **No GPU**, so WebGL reports a software renderer.
   [What those strings give away](webgl-renderer-strings).
@@ -111,10 +117,9 @@ difference is, and it is the same for a CDP tool and a Playwright tool.
 
 ## The signal that is specific to agents
 
-Separate from everything above, and not fixed by any fingerprint work.
-
-An agent thinks between actions: it reads the page, calls a model, waits, then acts. The
-resulting rhythm has a shape no person produces.
+One signal no fingerprint work touches is the rhythm of the agent loop itself. An agent
+thinks between actions: it reads the page, calls a model, waits, then acts. The resulting
+rhythm has a shape no person produces.
 
 - Long pauses clustered around **model latency** rather than around reading speed.
 - **No movement during the pause.** A person drifts, scrolls slightly, hovers. An agent's
@@ -155,7 +160,7 @@ drive it, the working combination today is MCP rather than CDP.
 
 Microsoft's `playwright-mcp` accepts a browser and an executable path and speaks MCP, so
 any agent framework that talks MCP can drive a patched Firefox through it.
-[That integration is written up here](integrations/playwright-mcp.md).
+[That integration is written up here](playwright-mcp).
 
 The trade is explicit: you give up the agent loop of whichever framework you were using
 and get an engine-level fingerprint. Whether that is worth it depends on which of the two
@@ -196,7 +201,7 @@ Playwright MCP server, which takes a browser and an executable path.
 
 **See also:** [browser-use in detail](browser-use-detection),
 [crawl4ai in detail](crawl4ai-stealth-custom-browser),
-[Playwright MCP](integrations/playwright-mcp.md), and
+[Playwright MCP](playwright-mcp), and
 [the checklist for being detected on one site](playwright-detected-as-bot).
 
 ## Sources

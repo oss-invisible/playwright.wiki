@@ -1,5 +1,11 @@
 # How to capture XHR and API responses in Playwright
 
+To capture XHR and API responses in Playwright, attach `page.on("response", handler)`
+to read every response, use `page.expect_response(predicate)` to wait for one specific
+call, or `page.route()` to inspect a request before it is sent. All three are the stock
+Playwright API, running on the real `Browser` object `invisible_playwright` returns
+unchanged. Read the JSON the page already fetched instead of parsing the rendered HTML.
+
 Most pages you want to scrape already have the data in a clean form: a background XHR
 or fetch call returns JSON, and the DOM you are parsing is just that JSON rendered into
 HTML by JavaScript. Parsing the HTML back into structured data is doing the browser's
@@ -126,7 +132,8 @@ with InvisiblePlaywright(seed=42) as browser:
 ```
 
 The predicate is a plain function, so you can match on the URL, the status, the method,
-or anything on the response object. This is the pattern for paginated endpoints too:
+or anything on the response object. This is the pattern for
+[scraping paginated endpoints](how-to-scrape-paginated-pages-playwright) too:
 click "next", wait for the next page's response, read its cursor, repeat, all without
 touching a single rendered row.
 

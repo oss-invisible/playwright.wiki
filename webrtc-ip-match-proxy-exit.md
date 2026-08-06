@@ -1,5 +1,10 @@
 # WebRTC IP that matches the proxy exit, by design
 
+WebRTC is kept matching the proxy exit by discovering the exit address once, then
+swapping it into the real server-reflexive (`srflx`) candidate in place while preserving
+the actual NAT port. HTTP and WebRTC then report the same public address, and the
+candidate still reads as a genuine router mapping rather than a fabricated one.
+
 A browser behind a proxy has two ways to say where it is. The HTTP request exits
 through the proxy, so the visible address is the proxy's. WebRTC asks a separate
 question over a separate path, and if nobody has arranged otherwise it answers with

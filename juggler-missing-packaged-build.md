@@ -1,4 +1,4 @@
-# Firefox launches fine standalone but Playwright can't drive it: a packaging gap
+# Firefox launches but Playwright can't drive it: packaging gap
 
 A Firefox build that launches, renders a page, and takes a screenshot from the command
 line looks like a working build. Handing that same binary to Playwright can still fail

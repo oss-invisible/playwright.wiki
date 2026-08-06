@@ -62,8 +62,9 @@ the same thing that makes
 
 ## The stored permission that disables WebRTC address protection
 
-This one deserves its own section because it is invisible, permanent, and it undoes work
-you did somewhere else entirely.
+A stored camera or microphone permission switches off Firefox's WebRTC address
+protections for that origin. It gets its own section because it is invisible, permanent,
+and it undoes work you did somewhere else entirely.
 
 Firefox conditions two separate WebRTC privacy behaviours on whether the page has camera
 or microphone access:
@@ -162,7 +163,9 @@ with a past is worth keeping,
 [browser extensions are a fingerprint surface](browser-extension-fingerprint), since a
 profile is how you install one, and
 [why automating the login form is riskier than reusing a session](automating-login-vs-session-reuse),
-for the `storageState` half of this same identity question.
+for the `storageState` half of this same identity question, and
+[whether you can point Playwright at your real browser profile](can-i-use-my-real-browser-profile-playwright),
+which is the one profile you should never reuse.
 
 ## Sources
 

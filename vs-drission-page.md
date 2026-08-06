@@ -1,5 +1,13 @@
 # invisible_playwright vs DrissionPage
 
+invisible_playwright and DrissionPage solve two different problems. DrissionPage fuses a
+fast HTTP session mode with a CDP-driven Chromium browser mode in one object;
+invisible_playwright is a single patched-Firefox engine driven by stock Playwright. Against
+a strict detection check the difference decides the outcome: DrissionPage's two modes each
+fail a different half of the check, while one real-browser engine presents a single
+consistent identity all the way down. Pick DrissionPage for speed where nobody inspects the
+connection, invisible_playwright when the connection and the fingerprint are read together.
+
 DrissionPage is a well-liked Python automation library, around 12.3k stars and actively
 maintained (its repository was last pushed on 2026-07-22 as of this writing). Its
 signature idea is genuinely clever and worth understanding on its own terms: a single
@@ -130,8 +138,8 @@ with sf as browser:
     page.goto("https://example.com")
 ```
 
-Async is the same shape, for the concurrency DrissionPage's session mode is usually
-reached for:
+Async is the same shape, for the
+[concurrency DrissionPage's session mode is usually reached for](run-invisible-playwright-concurrently-asyncio):
 
 ```python
 from invisible_playwright.async_api import InvisiblePlaywright
@@ -143,8 +151,10 @@ async with InvisiblePlaywright(seed=42) as browser:
 
 You lose the raw-HTTP speed path. That is a real cost, and if your workload is
 high-volume scraping of pages that never inspect the connection, DrissionPage's session
-mode is faster and you should use it. What you gain is that there is only ever one story
-to tell, and it is a true one.
+mode is faster and you should use it. If you want both, you can
+[pair invisible_playwright with a raw HTTP client for the fast paths](combine-invisible-playwright-with-httpx-for-speed)
+and keep the browser only for the pages that read the connection. What you gain is that
+there is only ever one story to tell, and it is a true one.
 
 The honest caveat, the same one this whole site repeats: a consistent real browser is not
 a magic pass. The IP still matters, behaviour still matters, and a datacenter address on a
@@ -209,6 +219,4 @@ for working a real block in the right order.
 *Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The dual-mode split is not a
 knock on DrissionPage; it is what happens when one object carries two identities.*
-</content>
-</invoke>
 

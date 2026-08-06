@@ -1,5 +1,10 @@
 # Canvas fingerprint changes every run: use a seed
 
+A canvas fingerprint that changes on every Playwright run is not a leak or a bug. Without
+a seed, each session is handed a fresh, self-consistent device, so the canvas, WebGL and
+audio readbacks are recomputed at every launch. Pass a fixed seed and all three come back
+byte-identical, run to run. That single argument is the whole fix.
+
 You open a fingerprinting page twice from the same automation, and the canvas hash
 is different each time. The WebGL hash moves too, and so does the audio one. Nothing
 in your code changed between the two runs, and yet the machine looks like a different
@@ -208,8 +213,8 @@ durable identity.
   are computed as a pure function of a hardware seed derived from the session seed.
 - The release consistency gate, which relaunches a fixed seed and requires an
   identical visitor ID from run to run, and fails the build otherwise.
-- The quickstart and configuration pages in this documentation set for the seed
-  argument and the API it belongs to.
+- The [quickstart](quickstart) and [configuration](configuration) pages in this
+  documentation set for the seed argument and the API it belongs to.
 
 **See also:** [how to test whether your browser is detected](how-to-test-bot-detection)
 for the assert-the-right-value method, and

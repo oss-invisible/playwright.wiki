@@ -1,14 +1,20 @@
 # Why content_frame() returns None for a cross-origin iframe
 
-A specific cluster of symptoms, all on the same page, all against the same
-cross-origin iframe: `element_handle.content_frame()` returns `None`.
-`frame.evaluate()` throws a permission error naming a cross-origin object.
-`frame_locator(...).click()` times out, and passing `force=True` changes nothing.
-Disabling JavaScript works around it and defeats the point of automating the page at
-all.
+`content_frame()` returns `None` for a cross-origin iframe when Firefox's
+site-isolation feature puts that iframe in a separate OS process: the automation
+driver's frame tree holds only an empty placeholder for it, so there is no real frame
+reference to hand back. It is not a permissions bug, and the same single cause is why
+`frame.evaluate()` throws and `frame_locator` times out on the same iframe.
+
+That cluster of symptoms all lands on the same page, all against the same cross-origin
+iframe: `element_handle.content_frame()` returns `None`, `frame.evaluate()` throws a
+permission error naming a cross-origin object, and `frame_locator(...).click()` times
+out with `force=True` changing nothing. Disabling JavaScript works around it and
+defeats the point of automating the page at all.
 
 These read like three unrelated bugs. They are one bug, and it isn't a permissions
-problem.
+problem. If the iframe you are after is same-origin instead, none of this applies and
+[scraping it is a short job with `frame_locator`](how-to-scrape-iframe-content-playwright).
 
 ## What's actually different about that iframe
 
@@ -23,9 +29,11 @@ automation driver that assumed it could reach into every frame from one process.
 
 ## Why the driver's own frame tracking breaks
 
-Playwright drives Firefox through Juggler, an internal automation protocol, which
-keeps a tree of every frame on the page so `page.frames`, `content_frame()` and
-friends can find them. That tree is built and maintained from the parent process.
+The frame tracking breaks because it is built from a single process while the iframe
+lives in another. Playwright drives Firefox through
+[Juggler, an internal automation protocol](playwright-protocol-drift), which keeps
+a tree of every frame on the page so `page.frames`, `content_frame()` and friends can
+find them. That tree is built and maintained from the parent process.
 
 When the iframe's browsing context lives in a different, isolated process, the
 parent-side frame tree registers a placeholder for it instead of the real thing: no

@@ -1,5 +1,12 @@
 # What bot.sannysoft.com actually checks, row by row
 
+bot.sannysoft.com runs three groups of checks: a legacy pass/fail table of automation
+flags, an unscored dump of `navigator` and `screen` properties, and a set of canvas
+tests that quietly run twice, once in the page and once inside an iframe, then compare
+the results. Passing the table proves only that you are not an unmodified headless
+browser from around 2018; the canvas consistency check and the property dump are the
+parts that still decide anything in 2026.
+
 Everyone in browser automation ends up on this page, and most people read the colour
 of the rows instead of what they mean. Here is what each group tests, which ones are
 still meaningful in 2026, and the one nobody looks at that is the most interesting.
@@ -61,8 +68,11 @@ values that cannot both be true.
 
 ## Group three: canvas, and the part worth the page
 
-The element ids give this away: `canvas1`, `canvas2`, `canvas3`, `canvas4`,
-`canvas5`, and crucially **`canvas3-iframe`, `canvas4-iframe`, `canvas5-iframe`**.
+The canvas section is the most revealing test on the page, and it is not a
+fingerprint test at all: it checks whether your canvas gives the same answer in two
+different execution contexts. The element ids give this away: `canvas1`, `canvas2`,
+`canvas3`, `canvas4`, `canvas5`, and crucially **`canvas3-iframe`, `canvas4-iframe`,
+`canvas5-iframe`**.
 
 Three of the canvas tests are run twice: once in the page, once inside an iframe, and
 the results compared.
@@ -145,6 +155,11 @@ All green is not the target; matching is.
 
 **What does it not check?** Behaviour, the network layer, the TLS handshake, and
 whether your hardware is plausible. All of those decide more than this table does.
+
+**See also:** [how detectors decide you are a bot](how-do-websites-detect-bots),
+[what the WebGL vendor and renderer strings give away](webgl-renderer-strings),
+[why identical WebGL parameters are their own tell](webgl-parameters-are-identical),
+and [how to test your own setup against bot detection](how-to-test-bot-detection).
 
 ---
 

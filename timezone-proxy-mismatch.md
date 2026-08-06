@@ -10,7 +10,8 @@ correctly leaves the others answering the old question.
 
 ## Everything that has to agree
 
-Run this on any page and read all of it, not the first line:
+A timezone match check reads nine values, not one, and it flags you when any two of
+them disagree. Run this on any page and read all of it, not the first line:
 
 ```js
 Intl.DateTimeFormat().resolvedOptions().timeZone   // "America/New_York"
@@ -45,8 +46,9 @@ The combinations that get caught most often:
 
 ## Why the environment variable does not work
 
-A common suggestion is to set `TZ` before launching the browser. It is worth knowing
-precisely when that fails.
+Setting the `TZ` environment variable before launch does not reliably fix this in Firefox
+on Windows, because Firefox only honours `TZ` in POSIX form there, not the IANA identifier
+you actually want. It is worth knowing precisely when that fails.
 
 On Windows, Firefox ignores `TZ` unless it is in **POSIX** form, like `EST5EDT`. The
 IANA identifier you actually want, `America/New_York`, is not recognised there. So the

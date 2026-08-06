@@ -1,5 +1,11 @@
 # How to handle popups and modals in Playwright
 
+Handling popups in Playwright means matching one of three mechanisms to what the page is
+actually doing: an in-page modal is DOM you locate and click, a native dialog (`alert`,
+`confirm`, `prompt`, `beforeunload`) is caught with `page.on("dialog")`, and a real popup
+tab is caught with `context.expect_page()` before the click that opens it. Pick the wrong
+one and you get a hang, a swallowed dialog, or a `Page` you never receive.
+
 The word "popup" covers three completely different things, and the reason people get
 stuck is that they reach for one mechanism when the page is doing another. An overlay
 `div` is not a native dialog, and a native dialog is not a new browser tab. Each has its

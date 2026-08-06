@@ -10,7 +10,11 @@ about swapping in a different engine.
 
 ## What browser-use gives you to change
 
-Read from `browser_use/browser/profile.py`, which is the configuration surface:
+browser-use's `BrowserProfile` lets you change six things: which browser binary
+launches, its channel, a persistent profile directory, proxy, headless mode, and extra
+command-line arguments. Everything else about the browser and the machine it runs on is
+out of its reach. These fields are read from `browser_use/browser/profile.py`, the
+configuration surface:
 
 | Field | What it does |
 |---|---|
@@ -31,9 +35,9 @@ executable, deriving the Chrome user-data directory from it, enumerating Chrome 
 The channel type is a Chromium channel.
 
 The practical use of that field is pointing at your **real installed Chrome** rather
-than the bundled Chromium. Those are not the same browser: the codec set differs, the
-branding differs, and a real Chrome install is a far more common thing to be than a
-bundled test build.
+than the bundled Chromium. [Those are not the same browser](chromium-is-not-chrome):
+the codec set differs, the branding differs, and a real Chrome install is a far more
+common thing to be than a bundled test build.
 
 ### user_data_dir, which is underused
 
@@ -74,10 +78,14 @@ order.
 
 ## The tell that is specific to agent-driven sessions
 
-Here is the part that does not apply to ordinary scraping and does apply to browser-use.
+The tell specific to agent-driven sessions is timing, not fingerprint: an agent pauses to
+think between actions, and those pauses cluster around model latency in a shape that human
+reading never produces. This part does not apply to ordinary scraping and does apply to
+browser-use.
 
 An agent thinks between actions. It reads the page, calls a model, waits for a response,
-then acts. That produces an interaction rhythm with a very particular shape:
+then acts. That produces
+[an interaction rhythm with a very particular shape](ai-agent-timing-signal):
 
 - **Long, similar pauses before each action**, clustered around model latency rather than
   around reading speed.
@@ -107,7 +115,7 @@ If you specifically want an engine whose fingerprint is set in its own source, t
 that works for agents is a different driver. Microsoft's `playwright-mcp` accepts a
 browser and an executable path and speaks MCP, so an agent framework that talks MCP can
 drive a patched Firefox through it.
-[That integration is written up here](integrations/playwright-mcp.md).
+[That integration is written up here](playwright-mcp).
 
 That is a genuine trade: you give up browser-use's agent loop and get an engine-level
 fingerprint. Which one matters depends on whether your blocks are arriving because of the
@@ -152,7 +160,7 @@ announcing a datacenter through its GPU and fonts, the address was not the probl
 **See also:** [the checklist for being detected on one site](playwright-detected-as-bot),
 which is the order to work in,
 [Playwright in Docker](playwright-docker-detection), for the server case, and
-[Playwright MCP](integrations/playwright-mcp.md), for the agent route that does accept a
+[Playwright MCP](playwright-mcp), for the agent route that does accept a
 different engine.
 
 ## Sources

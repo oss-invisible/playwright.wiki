@@ -185,14 +185,16 @@ characters.
 
 ## Sources
 
-- Playwright's own `Locator.press_sequentially` / `Locator.type` and
-  `Page.expect_response` documentation, read for the per-character `delay` semantics
-  and the response-capture pattern.
+- Playwright's official API reference for
+  [`Locator.press_sequentially` / `Locator.type`](https://playwright.dev/python/docs/api/class-locator)
+  and [`Page.expect_response`](https://playwright.dev/python/docs/api/class-page), read for
+  the per-character `delay` semantics and the response-capture pattern.
 - This project's behavioural notes on typing cadence and trusted input events, and the
   measured failure mode of a zero-delay burst repeated across a long lookup run.
 
 **See also:** [capture XHR and API responses with Playwright](how-to-capture-xhr-api-responses-playwright),
 [why trusted input events matter for clicks and keys](playwright-clicks-istrusted),
+[scrape a date picker or calendar, another event-driven widget](how-to-scrape-date-picker-calendar-playwright),
 and [the checklist for being detected on one site](playwright-detected-as-bot).
 
 ---

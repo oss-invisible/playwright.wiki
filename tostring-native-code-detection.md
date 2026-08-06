@@ -7,6 +7,10 @@ one check.
 
 ## The check
 
+Sites detect a patched property by calling `toString()` on its getter: a native getter
+prints `[native code]`, a JavaScript replacement prints the source you wrote. That is the
+entire check, and it is one string comparison.
+
 ```js
 Object.getOwnPropertyDescriptor(Navigator.prototype, 'webdriver').get.toString();
 // real:  "function get webdriver() { [native code] }"

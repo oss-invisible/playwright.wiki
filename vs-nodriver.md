@@ -1,5 +1,10 @@
 # invisible_playwright vs nodriver and undetected-chromedriver
 
+nodriver and undetected-chromedriver are Chrome-only automation tools with their
+own API, not Playwright forks, and neither claims to hide your IP or change your
+browser fingerprint. Choosing between them and a Playwright-based stealth setup is
+really one decision: whether you are willing to leave the Playwright ecosystem at all.
+
 These two are one lineage, not two separate comparisons. `undetected-chromedriver` patched
 Selenium's chromedriver binary to stop Chrome announcing itself as automated.
 `nodriver`, from the same author, is its successor: it removes the chromedriver binary

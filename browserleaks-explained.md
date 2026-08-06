@@ -16,7 +16,7 @@ and how to read the tool for the failure it will not point at.
 
 ## A raw-value inspector, not a scorer
 
-The distinction that makes BrowserLeaks useful, and the one people miss.
+BrowserLeaks reads each browser surface and prints its raw value; it does not judge whether the values are coherent. It shows the canvas hash, the WebGL block, the font list and how rare each is in its sample, but it never cross-checks one surface against another and never hands you a trust score. That is the distinction that makes it useful, and the one people miss.
 
 [CreepJS asks whether you are lying](creepjs-explained): it takes a clean copy of the
 built-ins, walks descriptors and prototypes, and cross-checks every surface against

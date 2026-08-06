@@ -13,7 +13,7 @@ the thing it describes, and several of them record something we got wrong first.
   agents, the detectors themselves explained from source, and testing.
 - **[Comparisons](comparisons)** - against Camoufox, Patchright, nodriver and
   playwright-stealth, and the case for Firefox over Chromium generally.
-- **[Integrations](integrations/)** - running this inside Scrapy, Crawlee, Robot
+- **[Integrations](integrations)** - running this inside Scrapy, Crawlee, Robot
   Framework, CodeceptJS, test runners and Playwright MCP, including which frameworks
   it does not fit and why.
 

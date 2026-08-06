@@ -49,6 +49,17 @@ answer instantly.
 
 ## The three states a leak site collapses into one
 
+Three candidate states, plus a suppressed section that gathers nothing, all round to
+the same one-word leak-site badge. The table below is how each reads in the candidate
+list; the lines underneath show the exact shape of each one.
+
+| State | Candidate line | Leak-site badge | Verdict |
+|---|---|---|---|
+| Leak | `typ host` with a raw `192.168.x.x` LAN address | "Local IP" / red warning | Real leak, worse than stock |
+| Correct host | `typ host` with a `<uuid>.local` name | "No Leak", local IP shown as "-" | Shipped, correct |
+| Correct srflx | `typ srflx` with your proxy egress address | contributes to "No Leak" | Correct exit |
+| Suppressed | nothing gathered at all | "No Leak" | Detectable tell, a FAIL |
+
 Here is what each state looks like as a candidate line, so you can recognise it on
 sight in the table.
 

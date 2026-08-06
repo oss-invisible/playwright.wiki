@@ -15,6 +15,8 @@ and whether it draws the right city.
 
 ## How map-based results actually load
 
+A map-based results list loads as three synced but separate layers, all repainted from one
+bounds-keyed request each time the view moves: the map tiles, the pins, and the DOM list.
 Three moving parts, synced but separate:
 
 - **The map tiles** are drawn on a WebGL canvas. The browser asks the GPU to rasterise

@@ -245,8 +245,9 @@ scraping link text from the page.
   through the proxy by default, documented in [Configuration](configuration).
 
 **See also:** [Playwright SOCKS5 proxy with authentication](playwright-socks5-proxy-authentication)
-for the DNS-through-proxy details, and [Configuration](configuration) for the
-proxy dict and timezone handling every session shares.
+for the DNS-through-proxy details, [how to upload files with Playwright](how-to-upload-files-playwright)
+for the reverse operation, and [Configuration](configuration) for the proxy dict
+and timezone handling every session shares.
 
 ---
 

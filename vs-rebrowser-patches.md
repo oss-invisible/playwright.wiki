@@ -1,4 +1,11 @@
-# invisible_playwright vs rebrowser-patches: the same CDP fix, arrived at twice
+# invisible_playwright vs rebrowser-patches: the same CDP fix
+
+**invisible_playwright and rebrowser-patches do not compete; they work at
+different layers.** rebrowser-patches fixes a Chromium CDP leak (`Runtime.enable`)
+inside Puppeteer and Playwright's own source, while invisible_playwright patches
+Firefox itself at the C++ level. rebrowser-patches does not support Firefox and
+does not claim to touch fonts, GPU, canvas or audio, so the two solve different
+problems rather than the same one differently.
 
 Like the [Patchright comparison](vs-patchright), this one is between tools at
 different layers rather than direct competitors. What makes rebrowser-patches worth
@@ -38,7 +45,7 @@ specific leak than it does about either project copying the other.
 
 ## Why this doesn't compete with an engine-level project
 
-Every patch above operates on the CDP session between the driver and a
+Every rebrowser-patches fix operates on the CDP session between the driver and a
 Chromium-family browser. Firefox has no CDP domains to patch in the first place -
 [it speaks Juggler instead](firefox-vs-chromium-antidetect), an entirely
 different automation protocol with its own separate leaks, unrelated to anything
@@ -56,8 +63,8 @@ about any page-level patch, regardless of which tool applies it.
 
 ## How to actually choose
 
-- **Need Firefox specifically?** This project or Camoufox. Neither rebrowser-patches
-  nor Patchright reaches this engine at all.
+- **Need Firefox specifically?** This project or [Camoufox](vs-camoufox). Neither
+  rebrowser-patches nor Patchright reaches this engine at all.
 - **Committed to Chromium, chasing the `Runtime.enable` leak specifically?**
   Either rebrowser-patches or Patchright fixes it, by close to the same method;
   picking between them is mostly about which project's release cadence and

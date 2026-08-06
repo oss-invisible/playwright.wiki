@@ -1,5 +1,11 @@
 # How to scrape data behind a login with Playwright
 
+To scrape a page behind a login with Playwright, log in once, save the session as
+`storage_state`, and reuse it on every later run instead of scripting the login form
+again. That single change moves your automation off the highest-scrutiny flow on most
+sites and onto the ordinary path a returning visitor already takes - a saved cookie,
+not a retyped password.
+
 The obvious way to scrape a page that requires an account is to script the login form
 every run: fill the username, fill the password, click submit, then go get the data.
 That obvious way is also the worst one, because the login form is the single most
@@ -31,7 +37,8 @@ imitating unusual behaviour, it is doing what most non-first-time sessions alrea
 Log in interactively or with a script you only run once, then capture the context's
 `storage_state` immediately afterward. This is standard Playwright - the object
 `InvisiblePlaywright` returns is a real `Browser`, so nothing about session capture is
-special-cased:
+special-cased, and the API-level details are in
+[save and reuse a login with storage_state](save-reuse-login-storage-state-playwright):
 
 ```python
 from invisible_playwright import InvisiblePlaywright

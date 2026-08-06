@@ -1,5 +1,10 @@
 # Handle 403 and 429 backoff mid-scrape in Playwright
 
+To handle a 403 or 429 mid-scrape in Playwright, read the status off the `response`
+event, honor any `Retry-After` header, exponentially back off a 429 and pause-then-slow
+a 403 - all on the same identity - and rotate the fingerprint only as a deliberate
+between-session decision, never as a per-request reflex.
+
 A 403 or a 429 that arrives in the middle of a crawl is not a transient error like a
 dropped connection or a slow DNS lookup. It is a state change. The site has looked at
 this session and made a decision about it, and that decision does not un-make itself
@@ -79,6 +84,11 @@ back to a delay of your own.
 
 429 and 403 are different messages and deserve different handling.
 
+| Status | What it means | How to respond | Same identity? |
+|---|---|---|---|
+| 429 | Too fast - a rate signal | Honor `Retry-After`, else exponential backoff with jitter | Yes; the pace was the problem, not the identity |
+| 403 | Refused - the session was categorized | Pause, back off deeper than a 429, slow the whole crawl | Yes; confirm exit and behavior first, rotate only between sessions |
+
 **429 means "too fast".** It is explicitly about rate, so the response is exponential
 backoff: wait, and if it happens again wait longer, up to a ceiling. This is the textbook
 case where retrying the same identity is correct, because the identity was never the
@@ -136,7 +146,7 @@ brand new one. On a browser that already passes the detector gates, that reactio
 makes things worse.
 
 This engine is built so that a fresh session produces a full, self-consistent desktop
-fingerprint - GPU, audio, fonts, screen, roughly 400 fields - that holds up against the
+fingerprint - GPU, audio, fonts, screen, hundreds of fields - that holds up against the
 public tampering and consistency suites (CreepJS, BotD, FingerprintJS, sannysoft,
 BrowserLeaks). When the fingerprint is already clean, a mid-scrape 403 is far more likely
 to be *behavior or rate* than *fingerprint*. It is the velocity, the request pattern, or
@@ -220,9 +230,11 @@ too. Tune from there against what the site actually tolerates.
 
 ## Sources
 
-- Playwright's `Response`, `page.on("response")` and `page.route()` API, read from the
-  upstream documentation rather than paraphrased.
-- The HTTP `Retry-After` header definition, both the delay-seconds and HTTP-date forms.
+- [Playwright's network guide and `Response` API](https://playwright.dev/python/docs/network),
+  covering `page.on("response")` and `page.route()`, read from the upstream documentation
+  rather than paraphrased.
+- The [HTTP `Retry-After` header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Retry-After)
+  definition, both the delay-seconds and HTTP-date forms.
 - This project's release gates, which is where the observation lives that a browser passing
   the public tampering and consistency suites turns most mid-scrape blocks into a pacing
   problem rather than a fingerprint one.

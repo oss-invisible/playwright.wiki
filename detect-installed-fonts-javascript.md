@@ -84,6 +84,14 @@ contradiction, and it is exactly the kind of internal disagreement that
 [a browser that inspects consistency rather than values](how-to-test-bot-detection)
 records as a lie.
 
+The same probe list produces a different vector in each of these three cases:
+
+| Environment | Fonts that resolve (present) | Windows desktop fonts (absent) |
+|---|---|---|
+| Default Linux container | DejaVu, Liberation, a few Noto families | Segoe UI, Calibri, Cambria, Consolas |
+| Real Windows desktop | Segoe UI, Calibri, Cambria, Consolas and the rest of the Windows set | none, they are installed |
+| Bundled font set (this project) | the same fixed Windows set on every host | none, shipped inside the binary |
+
 The reverse failure is just as visible. A build that tries to suppress the probe
 by forcing every candidate to fall back returns "absent" for everything,
 including the generic families a real browser always has. An all-absent vector

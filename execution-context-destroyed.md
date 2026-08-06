@@ -59,7 +59,8 @@ If that solves it, you are done, and the rest of this page is not about you.
 
 ## When it is the site, not your code
 
-Now the case nobody writes about.
+Sometimes the error is not your code at all: the site navigated you away on purpose,
+and the destroyed context is the side effect. This is the case nobody writes about.
 
 A site that decides a session is automated does not usually return a clean error. It
 redirects: to a challenge page, to an interstitial, to a login wall, sometimes to the
@@ -69,7 +70,16 @@ mid-evaluation produces exactly this error.
 So the same message means either "my code raced" or "the page moved me somewhere else
 because it did not want me".
 
-Four things separate them:
+Four signals separate a race in your code from a block by the site:
+
+| Signal | Your code raced | The site moved you |
+|---|---|---|
+| Where it shows up | Anywhere the timing is tight | One specific site, never elsewhere |
+| How often | Intermittent, unpredictable | Reliably, at the same step |
+| Final `page.url` | The URL you asked for | A challenge, login wall, or interstitial |
+| When in the flow | Often at load | Usually after an interaction |
+
+The same four points in full:
 
 **It happens on one site and never elsewhere.** Race conditions are a property of your
 code and show up wherever the timing is tight. A block is a property of one target.

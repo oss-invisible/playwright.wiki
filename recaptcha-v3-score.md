@@ -110,6 +110,10 @@ document.cookie;                       // first-party only
 // and in devtools: Application, Cookies, look across domains
 ```
 
+From automation, you can inspect the full jar with
+[read and set cookies on a Playwright context](read-set-cookies-playwright-context),
+which sees the third-party cookies `document.cookie` hides.
+
 What to look at:
 
 - Cookies exist on more than one domain, and on Google's.
@@ -122,28 +126,32 @@ What to look at:
 
 **Why is my reCAPTCHA v3 score low even though I pass every bot test?** Because the
 score is weighted toward history and reputation, and a fresh profile has neither. Bot
-tests measure the browser, the score measures the session.
+tests measure the browser, the score measures the session. It behaves like a
+[browser trust score](browser-trust-score-explained), not a pass/fail check.
 
 **Does a good fingerprint raise the score?** It stops the fingerprint from lowering it.
 That is not the same thing.
 
-**Should I keep a persistent profile?** For this, yes. A profile that accumulates real
-usage beats any seeded approximation, and it is the one approach that improves on its
-own over time.
+**Should I keep a persistent profile?** For this, yes. A
+[persistent profile](persistent-profiles) that accumulates real usage beats any
+seeded approximation, and it is the one approach that improves on its own over time.
 
 **Do cookies alone fix it?** No. They remove one reason to distrust the session.
 
 **Is it the proxy?** It contributes, and it is checked alongside everything else. If
-your address is shared by many sessions at once, that will show.
+your address is shared by many sessions at once, that will show. See
+[how ASN and IP reputation feed bot detection](asn-and-ip-reputation-in-bot-detection)
+for what an address carries on its own.
 
 **Can I test my score safely?** Test against real production pages rather than demo
 keys. A demo key is configured for demonstrations and its risk model is not the one you
 care about.
 
 **See also:** [the checklist for being detected on one site](playwright-detected-as-bot),
-where behaviour is step five and the address is step seven, and
+where behaviour is step five and the address is step seven;
 [when the timezone does not match the proxy](timezone-proxy-mismatch), which is the
-consistency argument in its clearest form.
+consistency argument in its clearest form; and
+[whether Playwright itself trips reCAPTCHA](does-playwright-trigger-recaptcha).
 
 ---
 

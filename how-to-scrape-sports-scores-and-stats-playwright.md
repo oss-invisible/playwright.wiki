@@ -1,5 +1,11 @@
 # How to scrape sports scores and stats with Playwright
 
+**To scrape sports scores and stats with Playwright, read the data feed instead of
+the rendered widget: subscribe to the WebSocket (or the polling XHR) that carries the
+score, click each stat tab to trigger the request that loads its panel, route live and
+finished-match data to separate parsers, and hold one seed-pinned session at a human
+poll rate.** Each step below explains why the obvious static-page approach fails.
+
 A sports page is not a document you read once. The score changes in place while the
 page stays put, the deep stats hide behind tabs that only load when clicked, and a
 finished match is formatted nothing like the live one. Scrape it the way you scrape a

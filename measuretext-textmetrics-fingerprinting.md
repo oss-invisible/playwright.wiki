@@ -1,9 +1,12 @@
 # measureText and TextMetrics as a fingerprinting surface
 
-`CanvasRenderingContext2D.measureText()` gets a fraction of the attention canvas image
-fingerprinting does, which is backwards from how often it is actually used. It needs no
-permission prompt, no pixel readback, and no `getImageData()` call a privacy extension
-might flag. It is one line, it is fast, and it is a genuine font and platform signal.
+`CanvasRenderingContext2D.measureText()` is a fingerprinting surface: it returns a
+`TextMetrics` object whose ten-plus numbers depend on the exact font file, shaping engine
+and rendering backend, so the same probe string measures differently across platforms and
+font sets. It gets a fraction of the attention canvas image fingerprinting does, which is
+backwards from how often it is actually used. It needs no permission prompt, no pixel
+readback, and no `getImageData()` call a privacy extension might flag. It is one line, it
+is fast, and it is a genuine font and platform signal.
 
 ## What measureText actually returns
 
