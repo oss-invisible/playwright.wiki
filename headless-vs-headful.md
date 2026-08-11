@@ -1,4 +1,4 @@
-# Headless vs headful: what is actually being detected
+# Playwright headless vs headed: what detectors see
 
 The usual advice is that headless gets caught and headful is safer, so run headful if
 you can afford the resources. It points in roughly the right direction for the wrong

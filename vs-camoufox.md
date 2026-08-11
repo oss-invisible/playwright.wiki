@@ -1,4 +1,4 @@
-# invisible_playwright vs Camoufox: two patched Firefoxes
+# Playwright stealth vs Camoufox: two patched Firefoxes
 
 invisible_playwright and Camoufox both compile Firefox from source and set the fingerprint
 in C++, so neither is stealthier in the abstract. The real difference is how each produces

@@ -1,4 +1,4 @@
-# Why a Python requests scraper is blocked: TLS fingerprint
+# Python web scraping blocked? The TLS fingerprint reason
 
 A Python `requests` scraper often gets blocked at the TLS handshake, before it sends
 a single header, cookie, or user agent. The TLS library `requests` links against

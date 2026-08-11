@@ -1,4 +1,4 @@
-# Is Playwright Headless Detectable?
+# Is Playwright headless detectable? What sites check
 
 Historically, yes, and for a specific reason: headless mode used to answer several
 questions differently from a browser with a window on screen. The honest short version is

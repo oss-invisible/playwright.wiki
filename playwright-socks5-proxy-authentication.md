@@ -1,4 +1,4 @@
-# Playwright SOCKS5 proxy with authentication
+# Playwright proxy not working? SOCKS5 auth in Python
 
 The short answer is that Playwright's `proxy` option takes a `socks5://` server and a
 username and password, and the credentials are documented for HTTP proxies only. Most

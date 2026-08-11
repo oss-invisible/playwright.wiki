@@ -1,4 +1,4 @@
-# invisible_playwright vs playwright-stealth: page vs engine
+# playwright-stealth vs a patched engine: page vs browser
 
 playwright-stealth and invisible_playwright fix bot detection at different layers.
 playwright-stealth injects a few lines of JavaScript into the page to hide the obvious

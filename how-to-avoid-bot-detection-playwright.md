@@ -1,4 +1,4 @@
-# How to avoid bot detection with Playwright
+# Playwright bot detection: how to avoid it in Python
 
 **Avoiding bot detection in Playwright means fixing the right layer before you launch
 a session, not patching properties after a site has already blocked you.** Detection

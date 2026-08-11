@@ -1,4 +1,4 @@
-# Playwright detected as a bot on one site: a checklist
+# Playwright detected as a bot: the checklist to fix it
 
 A troubleshooting order for when automation gets a different page than a human does.
 It is written for Playwright but almost none of it is Playwright-specific.

@@ -1,4 +1,4 @@
-# Three ways to make Playwright undetected
+# Playwright stealth in Python: three levels that work
 
 Playwright stealth tools operate at three different levels: patching the page's
 JavaScript, patching the automation driver, or patching the browser engine itself.

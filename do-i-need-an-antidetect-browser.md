@@ -1,4 +1,4 @@
-# Do I need an anti-detect browser or just Playwright?
+# Anti-detect browser or Playwright stealth: which you need
 
 The honest version of this question is not "which one wins". It is "which
 layers do I actually need, and which am I paying for twice". A commercial
