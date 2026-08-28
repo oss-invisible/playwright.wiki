@@ -279,6 +279,7 @@
   - [Run invisible_playwright in a Jupyter notebook](run-invisible-playwright-in-a-jupyter-notebook)
   - [Block images to speed up scraping (and when not to)](block-images-speed-up-playwright-scraping-page-route)
   - [Wait for a specific API response in Playwright](wait-for-specific-api-response-playwright)
+  - [How to scrape course catalogs with Playwright](how-to-scrape-course-catalogs-playwright)
 
 **Comparisons**
 - [Playwright stealth in Python: three levels that work](playwright-stealth-levels)
