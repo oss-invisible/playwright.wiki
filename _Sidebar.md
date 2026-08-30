@@ -206,6 +206,7 @@
   - [Private Access Tokens (Privacy Pass), Explained](private-access-tokens-explained)
   - [hCaptcha, Explained](hcaptcha-explained)
   - [hCaptcha Enterprise vs Standard](hcaptcha-enterprise-vs-standard)
+  - [Cloudflare Bot Management, Explained](cloudflare-bot-management-explained)
 - [Testing and Troubleshooting](guides-testing-troubleshooting)
   - [How to test bot detection without a false pass](how-to-test-bot-detection)
   - [Playwright detected as a bot: the checklist to fix it](playwright-detected-as-bot)
@@ -383,6 +384,7 @@
   - [Does Playwright Support Firefox Extensions?](does-playwright-support-firefox-extensions)
   - [Automating an Email OTP / Verification-Link Login with Playwright](automating-email-otp-verification-login-playwright)
   - [Automating TOTP-Based 2FA Login with Playwright](automating-totp-2fa-login-playwright)
+  - [How to Scrape a Sandboxed Iframe with Playwright](how-to-scrape-sandboxed-iframe-content-playwright)
 
 **Comparisons**
 - [Playwright stealth in Python: three levels that work](playwright-stealth-levels)
