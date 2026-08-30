@@ -204,6 +204,8 @@
   - [GeeTest v4 (Slide/Click Captcha), Explained](geetest-v4-explained)
   - [Honeypot Fields and Hidden Links: How Sites Trap Scrapers](honeypot-fields-explained)
   - [Private Access Tokens (Privacy Pass), Explained](private-access-tokens-explained)
+  - [hCaptcha, Explained](hcaptcha-explained)
+  - [hCaptcha Enterprise vs Standard](hcaptcha-enterprise-vs-standard)
 - [Testing and Troubleshooting](guides-testing-troubleshooting)
   - [How to test bot detection without a false pass](how-to-test-bot-detection)
   - [Playwright detected as a bot: the checklist to fix it](playwright-detected-as-bot)
@@ -230,6 +232,9 @@
   - [Content-Security-Policy Blocks Playwright's Injected Scripts](content-security-policy-blocks-playwright-scripts)
   - [Playwright \"Executable Doesn't Exist\" After Install](playwright-executable-doesnt-exist)
   - ['Playwright "Page Crashed" Error'](playwright-page-crashed-error)
+  - [Does Playwright Trigger hCaptcha More Often?](does-playwright-trigger-hcaptcha)
+  - [Playwright Firefox: SEC_ERROR_UNKNOWN_ISSUER](playwright-firefox-sec-error-unknown-issuer)
+  - [Playwright ERR_BLOCKED_BY_CLIENT via page.route](playwright-err-blocked-by-client-page-route)
 - [Scraping with Playwright](guides-scraping-with-playwright)
   - [How to scrape without getting blocked](how-to-scrape-without-getting-blocked)
   - [How to scrape a site that blocks headless browsers](how-to-scrape-headless-blocked)
@@ -377,6 +382,7 @@
   - [How to Handle a PDF That Opens in a New Tab with Playwright](how-to-handle-pdf-opens-new-tab-playwright)
   - [Does Playwright Support Firefox Extensions?](does-playwright-support-firefox-extensions)
   - [Automating an Email OTP / Verification-Link Login with Playwright](automating-email-otp-verification-login-playwright)
+  - [Automating TOTP-Based 2FA Login with Playwright](automating-totp-2fa-login-playwright)
 
 **Comparisons**
 - [Playwright stealth in Python: three levels that work](playwright-stealth-levels)
