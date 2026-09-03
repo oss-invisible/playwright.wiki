@@ -204,11 +204,22 @@ Chromium build.
 differently about the GPU, the fonts, the audio device and the screen. The agent is
 identical.
 
+**How do you make an AI agent undetectable?** You do not, as a single setting. Three
+separate problems each need their own fix: the engine fingerprint (what patching Firefox
+at the C++ level answers), the machine surfaces a container gives away regardless of
+engine (GPU, fonts, audio, screen), and the agent loop's own rhythm, which no fingerprint
+patch touches. Fixing only the first and calling the agent undetectable is the mistake
+this whole page is about.
+
 **Which AI agent framework is most stealth-friendly?** The question is usually the wrong
 one. Pick on the agent loop, then fix the machine, then consider the engine.
 
-**Is there any agent route to an engine-level fingerprint?** MCP, through Microsoft's own
-Playwright MCP server, which takes a browser and an executable path.
+**Is there any agent route to an engine-level fingerprint?** Two, and they are not
+equivalent. `uvx invisible-playwright-mcp` launches through the engine, so the
+seeded profile and the humanised pointer come with it. Microsoft's own Playwright
+MCP server takes a browser and an executable path, which runs the engine but
+carries no `firefox_user_prefs`, so every session on a given build shares one
+identity.
 
 **See also:** [browser-use in detail](browser-use-detection),
 [crawl4ai in detail](crawl4ai-stealth-custom-browser),
