@@ -1,4 +1,4 @@
-# How to scrape map-based local results with Playwright
+# Scrape local business results from a map with Playwright
 
 A map-based results list is not a page of rows you can paginate. It is a projection of
 whatever falls inside the current latitude and longitude bounding box, and the list only

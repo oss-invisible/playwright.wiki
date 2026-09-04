@@ -1,6 +1,6 @@
-# How to scrape sports scores and stats with Playwright
+# How to scrape sports stats and box scores with Playwright
 
-**To scrape sports scores and stats with Playwright, read the data feed instead of
+**To scrape sports stats and box scores with Playwright, read the data feed instead of
 the rendered widget: subscribe to the WebSocket (or the polling XHR) that carries the
 score, click each stat tab to trigger the request that loads its panel, route live and
 finished-match data to separate parsers, and hold one seed-pinned session at a human
