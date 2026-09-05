@@ -59,6 +59,7 @@
   - [WebGL shader precision as a fingerprint surface](webgl-shader-precision-fingerprint)
   - [AudioContext sampleRate and latency as a fingerprint](audiocontext-samplerate-latency-fingerprint)
   - [Is WebGPU a browser fingerprint?](is-webgpu-a-browser-fingerprint)
+  - [Why the same canvas draws differently on Windows and Linux](canvas-differs-across-operating-systems)
 - [Network, Proxy and WebRTC](guides-network-proxy-webrtc)
   - [WebRTC leak with a proxy in Playwright and Selenium](webrtc-leak-proxy)
   - [WebRTC ICE candidate spoofing: the fields that give it away](webrtc-ice-candidate-spoofing)
@@ -144,6 +145,8 @@
   - [Migrating from requests + BeautifulSoup to a browser](migrate-requests-beautifulsoup-to-browser)
   - [Playwright 1.61's WebAuthn Virtual Authenticator](playwright-161-webauthn-passkey-virtual-authenticator)
   - [Playwright 1.62: Headless No Longer Shares the OS Clipboard](playwright-162-clipboard-isolation-headless)
+  - [Closed shadow roots: what Playwright cannot see](closed-shadow-root-playwright)
+  - [Running Playwright Firefox on ARM64 Linux](playwright-firefox-arm64-linux)
 - [AI Agents and Frameworks](guides-ai-agents)
   - [AI browser agents and stealth: what fits and what does not](ai-browser-agents-stealth)
   - [browser-use gets detected: what you can and cannot change](browser-use-detection)
@@ -207,6 +210,7 @@
   - [hCaptcha, Explained](hcaptcha-explained)
   - [hCaptcha Enterprise vs Standard](hcaptcha-enterprise-vs-standard)
   - [Cloudflare Bot Management, Explained](cloudflare-bot-management-explained)
+  - [Queue-it virtual waiting rooms, explained for automation](queue-it-virtual-waiting-room-explained)
 - [Testing and Troubleshooting](guides-testing-troubleshooting)
   - [How to test bot detection without a false pass](how-to-test-bot-detection)
   - [Playwright detected as a bot: the checklist to fix it](playwright-detected-as-bot)
@@ -234,8 +238,11 @@
   - [Playwright \"Executable Doesn't Exist\" After Install](playwright-executable-doesnt-exist)
   - ['Playwright "Page Crashed" Error'](playwright-page-crashed-error)
   - [Does Playwright Trigger hCaptcha More Often?](does-playwright-trigger-hcaptcha)
+  - [Keep Playwright Firefox memory flat on long runs](playwright-firefox-memory-long-runs)
   - [Playwright Firefox: SEC_ERROR_UNKNOWN_ISSUER](playwright-firefox-sec-error-unknown-issuer)
   - [Playwright ERR_BLOCKED_BY_CLIENT via page.route](playwright-err-blocked-by-client-page-route)
+  - [Missing fonts in Docker break Playwright screenshots](playwright-firefox-fonts-docker)
+  - [First Firefox launch fails on Windows, then works](first-firefox-launch-fails-then-works-windows)
 - [Scraping with Playwright](guides-scraping-with-playwright)
   - [How to scrape without getting blocked](how-to-scrape-without-getting-blocked)
   - [How to scrape a site that blocks headless browsers](how-to-scrape-headless-blocked)
@@ -385,6 +392,8 @@
   - [Automating an Email OTP / Verification-Link Login with Playwright](automating-email-otp-verification-login-playwright)
   - [Automating TOTP-Based 2FA Login with Playwright](automating-totp-2fa-login-playwright)
   - [How to Scrape a Sandboxed Iframe with Playwright](how-to-scrape-sandboxed-iframe-content-playwright)
+  - [Select from dropdowns with Playwright, native and custom](playwright-select-option-dropdowns)
+  - [Download and read PDFs linked from a page with Playwright](how-to-scrape-linked-pdfs-playwright)
 
 **Comparisons**
 - [Playwright stealth in Python: three levels that work](playwright-stealth-levels)
@@ -424,6 +433,7 @@
 - [How to Read a Stealth-Browser Benchmark Without Being Misled](how-to-read-a-stealth-browser-benchmark)
 - [Web Scraping Proxy Costs: Build vs. Buy Your Stealth Stack](web-scraping-proxy-costs-build-vs-buy)
 - [Why Playwright Locators Never Throw StaleElementReferenceException](playwright-vs-selenium-stale-element-reference)
+- [invisible_playwright vs browser-use: different jobs](vs-browser-use)
 
 **Integrations**
 - [Using invisible_playwright with CodeceptJS](codeceptjs)
