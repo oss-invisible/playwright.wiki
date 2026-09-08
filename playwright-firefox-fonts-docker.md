@@ -1,5 +1,7 @@
 # Missing fonts in Docker break Playwright screenshots
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-firefox-fonts-docker.png" width="1" height="1" alt="">
+
 A slim container image ships almost no fonts, so a browser inside it either renders missing glyphs as empty boxes, known as tofu, or silently substitutes one fallback family for everything the page asks for. The fix is installing real coverage for the scripts you need, then confirming the browser picked it up, not just that files exist on disk.
 
 ## Why a slim base image turns text into boxes or the wrong font
