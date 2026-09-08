@@ -1,8 +1,8 @@
 # How to scrape ferry schedules with Playwright
 
-To scrape a ferry timetable, query it **date by date** rather than pulling a published
+To scrape a ferry timetable, query it **date by date** instead of pulling a published
 schedule page, keep the direction in the key, and treat a sailing that disappears as an
-event rather than as an absence. Ferry schedules are seasonal, weather-dependent and
+event, not as an absence. Ferry schedules are seasonal, weather-dependent and
 frequently amended, which makes them one of the few timetable types where yesterday's
 capture genuinely does not describe today.
 

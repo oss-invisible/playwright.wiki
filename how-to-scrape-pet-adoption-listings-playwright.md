@@ -36,7 +36,7 @@ def listing_rows(page):
 ```
 
 When no identifier is available anywhere, fall back to a hash of the stable fields and say
-so in the row, rather than pretending the key is authoritative. A key you invented behaves
+so in the row, not pretending the key is authoritative. A key you invented behaves
 differently from one the site issued, and the difference shows up as churn that looks like
 animals arriving and leaving daily.
 
@@ -88,7 +88,7 @@ rows to reveal it.
 
 Facet controls that repopulate the list without a navigation behave like the ones in
 [multi-select facet filters](how-to-scrape-multi-select-facets-playwright): wait for
-the list to settle rather than for a load event.
+the list to settle, not for a load event.
 
 ## Photos: keep the URL, not the file
 

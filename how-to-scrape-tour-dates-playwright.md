@@ -56,7 +56,7 @@ with InvisiblePlaywright(seed=42) as browser:
     print(row)
 ```
 
-Reading the machine-readable `data-state` attribute rather than the visible label
+Reading the machine-readable `data-state` attribute, not the visible label
 matters here for the same reason it matters on a single-event listing: the label
 is copy, and copy gets restyled and localized. The state attribute is the site's
 own canonical value, and it is what you diff against on the next visit. Once
@@ -112,7 +112,7 @@ scraper that expects a purchase link and it looks exactly like an error, a broke
 selector, a dead endpoint, when the page is doing precisely what it was built to
 do.
 
-The fix is to read the on-sale timestamp explicitly and branch on it, rather than
+The fix is to read the on-sale timestamp explicitly and branch on it, not
 treating a missing link as a failure to retry.
 
 ```python
