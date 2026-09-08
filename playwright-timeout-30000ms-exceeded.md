@@ -1,5 +1,7 @@
 # TimeoutError: Timeout 30000ms Exceeded
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-timeout-30000ms-exceeded.png" width="1" height="1" alt="">
+
 `TimeoutError: Timeout 30000ms exceeded` is Playwright's own driver giving up on waiting
 for something to finish, after its default 30-second budget ran out with no success. It
 shows up as `locator.click: Timeout 30000ms exceeded`, `page.goto: Timeout 30000ms

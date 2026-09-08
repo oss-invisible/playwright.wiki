@@ -1,5 +1,7 @@
 # Client Hints and Sec-Fetch: headers that must agree
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/client-hints-sec-fetch.png" width="1" height="1" alt="">
+
 [Client Hints](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Client_hints) and
 Sec-Fetch are two families of request headers the browser generates from
 its own internal state, not from the page and not from anything you configure. That makes

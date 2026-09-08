@@ -1,5 +1,7 @@
 # Playwright 1.61's WebAuthn Virtual Authenticator
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-161-webauthn-passkey-virtual-authenticator.png" width="1" height="1" alt="">
+
 Playwright 1.61, released 15 June 2026, added `browserContext.credentials`, a virtual
 WebAuthn authenticator that answers `navigator.credentials.create()` and
 `navigator.credentials.get()` ceremonies without a physical security key or a

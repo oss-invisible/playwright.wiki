@@ -1,5 +1,7 @@
 # undetected-playwright vs a patched Firefox binary
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-undetected-playwright.png" width="1" height="1" alt="">
+
 Three projects get mentioned in the same breath and treated as interchangeable:
 undetected-playwright, patchright, and a browser that is patched at the build level.
 They are not interchangeable. Each one fixes a different layer, and the confusion is

@@ -1,5 +1,7 @@
 # How to scrape WebSocket streams with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-websocket-streams-playwright.png" width="1" height="1" alt="">
+
 **To scrape a WebSocket stream with Playwright, subscribe with `page.on("websocket")`,
 attach a `framereceived` handler to every socket it reports, classify each frame before
 you parse it, apply the data frames as deltas against the snapshot the stream opened

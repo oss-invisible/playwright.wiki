@@ -1,5 +1,7 @@
 # How to scrape real estate listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-real-estate-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape real estate listings with Playwright, drive the map-bounds XHR that repaints the
 results as the viewport pans, then read price, beds and baths from each detail page's
 JSON-LD. A crawler that only walks URLs fires neither request and comes back with a

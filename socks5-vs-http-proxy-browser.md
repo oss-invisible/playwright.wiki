@@ -1,5 +1,7 @@
 # SOCKS5 vs HTTP proxy: what each does in the browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/socks5-vs-http-proxy-browser.png" width="1" height="1" alt="">
+
 **The practical difference between a SOCKS5 and an HTTP proxy in the browser is who
 authenticates and where, not speed.** With a `socks5://` URL the patched Firefox
 engine opens the connection, speaks the authentication, and resolves DNS at the exit.

@@ -1,5 +1,7 @@
 # How to retry failed requests when scraping Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-retry-failed-requests-playwright.png" width="1" height="1" alt="">
+
 To retry a failed request in Playwright without turning your scraper into one that hangs,
 bound the total time and the total number of attempts, not just each attempt, and hand
 each attempt whatever is left of the total budget. That one change is the whole point of

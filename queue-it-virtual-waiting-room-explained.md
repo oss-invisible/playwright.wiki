@@ -1,5 +1,7 @@
 # Queue-it virtual waiting rooms, explained for automation
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/queue-it-virtual-waiting-room-explained.png" width="1" height="1" alt="">
+
 Queue-it is a virtual waiting room: a SaaS admission-control layer a site turns on when
 demand exceeds what its backend can serve. It redirects overflow visitors to a separate
 queue domain, shows each one a position and an estimated wait, then sends them back with a

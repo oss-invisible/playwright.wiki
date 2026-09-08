@@ -1,5 +1,7 @@
 # Can you run invisible_playwright serverless?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-you-run-invisible-playwright-serverless.png" width="1" height="1" alt="">
+
 Mostly no, and for a structural reason rather than a setting you have not found yet.
 The blocker is not a config flag. It is that this tool launches a full, real browser,
 and a serverless function is sized for code that does not.

@@ -1,5 +1,7 @@
 # WebRTC has no ICE candidates behind a proxy
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webrtc-no-candidates-behind-proxy.png" width="1" height="1" alt="">
+
 The short version: a residential proxy tunnels TCP and drops UDP, STUN needs UDP, so
 the gathering that should produce a public candidate produces nothing. A real Firefox
 behind a home router never comes back empty. So "empty" does not read as "private", it

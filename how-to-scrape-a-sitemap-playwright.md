@@ -1,5 +1,7 @@
 # How to scrape a sitemap.xml with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-a-sitemap-playwright.png" width="1" height="1" alt="">
+
 To scrape a `sitemap.xml` with Playwright, treat it as a tree instead of a flat list: read
 the root element to tell a `<sitemapindex>` from a `<urlset>`, recurse into the child
 sitemaps, decompress any `.xml.gz` leaves, and key each URL on its `<lastmod>` so later runs

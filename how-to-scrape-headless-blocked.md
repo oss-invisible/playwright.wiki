@@ -1,5 +1,7 @@
 # How to scrape a site that blocks headless browsers
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-headless-blocked.png" width="1" height="1" alt="">
+
 To scrape a site that blocks headless browsers, launch headless with a real,
 seed-consistent fingerprint and then fix the machine tells that travel with a
 headless server: a software GPU, a font set that belongs to no real desktop, a

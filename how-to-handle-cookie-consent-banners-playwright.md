@@ -1,5 +1,7 @@
 # How to handle cookie consent banners in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-cookie-consent-banners-playwright.png" width="1" height="1" alt="">
+
 A cookie consent banner in Playwright usually will not click because it is a cross-origin
 iframe running in a separate browser process, so your selector searches the wrong frame and
 `force=True` cannot rescue it. The fix is to address the iframe first with [`frame_locator`](https://playwright.dev/python/docs/api/class-frame#frame-frame-locator),

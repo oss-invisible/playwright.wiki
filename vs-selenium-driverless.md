@@ -1,5 +1,7 @@
 # selenium-driverless vs invisible_playwright stealth
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-selenium-driverless.png" width="1" height="1" alt="">
+
 selenium-driverless is a real, established Python library with a substantial user
 base. It keeps a
 Selenium-style API but connects to a Chromium-based browser directly over the Chrome

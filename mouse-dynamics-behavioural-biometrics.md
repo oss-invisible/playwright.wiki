@@ -1,5 +1,7 @@
 # What are mouse-dynamics behavioural biometrics?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/mouse-dynamics-behavioural-biometrics.png" width="1" height="1" alt="">
+
 Mouse-dynamics behavioural biometrics are the family of detectors that watch how a
 pointer moves rather than what any one pointer event claims. They do not ask "was this
 click real". They ask a statistical question over hundreds of events: does the shape of

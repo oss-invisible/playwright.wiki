@@ -1,5 +1,7 @@
 # Vercel Bot Protection (BotID), Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vercel-bot-protection-botid-explained.png" width="1" height="1" alt="">
+
 BotID is Vercel's own bot-detection product, sold as an "invisible CAPTCHA" you drop
 in front of a specific route rather than a whole site. It shows nothing to a real
 visitor in the common case, runs a client-side challenge in the background, and lets

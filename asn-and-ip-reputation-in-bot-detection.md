@@ -1,5 +1,7 @@
 # What is ASN and IP reputation in bot detection?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/asn-and-ip-reputation-in-bot-detection.png" width="1" height="1" alt="">
+
 An ASN identifies which network operator an address belongs to, and IP reputation is the
 abuse history attached to that address; together they let a detector score a connection
 before a single line of JavaScript runs. This is the layer a browser cannot touch, and it

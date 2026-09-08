@@ -1,5 +1,7 @@
 # How to extract JSON-LD structured data with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-json-ld-structured-data-playwright.png" width="1" height="1" alt="">
+
 To extract JSON-LD structured data with Playwright, select every
 `script[type='application/ld+json']` block, read the text of each with
 `all_text_contents()`, and `json.loads` it; then flatten any `@graph` array and filter

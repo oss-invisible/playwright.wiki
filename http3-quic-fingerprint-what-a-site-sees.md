@@ -1,5 +1,7 @@
 # HTTP/3 and QUIC fingerprint: what a site sees
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/http3-quic-fingerprint-what-a-site-sees.png" width="1" height="1" alt="">
+
 Most fingerprint discussion stops at the TLS handshake and the HTTP/2 settings frame.
 There is a layer above both of them now, and it is the one a scripted client is least
 likely to get right: [HTTP/3](https://datatracker.ietf.org/doc/html/rfc9114), which runs over [QUIC](https://datatracker.ietf.org/doc/html/rfc9000), carries its own fingerprint that is

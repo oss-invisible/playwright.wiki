@@ -1,5 +1,7 @@
 # AudioContext fingerprinting, and why adding noise backfired
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/audiocontext-fingerprinting.png" width="1" height="1" alt="">
+
 Audio fingerprinting has a reputation for being hard to defeat. It deserves it, but
 not for the reason usually given.
 

@@ -1,5 +1,7 @@
 # Using invisible_playwright with Microsoft's Playwright MCP
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-mcp.png" width="1" height="1" alt="">
+
 **There is a server for this engine:**
 [`aihawk`](https://github.com/feder-cr/AIHawk/wiki/mcp-server),
 shipped inside AIHawk.

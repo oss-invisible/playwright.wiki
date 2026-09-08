@@ -1,5 +1,7 @@
 # prefers-reduced-motion and other OS-setting tells
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/prefers-reduced-motion-os-setting-tells.png" width="1" height="1" alt="">
+
 Everyone spends their fingerprinting effort on the JavaScript surface: `navigator`,
 canvas, WebGL, audio. Meanwhile a stylesheet can read a cluster of your operating
 system's accessibility settings, with no script running at all, and report the answer

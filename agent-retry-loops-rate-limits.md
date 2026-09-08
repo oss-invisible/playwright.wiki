@@ -1,5 +1,7 @@
 # AI agent retry loops trip rate limits, not fingerprints
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/agent-retry-loops-rate-limits.png" width="1" height="1" alt="">
+
 This page moved to the AIHawk wiki, where the agent-experience content now
 lives:
 

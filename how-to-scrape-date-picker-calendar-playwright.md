@@ -1,5 +1,7 @@
 # Scrape date-picker calendars with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-date-picker-calendar-playwright.png" width="1" height="1" alt="">
+
 To scrape a date-picker calendar with Playwright, drive it the way a person does: click
 the field to open the widget, page to the target month by reading the header, filter to
 genuinely available day cells, then click the cell to commit the date. Typing into the

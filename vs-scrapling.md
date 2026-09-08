@@ -1,5 +1,7 @@
 # invisible_playwright vs Scrapling
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-scrapling.png" width="1" height="1" alt="">
+
 invisible_playwright and Scrapling are not really competitors: invisible_playwright is
 a stealth browser engine, while Scrapling is an adaptive HTML parser whose stealth is
 only ever as good as the browser it wraps. A comparison of detectability against

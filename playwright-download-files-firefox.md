@@ -1,5 +1,7 @@
 # Playwright download files with Firefox and the tell
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-download-files-firefox.png" width="1" height="1" alt="">
+
 To download a file with Playwright and this Firefox, arm `page.expect_download()` before
 the click that triggers the download, read the `download` object off `.value` after the
 block, and call `download.save_as(path)`. `accept_downloads` is on by default, so nothing

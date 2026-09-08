@@ -1,5 +1,7 @@
 # playwright-stealth vs a patched engine: page vs browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-playwright-stealth.png" width="1" height="1" alt="">
+
 playwright-stealth and invisible_playwright fix bot detection at different layers.
 playwright-stealth injects a few lines of JavaScript into the page to hide the obvious
 automation properties; invisible_playwright patches Firefox's C++ engine and rebuilds the

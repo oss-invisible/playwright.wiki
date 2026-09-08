@@ -1,5 +1,7 @@
 # BFCache and pageshow.persisted under browser automation
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/bfcache-pageshow-persisted.png" width="1" height="1" alt="">
+
 **Under browser automation, `pageshow.persisted` is almost always `false`, because the
 drivers switch the
 [back/forward cache](https://developer.mozilla.org/en-US/docs/Glossary/bfcache) off.**

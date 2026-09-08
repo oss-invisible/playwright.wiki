@@ -1,5 +1,7 @@
 # How to extract clean article text with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-clean-article-text-playwright.png" width="1" height="1" alt="">
+
 Do not read the visible text off the page - read the fully rendered HTML and
 run a readability pass over it. That order is what stands between the
 headline, the byline and the paragraphs you actually want, and what a naive

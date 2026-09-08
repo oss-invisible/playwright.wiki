@@ -1,5 +1,7 @@
 # Browser trust scores explained: what the number means
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browser-trust-score-explained.png" width="1" height="1" alt="">
+
 CreepJS trust, FingerprintJS confidence and a reCAPTCHA v3 score all look like the
 same kind of number, and they are not: one counts contradictions, one measures how
 sure a match is, and one estimates behavioural risk. A high number from one says

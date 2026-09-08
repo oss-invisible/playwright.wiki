@@ -1,5 +1,7 @@
 # Why Does My Playwright Script Get Blocked?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/why-does-my-playwright-script-get-blocked.png" width="1" height="1" alt="">
+
 Because "blocked" is not one thing. A block is a decision made by combining several
 independent signals, and the frustrating part is that fixing the loudest one does
 nothing if the block came from a different one. People rewrite their fingerprint for a

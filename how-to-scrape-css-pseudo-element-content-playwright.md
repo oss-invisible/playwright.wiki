@@ -1,5 +1,7 @@
 # How to scrape CSS pseudo-element content with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-css-pseudo-element-content-playwright.png" width="1" height="1" alt="">
+
 Text injected by `::before` and `::after` is **not in the DOM**, so `inner_text` and
 `text_content` will never return it. Read it with
 [`getComputedStyle`](https://developer.mozilla.org/en-US/docs/Web/API/Window/getComputedStyle)

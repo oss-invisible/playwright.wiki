@@ -1,5 +1,7 @@
 # First Firefox launch fails on Windows, then works
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/first-firefox-launch-fails-then-works-windows.png" width="1" height="1" alt="">
+
 A freshly extracted Firefox directory can fail to launch on Windows on its very first attempt and then succeed every single time after, with no code change and no reinstall. We measured this directly: the failure tracks the executable's file path, not the directory's contents, and a Windows registry key tied to that path is the strongest lead we found.
 
 ## The symptom

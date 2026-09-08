@@ -1,5 +1,7 @@
 # hardwareConcurrency, deviceMemory and storage quota
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/hardware-concurrency-device-memory.png" width="1" height="1" alt="">
+
 Three numbers the browser reports about the machine, all readable in one line each, all
 routinely wrong on a server, and all checked against each other rather than on their
 own.

@@ -1,5 +1,7 @@
 # Chromium is not Chrome, and detectors know the difference
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/chromium-is-not-chrome.png" width="1" height="1" alt="">
+
 **Short answer:** no, they are not the same, and the gap moved in 2026 instead of closing.
 Playwright's default Chromium - Chrome for Testing since v1.57 - now plays the same
 H.264/AAC codecs as real Chrome, checked directly in a live session. It still fails

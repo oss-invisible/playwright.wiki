@@ -1,5 +1,7 @@
 # How to scrape forum and community threads with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-forum-and-community-threads-playwright.png" width="1" height="1" alt="">
+
 To scrape forum and community threads with Playwright, treat each thread as a tree:
 walk the reply nesting depth-first, expand every collapsed "load more replies" branch
 over XHR before reading the DOM, and strip quoted blockquotes so a copied paragraph is

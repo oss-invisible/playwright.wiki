@@ -1,5 +1,7 @@
 # How to run Playwright in Docker without getting detected
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-run-playwright-docker-undetected.png" width="1" height="1" alt="">
+
 To run Playwright in Docker without getting detected, you have to fix what the
 container reveals about its machine, not just get the browser to start. A slim image
 gives away a missing GPU, a tiny font set, no audio device and a default screen -

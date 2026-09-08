@@ -1,5 +1,7 @@
 # Private Access Tokens (Privacy Pass), Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/private-access-tokens-explained.png" width="1" height="1" alt="">
+
 A Private Access Token is not a browser check. It is a device check, and the browser's
 job in the exchange is mostly to carry a message between a website's challenge and an
 operating system's answer. That distinction is the whole page: almost everything else

@@ -1,5 +1,7 @@
 # How to export scraped data to Excel with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-export-scraped-data-to-excel-playwright.png" width="1" height="1" alt="">
+
 To export scraped data to Excel with Playwright without it getting corrupted, read the
 values from a rendered browser as exact strings, then write them with openpyxl and set the
 text number format (`@`) on every identifier column before saving. Skip either half and the

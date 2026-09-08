@@ -1,5 +1,7 @@
 # ERR_SOCKS_CONNECTION_FAILED in Playwright: what it means and how to fix it
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-socks-connection-failed-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_SOCKS_CONNECTION_FAILED` means the browser tried to speak the SOCKS5
 handshake to your configured proxy and it did not complete. `page.goto()` throws it
 before any request to the destination site exists, because the failure happens one

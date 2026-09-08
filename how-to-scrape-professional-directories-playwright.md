@@ -1,5 +1,7 @@
 # How to scrape professional directories with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-professional-directories-playwright.png" width="1" height="1" alt="">
+
 To scrape a professional directory with Playwright, make the row a person-at-location pair
 keyed on the registration number instead of the name, read the credential badges out of
 their `title` attributes, not their text, sweep the letter and specialty partitions

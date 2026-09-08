@@ -1,5 +1,7 @@
 # Arkose Labs (FunCaptcha), Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/arkose-labs-funcaptcha-explained.png" width="1" height="1" alt="">
+
 FunCaptcha looks different from the CAPTCHAs it competes with. Instead of distorted text or a grid of storefronts, Arkose Labs presents a small interactive puzzle: rotate a 3D object to the right orientation, match a shape, answer a short audio or logic prompt. Arkose maintains a large, growing library of these, over 1,250 puzzle variants by one practitioner count.
 
 That puzzle is the part users see. It is also, deliberately, not the main event. Before a puzzle ever renders, Arkose's telemetry has already decided how hard that puzzle should be, and how many of them a given session will have to solve.

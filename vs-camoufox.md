@@ -1,5 +1,7 @@
 # Playwright stealth vs Camoufox: two patched Firefoxes
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-camoufox.png" width="1" height="1" alt="">
+
 invisible_playwright and Camoufox both compile Firefox from source and set the fingerprint
 in C++, so neither is stealthier in the abstract. The real difference is how each produces
 the identity: Camoufox rotates a fresh, plausible device per session, while

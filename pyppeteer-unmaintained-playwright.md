@@ -1,5 +1,7 @@
 # pyppeteer's own maintainer says to switch to Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/pyppeteer-unmaintained-playwright.png" width="1" height="1" alt="">
+
 `pyppeteer` is unmaintained, and its own maintainer recommends switching to
 Playwright. The README opens with a plain notice: "this repo is unmaintained and has
 been outside of minor changes for a long time. Please consider playwright-python as

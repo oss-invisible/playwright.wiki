@@ -1,5 +1,7 @@
 # F5 Distributed Cloud Bot Defense (Shape), Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/f5-shape-distributed-cloud-bot-defense-explained.png" width="1" height="1" alt="">
+
 F5 Distributed Cloud Bot Defense is not a product F5 built. It is Shape Security, a company F5 acquired in January 2020 for roughly a billion dollars, its single largest acquisition at the time, folded into F5's platform and renamed twice since (Shape Enterprise Defense, then Shape Integrated Bot Defense, now F5 Distributed Cloud Bot Defense). The mechanism underneath is the one Shape built for years of retail, banking and airline traffic before the acquisition.
 
 This page is built from F5's own product and technical documentation, retrieved 2026-08-30. F5's public docs describe the pipeline in operational terms without publishing the internal scoring model, and this page says so wherever that ceiling applies.

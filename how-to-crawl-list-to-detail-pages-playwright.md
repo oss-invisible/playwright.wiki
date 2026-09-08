@@ -1,5 +1,7 @@
 # Crawl list pages to detail pages with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-crawl-list-to-detail-pages-playwright.png" width="1" height="1" alt="">
+
 To crawl from list pages to detail pages with Playwright, split the crawl into two phases:
 first read every summary card on the list into plain Python values, each carrying its
 detail-page link, then loop over those links, load each detail page, and merge its full

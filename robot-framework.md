@@ -1,5 +1,7 @@
 # Using invisible_playwright with Robot Framework Browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/robot-framework.png" width="1" height="1" alt="">
+
 The cleanest fit of any framework here. `Browser`'s `New Browser` keyword takes both
 halves as documented named arguments, so there is no subclassing, no provider class
 and no configuration dictionary to reverse-engineer.

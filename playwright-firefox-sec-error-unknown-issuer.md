@@ -1,5 +1,7 @@
 # Playwright Firefox: SEC_ERROR_UNKNOWN_ISSUER
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-firefox-sec-error-unknown-issuer.png" width="1" height="1" alt="">
+
 `SEC_ERROR_UNKNOWN_ISSUER` is what Firefox itself says when a certificate arrives
 during a TLS handshake and Firefox cannot build a chain from it up to a root it
 trusts. Sectigo's own support documentation states it plainly: the error means

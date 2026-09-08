@@ -1,5 +1,7 @@
 # Playwright timezone does not match the proxy IP
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/timezone-proxy-mismatch.png" width="1" height="1" alt="">
+
 You set `timezone_id`. You are still flagged for a timezone mismatch. This page is why
 that happens, and it is usually not the setting being ignored.
 

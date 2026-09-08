@@ -1,5 +1,7 @@
 # Can two devices share a browser fingerprint?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-two-devices-share-a-browser-fingerprint.png" width="1" height="1" alt="">
+
 Yes, two devices can present the same browser fingerprint, and if your goal is not to
 be followed around, that is the outcome you want rather than the one to avoid.
 

@@ -1,5 +1,7 @@
 # WebRTC IPv6 leak: why a proxy does not stop it
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webrtc-ipv6-leak-proxy.png" width="1" height="1" alt="">
+
 You routed everything through a proxy, the page shows the proxy's IPv4, and you
 still got recognised across sessions. The address that gave you away was never on
 the surface you were watching. It was an IPv6 host candidate emitted by WebRTC, on

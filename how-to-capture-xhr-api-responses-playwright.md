@@ -1,5 +1,7 @@
 # How to capture XHR and API responses in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-capture-xhr-api-responses-playwright.png" width="1" height="1" alt="">
+
 To capture XHR and API responses in Playwright, attach `page.on("response", handler)`
 to read every response, use `page.expect_response(predicate)` to wait for one specific
 call, or `page.route()` to inspect a request before it is sent. All three are the stock

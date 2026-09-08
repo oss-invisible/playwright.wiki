@@ -1,5 +1,7 @@
 # How to scrape vacation rental listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-vacation-rental-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape vacation rental listings with Playwright, drive a listing's date and guest
 inputs so the site prices a concrete stay, then read the fee-inclusive total from the
 pricing XHR response rather than the headline number on the card. Because a full picture

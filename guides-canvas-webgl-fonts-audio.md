@@ -1,5 +1,7 @@
 # Canvas, WebGL, Fonts and Audio
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-canvas-webgl-fonts-audio.png" width="1" height="1" alt="">
+
 Everything in this group has the same shape: the value a page reads is not a
 declared property, it is the output of something actually being rendered - a canvas
 drawn, a WebGL context queried, a font measured, an audio buffer processed. That

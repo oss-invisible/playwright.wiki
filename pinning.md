@@ -1,5 +1,7 @@
 # Pinning fingerprint fields
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/pinning.png" width="1" height="1" alt="">
+
 `pin` lets you **force specific fingerprint fields** to a fixed value while everything else stays seed-derived. Use it to replicate a known device (e.g. an NVIDIA 1080p laptop), test a specific GPU/screen combo, or hold down just one noisy signal that a target site weighs heavily.
 
 By default, every field of the fingerprint is sampled from a Bayesian network of real-world Firefox telemetry, seeded by an integer. Pass the same `seed` and you get the same fingerprint; omit it and each session is fresh. `pin` sits on top of that: it overrides individual fields without giving up the seed for the rest.

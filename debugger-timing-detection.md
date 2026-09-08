@@ -1,5 +1,7 @@
 # Why an attached debugger makes automation detectable
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/debugger-timing-detection.png" width="1" height="1" alt="">
+
 An attached JavaScript debugger makes automation detectable because it measurably
 changes how fast the page runs, and that timing difference shows up even when every
 property on the page looks normal. **Attaching a debugger, which is how automation

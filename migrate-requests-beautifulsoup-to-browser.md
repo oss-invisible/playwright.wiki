@@ -1,5 +1,7 @@
 # Migrating from requests + BeautifulSoup to a browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/migrate-requests-beautifulsoup-to-browser.png" width="1" height="1" alt="">
+
 `requests` fetches bytes and `BeautifulSoup` parses them. Between those two steps
 there is a thing neither of them does: run JavaScript. That gap is why a scraper that
 worked for months suddenly returns a page with none of the data on it, or hangs on a

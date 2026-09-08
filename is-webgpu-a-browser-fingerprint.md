@@ -1,5 +1,7 @@
 # Is WebGPU a browser fingerprint?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/is-webgpu-a-browser-fingerprint.png" width="1" height="1" alt="">
+
 Yes, and it is one that most stealth guides were written before it existed. WebGL has
 been a fingerprinting surface for a decade and everyone patches it. WebGPU is the newer
 one running right next to it, exposing the same graphics adapter through a completely

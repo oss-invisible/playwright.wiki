@@ -1,5 +1,7 @@
 # Why the same canvas draws differently on Windows and Linux
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/canvas-differs-across-operating-systems.png" width="1" height="1" alt="">
+
 Two machines running the exact same `fillText()` and `toDataURL()` calls can return
 different bytes. A canvas hash never measures the drawing code alone: it measures the
 text rasteriser, the actual font file behind that family name, the subpixel and

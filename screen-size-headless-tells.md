@@ -1,5 +1,7 @@
 # Screen size and viewport tells in headless browsers
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/screen-size-headless-tells.png" width="1" height="1" alt="">
+
 A headless browser has no screen, so every screen-related value it reports was decided
 by something other than a monitor. That is a whole family of tells, most of them free
 to check, and they have nothing to do with automation flags.

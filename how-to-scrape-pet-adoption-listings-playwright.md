@@ -1,5 +1,7 @@
 # How to scrape pet adoption listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-pet-adoption-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape adoption listings, treat a **disappearance as data**. Listings leave these sites
 constantly, because the animal was adopted, moved to another shelter, or the listing was
 merged, and a scraper that mirrors the current page loses the single most interesting

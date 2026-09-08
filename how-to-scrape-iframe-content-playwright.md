@@ -1,5 +1,7 @@
 # How to scrape iframe content with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-iframe-content-playwright.png" width="1" height="1" alt="">
+
 Scraping an iframe splits into two cases that look identical in the page source and
 behave nothing alike in code. One is a five-minute job with `frame_locator`. The other
 returns `None`, throws a permission error, or times out, and no selector you write will

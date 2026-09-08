@@ -1,5 +1,7 @@
 # Why a Playwright upgrade broke 97 of 133 tests overnight
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-protocol-drift.png" width="1" height="1" alt="">
+
 A Playwright upgrade breaks a custom Firefox driver when the newer client sends a
 protocol field the browser's automation server never declared. The server validates
 each command against a closed-world schema, so it rejects the whole call rather than

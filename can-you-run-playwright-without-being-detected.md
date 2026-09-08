@@ -1,5 +1,7 @@
 # Can You Run Playwright Without Being Detected?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-you-run-playwright-without-being-detected.png" width="1" height="1" alt="">
+
 Not in an absolute sense, and any tool that promises otherwise is lying to you.
 
 What is achievable is narrower and more useful: you can remove the browser-level

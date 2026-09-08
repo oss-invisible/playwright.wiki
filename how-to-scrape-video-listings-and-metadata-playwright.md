@@ -1,5 +1,7 @@
 # How to scrape video listings and metadata with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-video-listings-and-metadata-playwright.png" width="1" height="1" alt="">
+
 To scrape video listings and metadata with Playwright, read each card's structured
 data first: the `VideoObject` in the page's JSON-LD carries the exact upload date,
 duration and view count in machine form, so use the rendered DOM only for fields it

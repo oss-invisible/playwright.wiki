@@ -1,5 +1,7 @@
 # How to scrape multi-select facet filters with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-multi-select-facets-playwright.png" width="1" height="1" alt="">
+
 To scrape multi-select facet filters with Playwright, expand every "show more" control
 before reading a group, wait for the facet response, not for the URL to change,
 write the resulting URL into every row you store, and crawl one facet group at a time

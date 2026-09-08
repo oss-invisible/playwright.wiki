@@ -1,5 +1,7 @@
 # Playwright "Subtree Intercepts Pointer Events"
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-element-click-intercepted.png" width="1" height="1" alt="">
+
 ```
 Error: locator.click: <element> intercepts pointer events
 ```

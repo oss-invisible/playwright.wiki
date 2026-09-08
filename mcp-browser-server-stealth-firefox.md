@@ -1,5 +1,7 @@
 # Give an MCP browser server a stealth Firefox engine
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/mcp-browser-server-stealth-firefox.png" width="1" height="1" alt="">
+
 An MCP browser server lets a model drive a real browser through a small set of
 tools: navigate, click, type, snapshot. Microsoft's Playwright MCP is the common
 one, and the question that leads here is whether you can make it drive something

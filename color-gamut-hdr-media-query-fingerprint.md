@@ -1,5 +1,7 @@
 # Color-gamut and HDR media queries as a fingerprint
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/color-gamut-hdr-media-query-fingerprint.png" width="1" height="1" alt="">
+
 Most of the fingerprint surfaces people worry about live in JavaScript: `navigator`,
 canvas, WebGL, audio. This one does not. The [`color-gamut`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/color-gamut), [`dynamic-range`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/dynamic-range) and
 [`video-dynamic-range`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/video-dynamic-range) media features describe what a display can show, and a page can

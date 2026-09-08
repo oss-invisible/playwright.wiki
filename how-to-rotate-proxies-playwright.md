@@ -1,5 +1,7 @@
 # How to rotate proxies when scraping with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-rotate-proxies-playwright.png" width="1" height="1" alt="">
+
 To rotate proxies in Playwright, assign one proxy per browser session and keep it for
 the life of that session, authenticate it on the path that carries its scheme, resolve
 DNS through it, and derive the timezone, locale and WebRTC address from that session's

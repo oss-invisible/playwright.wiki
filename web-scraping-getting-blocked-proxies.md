@@ -1,5 +1,7 @@
 # Web scraping keeps getting blocked with good proxies
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/web-scraping-getting-blocked-proxies.png" width="1" height="1" alt="">
+
 Web scraping keeps getting blocked even with good proxies because a proxy only
 changes the request's IP address, not what the browser reports once a page loads.
 When the proxy's exit country disagrees with the browser's timezone, language, and

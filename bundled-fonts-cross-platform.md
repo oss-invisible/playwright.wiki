@@ -1,5 +1,7 @@
 # How to make Linux and macOS report real Windows fonts
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/bundled-fonts-cross-platform.png" width="1" height="1" alt="">
+
 To make Linux and macOS report real Windows fonts, ship the real Windows font files
 inside the browser and read only from that bundle on every platform. Filtering a host's
 font list is not enough: it changes what gets reported, not what gets rendered - the

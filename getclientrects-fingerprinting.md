@@ -1,5 +1,7 @@
 # getClientRects fingerprinting: subpixel geometry as ID
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/getclientrects-fingerprinting.png" width="1" height="1" alt="">
+
 Most fingerprinting pages measure something you think of as visual: a canvas drawing,
 a WebGL string, an audio buffer. This one measures the position of text on the page,
 down to fractions of a pixel, and it does it without drawing anything you can see.

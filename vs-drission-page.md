@@ -1,5 +1,7 @@
 # invisible_playwright vs DrissionPage
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-drission-page.png" width="1" height="1" alt="">
+
 invisible_playwright and DrissionPage solve two different problems. DrissionPage fuses a
 fast HTTP session mode with a CDP-driven Chromium browser mode in one object;
 invisible_playwright is a single patched-Firefox engine driven by stock Playwright. Against

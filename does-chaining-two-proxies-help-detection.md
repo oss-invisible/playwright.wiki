@@ -1,5 +1,7 @@
 # Does chaining two proxies help avoid detection?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-chaining-two-proxies-help-detection.png" width="1" height="1" alt="">
+
 Chaining proxies is one of those ideas that sounds like it should stack: if one hop
 hides you, two hops must hide you more, and a site scoring your traffic should see
 something twice as clean. It is a reasonable intuition and it is measuring the wrong

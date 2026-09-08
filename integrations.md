@@ -1,5 +1,7 @@
 # Integrations
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/integrations.png" width="1" height="1" alt="">
+
 How to run this engine inside frameworks that already drive a browser, without
 forking anything. Each page is written against the framework's current source and
 says which version it was checked at, because these break quietly when an upstream

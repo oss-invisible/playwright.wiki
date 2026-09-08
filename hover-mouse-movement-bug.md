@@ -1,5 +1,7 @@
 # Why humanized mouse movement can fail on hover()
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/hover-mouse-movement-bug.png" width="1" height="1" alt="">
+
 Humanized mouse movement can fail on `hover()` because `hover()` runs a hit-target
 check that moves the pointer first, and when the humanized path is generated inside that
 same step the check consumes the distance before the path ever runs. The stroke collapses

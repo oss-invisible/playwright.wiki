@@ -1,5 +1,7 @@
 # Splash is unmaintained, and it was never a real browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/splash-unmaintained-qtwebkit.png" width="1" height="1" alt="">
+
 Splash is a QtWebKit render service whose default branch was last pushed in August 2024,
 and QtWebKit is an engine no consumer browser ships. Both facts matter, but the second is
 the one no spoof reaches: every JavaScript-visible surface reports an engine that matches

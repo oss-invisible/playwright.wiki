@@ -1,5 +1,7 @@
 # Cloudflare Bot Management, Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cloudflare-bot-management-explained.png" width="1" height="1" alt="">
+
 Cloudflare Bot Management is not a widget anyone sees. It is the scoring system running in
 the background on almost every request to a Cloudflare-protected site, whether that site
 ever shows a visitor a challenge or not. [Turnstile](cloudflare-turnstile-explained), the

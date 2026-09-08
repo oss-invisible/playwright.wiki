@@ -1,5 +1,7 @@
 # How to Scrape a Sandboxed Iframe with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-sandboxed-iframe-content-playwright.png" width="1" height="1" alt="">
+
 Not every broken iframe is a cross-origin problem. [The usual iframe failure this site
 covers](cross-origin-iframe-unreachable) is about process isolation: a frame served
 from a different domain than its parent, living in a separate process, invisible to

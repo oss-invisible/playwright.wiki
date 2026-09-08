@@ -1,5 +1,7 @@
 # How to scrape flight prices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-flight-prices-playwright.png" width="1" height="1" alt="">
+
 To scrape flight prices with Playwright, wait for the search to report itself complete,
 not for the page to load or the network to go idle, then read the settled fare
 matrix in one pass. Because a fare scan is many searches, run every one of them as the

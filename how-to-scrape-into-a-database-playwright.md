@@ -1,5 +1,7 @@
 # How to scrape into a SQLite database with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-into-a-database-playwright.png" width="1" height="1" alt="">
+
 To scrape into a SQLite database with Playwright without accumulating duplicates,
 give each entity a natural key drawn from stable page content, declare that key
 `UNIQUE`, and write every row as an `INSERT ... ON CONFLICT DO UPDATE` upsert inside

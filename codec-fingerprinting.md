@@ -1,5 +1,7 @@
 # Codec fingerprinting: canPlayType and MediaCapabilities
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/codec-fingerprinting.png" width="1" height="1" alt="">
+
 Codec fingerprinting identifies a browser by which media formats it claims it can
 decode, and identifies the machine underneath by how efficiently it decodes them. Ask a
 browser what video formats it can play and the answer is not about the person using it.

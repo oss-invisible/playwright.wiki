@@ -1,5 +1,7 @@
 # net::ERR_INVALID_AUTH_CREDENTIALS in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-invalid-auth-credentials-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_INVALID_AUTH_CREDENTIALS` means Chromium's network stack attempted an HTTP
 authentication exchange and the credentials could not be established. Chromium's own
 network error list defines it in exactly those words, code -338: "Credentials could not

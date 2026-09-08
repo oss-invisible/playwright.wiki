@@ -1,5 +1,7 @@
 # Migrating from Selenium to Playwright for stealth
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/migrate-selenium-to-playwright-stealth.png" width="1" height="1" alt="">
+
 If you are moving off Selenium because your scrape keeps getting the wrong page, it
 helps to know what the move actually changes and what it does not. The short version:
 switching frameworks removes one specific class of automation signal, the kind that

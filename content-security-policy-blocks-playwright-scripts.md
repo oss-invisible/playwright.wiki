@@ -1,5 +1,7 @@
 # Content-Security-Policy Blocks Playwright's Injected Scripts
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/content-security-policy-blocks-playwright-scripts.png" width="1" height="1" alt="">
+
 A page that ships a
 [`Content-Security-Policy`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy)
 header restricting `script-src` does not treat Playwright's injected code as special. A

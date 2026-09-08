@@ -1,5 +1,7 @@
 # How to scrape RSS and Atom feeds with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-rss-atom-feeds-playwright.png" width="1" height="1" alt="">
+
 To scrape an RSS or Atom feed with Playwright, do three things in order: read the feed
 URL from the page's `<link rel="alternate">` tag instead of guessing a path, navigate to
 that URL in the same browser and read `page.content()` so the XML comes back past the

@@ -1,5 +1,7 @@
 # How to scrape cursor-based pagination with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-cursor-pagination-playwright.png" width="1" height="1" alt="">
+
 To scrape cursor-based pagination with Playwright, read the cursor out of the JSON
 payload rather than the DOM, hand it back to the next request exactly as the server
 issued it, stop when the payload says `hasNextPage` is false or `endCursor` is null, and

@@ -1,5 +1,7 @@
 # Detecting installed fonts in JavaScript by width
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/detect-installed-fonts-javascript.png" width="1" height="1" alt="">
+
 There is a font-detection technique that needs no font-enumeration API, no
 permission, and no privileged surface. It draws a short string in a candidate
 font, draws the same string in a known fallback, and compares the two rendered

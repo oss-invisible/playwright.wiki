@@ -1,5 +1,7 @@
 # invisible_playwright vs browser-use: different jobs
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-browser-use.png" width="1" height="1" alt="">
+
 invisible_playwright and browser-use solve different problems, and this page is written by
 people who maintain the former, so read the comparison with that in mind. browser-use puts
 a language model in the loop, deciding each browser action from the page's current state.

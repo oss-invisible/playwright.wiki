@@ -1,5 +1,7 @@
 # The Automation Layer
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-automation-layer.png" width="1" height="1" alt="">
+
 A different category from the rest of this site: not what the browser reports, but
 what the act of automating it leaves behind. A debugger attached for evaluation
 changes timing. A driver's own artefacts show up in stack traces. A protocol version

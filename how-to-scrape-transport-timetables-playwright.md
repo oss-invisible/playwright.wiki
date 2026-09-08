@@ -1,5 +1,7 @@
 # How to scrape public transport timetables with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-transport-timetables-playwright.png" width="1" height="1" alt="">
+
 **To scrape a public transport timetable with Playwright, treat every departure as a
 function of route, direction, stop and service day rather than a cell in a grid: pin the
 date instead of accepting today's, keep clock values like `24:15` as minutes from the

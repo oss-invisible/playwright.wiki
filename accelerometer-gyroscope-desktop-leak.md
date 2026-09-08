@@ -1,5 +1,7 @@
 # Do accelerometer and gyroscope APIs leak on desktop?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/accelerometer-gyroscope-desktop-leak.png" width="1" height="1" alt="">
+
 Short version: on a real desktop Firefox they do not leak, because there is
 nothing to leak. The generic Sensor APIs that expose an accelerometer or a
 gyroscope reading are a Chromium feature, and the older DeviceOrientation and

@@ -1,5 +1,7 @@
 # Give a LangChain agent an invisible_playwright browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/langchain-agent-invisible-playwright-browser.png" width="1" height="1" alt="">
+
 LangChain's browser toolkit builds its tools on top of a Playwright browser you
 hand it. That one design choice is the whole opportunity here: if you launch the
 browser yourself and pass it in, every tool the agent gets - navigate, click,

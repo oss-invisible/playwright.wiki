@@ -1,5 +1,7 @@
 # Does Playwright Leave Traces a Website Can See?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-leave-traces.png" width="1" height="1" alt="">
+
 Short version: Playwright leaves traces, but only some of them are readable by the
 page you are visiting. The distinction matters more than the list, because most of the
 famous "Playwright tells" are things the page can see in its own document, and the part

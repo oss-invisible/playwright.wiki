@@ -1,5 +1,7 @@
 # Playwright Strict Mode Violation: Resolved to N Elements
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-strict-mode-violation.png" width="1" height="1" alt="">
+
 ```
 Error: locator.click: strict mode violation: locator('button') resolved to 3 elements
 ```

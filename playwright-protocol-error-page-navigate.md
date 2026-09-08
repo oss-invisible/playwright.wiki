@@ -1,5 +1,7 @@
 # Playwright "Protocol Error (Page.navigate)"
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-protocol-error-page-navigate.png" width="1" height="1" alt="">
+
 `Page.navigate` is not a Chromium-only string. It is the internal channel-and-method
 name Playwright's own driver uses for a navigation command, and reports of it firing
 verbatim show up against Chromium and Firefox alike: one regression report tracking a

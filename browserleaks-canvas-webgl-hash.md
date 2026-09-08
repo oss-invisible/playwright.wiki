@@ -1,5 +1,7 @@
 # BrowserLeaks canvas and WebGL hash, explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browserleaks-canvas-webgl-hash.png" width="1" height="1" alt="">
+
 The BrowserLeaks canvas and WebGL signature is a hash of the pixels a readback call
 returns, not a fingerprint of your GPU. It sits at the very end of the render pipeline,
 which is why editing a reported renderer string never moves it, and why the only way to

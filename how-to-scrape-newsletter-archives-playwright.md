@@ -1,5 +1,7 @@
 # How to scrape newsletter archives with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-newsletter-archives-playwright.png" width="1" height="1" alt="">
+
 To scrape newsletter archives with Playwright, page through the archive index until a
 page comes back empty or its first item repeats the item from the page before, since
 these archives almost never print a total to stop at, read each issue from the hosted

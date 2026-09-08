@@ -1,5 +1,7 @@
 # selenium-stealth hasn't been updated since November 2020
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/selenium-stealth-unmaintained.png" width="1" height="1" alt="">
+
 **`selenium-stealth` is effectively unmaintained: its repository's last commit is
 from November 2020.** The JavaScript patches it applies still execute, but the list
 of automation-visible properties it covers stopped growing in late 2020, while the

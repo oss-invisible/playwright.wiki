@@ -1,5 +1,7 @@
 # Handle 403 and 429 backoff mid-scrape in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-403-429-backoff-mid-scrape-playwright.png" width="1" height="1" alt="">
+
 To handle a 403 or 429 mid-scrape in Playwright, read the status off the `response`
 event, honor any `Retry-After` header, exponentially back off a 429 and pause-then-slow
 a 403 - all on the same identity - and rotate the fingerprint only as a deliberate

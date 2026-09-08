@@ -1,5 +1,7 @@
 # Can a website tell you are running on a server?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-a-website-tell-you-are-on-a-server.png" width="1" height="1" alt="">
+
 Often, yes. Not because the code is automated, but because the host is a server:
 no GPU, no sound card, no monitor, and an address that belongs to a datacenter. A
 browser running there answers a handful of ordinary questions in a way that only a

@@ -1,5 +1,7 @@
 # Why a FingerprintJS visitor ID changes
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/fingerprintjs-visitor-id.png" width="1" height="1" alt="">
+
 A FingerprintJS visitor ID changes because it is a single hash of roughly forty-one
 browser and device components. If any one of those components reads differently, the
 whole value changes. It is not tracking you more or less; it is being fed different

@@ -1,5 +1,7 @@
 # Extract data from canvas charts with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-data-from-canvas-charts-playwright.png" width="1" height="1" alt="">
+
 **To extract data from a canvas chart with Playwright, read one of the two places the
 numbers exist before they are painted: the network response the page fetched to build the
 chart, or the chart library's in-memory JavaScript state read with `page.evaluate`. Do not

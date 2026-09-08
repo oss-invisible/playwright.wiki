@@ -1,5 +1,7 @@
 # Canvas fingerprint noise: why per-call randomising fails
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/canvas-fingerprint-noise.png" width="1" height="1" alt="">
+
 Per-call canvas fingerprint noise fails because a detector can read the same canvas
 twice. Real hardware returns an identical result both times; per-call noise returns two
 different ones, which flags the browser as tampering rather than merely unusual. The fix

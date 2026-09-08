@@ -1,5 +1,7 @@
 # How to scrape conference agendas with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-conference-agendas-playwright.png" width="1" height="1" alt="">
+
 To scrape an agenda, read the schedule as a **grid of tracks over time**, not as a
 list of sessions, and resolve the timezone once for the whole event. A conference agenda
 is one of the few web tables where position carries meaning: the column a session sits in

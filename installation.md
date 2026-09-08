@@ -1,5 +1,7 @@
 # Installation
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/installation.png" width="1" height="1" alt="">
+
 Install invisible-playwright in two steps: `pip install invisible-playwright` for
 the Python wrapper, then `python -m invisible_playwright fetch` to download the
 patched Firefox binary it drives. The steps are separate on purpose - the Python

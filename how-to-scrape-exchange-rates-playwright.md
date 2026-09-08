@@ -1,5 +1,7 @@
 # How to scrape currency exchange rates with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-exchange-rates-playwright.png" width="1" height="1" alt="">
+
 **To scrape currency exchange rates with Playwright, capture the quote response the
 widget already fetches instead of reading the number it paints, and write a row
 carrying the base code, the quote code, the side, the amount and a UTC arrival

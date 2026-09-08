@@ -1,5 +1,7 @@
 # How to scrape breadcrumb hierarchies with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-breadcrumb-hierarchies-playwright.png" width="1" height="1" alt="">
+
 **To scrape breadcrumb hierarchies with Playwright, pull the trail out of the markup with
 `text_content()` instead of the rendered text, keep each crumb's `href` because it usually
 carries the category id the label does not, drop the final crumb because it is the page and

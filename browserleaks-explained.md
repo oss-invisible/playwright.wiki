@@ -1,5 +1,7 @@
 # What BrowserLeaks actually tests, surface by surface
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browserleaks-explained.png" width="1" height="1" alt="">
+
 BrowserLeaks is the tool people reach for when they want to see a number rather than
 read a verdict. It prints the raw value of each browser surface - the canvas hash, the
 WebGL parameter block, the WebRTC candidate addresses, the installed font list, the

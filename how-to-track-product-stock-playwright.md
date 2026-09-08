@@ -1,5 +1,7 @@
 # How to track product stock and restocks with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-track-product-stock-playwright.png" width="1" height="1" alt="">
+
 To track product stock and restocks with Playwright, poll the per-variant
 availability XHR the page fires after it loads, read the in-stock boolean for the
 SKU you care about, and alert the moment it flips from `false` to `true`. Run every

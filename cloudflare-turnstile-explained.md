@@ -1,5 +1,7 @@
 # How Cloudflare Turnstile actually works
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cloudflare-turnstile-explained.png" width="1" height="1" alt="">
+
 Turnstile is not a captcha with the images swapped for a checkbox. Most of the time
 there is no checkbox at all: the widget runs a set of quiet JavaScript checks in the
 background, decides the visitor is probably fine, and hands back a token before a

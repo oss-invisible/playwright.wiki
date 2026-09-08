@@ -1,5 +1,7 @@
 # WebGL parameters: the numbers are the same on every GPU
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webgl-parameters-are-identical.png" width="1" height="1" alt="">
+
 On Windows, WebGL's numeric parameters are identical on almost every GPU, because
 Firefox and Chrome both render through ANGLE, which clamps every card to the same
 Direct3D feature-level ceiling. `MAX_TEXTURE_SIZE` reads 16384 on a recent flagship and

@@ -1,5 +1,7 @@
 # Playwright stealth vs Patchright: driver vs engine
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-patchright.png" width="1" height="1" alt="">
+
 Patchright and invisible_playwright do not compete: Patchright patches the Playwright
 **driver** and runs only on Chromium, while this project patches the Firefox **engine**
 itself in C++. They fix different tells at different layers, so the useful question is not

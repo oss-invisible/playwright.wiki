@@ -1,5 +1,7 @@
 # Select from dropdowns with Playwright, native and custom
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-select-option-dropdowns.png" width="1" height="1" alt="">
+
 A dropdown in Playwright is one of two things wearing the same look: a real `<select>`,
 driven with `locator.select_option()`, or a custom widget built from a div and some
 JavaScript, driven by clicking the trigger, waiting for the option list, and clicking the

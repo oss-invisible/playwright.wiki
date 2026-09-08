@@ -1,5 +1,7 @@
 # How to scrape podcast transcripts with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-podcast-transcripts-playwright.png" width="1" height="1" alt="">
+
 To scrape podcast transcripts with Playwright, find the direct link or API response
 carrying the VTT or SRT file before touching the rendered panel, parse it into cues that
 each keep a start time, an end time and text, normalize every timestamp to seconds while

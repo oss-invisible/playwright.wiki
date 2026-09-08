@@ -1,5 +1,7 @@
 # smolagents: hand the agent an invisible_playwright tool
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/smolagents-invisible-playwright-tool.png" width="1" height="1" alt="">
+
 To hand a smolagents agent an invisible_playwright browser, skip the framework's
 built-in vision-browser tool and register a custom tool function instead: launch
 invisible_playwright directly, then pass that function to the agent so every browser

@@ -1,5 +1,7 @@
 # Schedule invisible_playwright scrapes with cron
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/schedule-invisible-playwright-scrapes-with-cron.png" width="1" height="1" alt="">
+
 Putting a scraper on a timer is the easy part. The scheduler you reach for - cron,
 a systemd timer, APScheduler inside a long-running process - triggers the run, and
 the code it triggers is ordinary invisible_playwright. Nothing about being scheduled

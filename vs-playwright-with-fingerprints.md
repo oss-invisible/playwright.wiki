@@ -1,5 +1,7 @@
 # invisible_playwright vs playwright-with-fingerprints
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-playwright-with-fingerprints.png" width="1" height="1" alt="">
+
 `playwright-with-fingerprints` and `invisible_playwright` answer the same
 question - where does a believable fingerprint come from - at different layers.
 `playwright-with-fingerprints` fetches a fingerprint from a remote service and

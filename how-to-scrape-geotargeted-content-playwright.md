@@ -1,5 +1,7 @@
 # How to scrape geotargeted content with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-geotargeted-content-playwright.png" width="1" height="1" alt="">
+
 Geotargeted content is content a site serves differently by region: prices in a local
 currency, availability that changes by country, copy in a local language. To scrape the
 version a real visitor in that region sees, your session has to look like it comes from

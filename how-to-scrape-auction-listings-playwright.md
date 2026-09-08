@@ -1,5 +1,7 @@
 # How to scrape auction listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-auction-listings-playwright.png" width="1" height="1" alt="">
+
 **To scrape auction listings with Playwright, treat every row as a timed observation rather
 than a record: read the volatile fields in one `page.evaluate` so they share a single
 instant, stamp that instant in UTC, take the end time from the server timestamp behind the

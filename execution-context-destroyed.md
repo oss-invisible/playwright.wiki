@@ -1,5 +1,7 @@
 # Execution context was destroyed, and when it means detection
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/execution-context-destroyed.png" width="1" height="1" alt="">
+
 ```
 Error: Execution context was destroyed, most likely because of a navigation
 ```

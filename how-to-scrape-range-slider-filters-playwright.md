@@ -1,5 +1,7 @@
 # How to scrape range slider filters with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-range-slider-filters-playwright.png" width="1" height="1" alt="">
+
 To scrape range slider filters with Playwright, do not move the handle: read the widget's
 `aria-valuemin`, `aria-valuemax` and `aria-valuenow` to learn the scale, push the range in
 through the URL parameter when the site has one and through the underlying input's native

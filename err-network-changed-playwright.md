@@ -1,5 +1,7 @@
 # net::ERR_NETWORK_CHANGED in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-network-changed-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_NETWORK_CHANGED` means the operating system reported a change to the network
 while a connection was in progress, and the browser aborted that connection rather than
 trying to continue it. Chromium's own network error list defines it in four words, code

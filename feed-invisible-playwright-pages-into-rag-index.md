@@ -1,5 +1,7 @@
 # Feed invisible_playwright pages into a RAG index
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/feed-invisible-playwright-pages-into-rag-index.png" width="1" height="1" alt="">
+
 This page uses invisible_playwright as the fetch stage of a retrieval pipeline: it
 renders each page the way a real Firefox would, presents a real-browser fingerprint so
 the request is not challenged on sites that gate content, and hands you the finished

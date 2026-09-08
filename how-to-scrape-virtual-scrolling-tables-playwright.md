@@ -1,5 +1,7 @@
 # How to scrape virtual scrolling tables with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-virtual-scrolling-tables-playwright.png" width="1" height="1" alt="">
+
 **To scrape a virtual scrolling table with Playwright, treat the DOM as a moving
 window instead of the dataset: measure the row pitch from the rendered rows, scroll
 the container by fewer pixels than one window is tall, extract every visible row into

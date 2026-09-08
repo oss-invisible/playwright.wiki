@@ -1,5 +1,7 @@
 # Playwright proxy in Python: per-context, and what leaks
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-proxy-per-context.png" width="1" height="1" alt="">
+
 **A Playwright proxy per context rotates the exit IP but not the fingerprint.** Every
 context in one browser reports the same canvas, GPU, fonts, audio, screen and TLS
 handshake, because they all come from one process on one machine. Storage is isolated;

@@ -1,5 +1,7 @@
 # How to scrape classifieds listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-classifieds-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape classifieds listings with Playwright you align three location signals (proxy
 exit, browser timezone, and the site's own location control) so the feed is the real
 inventory for a place you can plausibly be, loop the rotating category feed and dedupe on

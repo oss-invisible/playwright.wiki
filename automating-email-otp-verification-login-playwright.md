@@ -1,5 +1,7 @@
 # Automating an Email OTP / Verification-Link Login with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/automating-email-otp-verification-login-playwright.png" width="1" height="1" alt="">
+
 This page is about a specific, ordinary automation need: your own application, or an
 account you control, sends a one-time code or a magic link by email as part of login,
 and a test or a script needs to complete that flow end to end without a human

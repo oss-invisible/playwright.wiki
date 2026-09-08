@@ -1,5 +1,7 @@
 # net::ERR_CONNECTION_REFUSED in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-connection-refused-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_CONNECTION_REFUSED` means the machine at the other end of the address and port
 actively refused the connection: it answered with a TCP reset instead of staying silent.
 Chromium's own network error list defines it in five words, "A connection attempt was

@@ -1,5 +1,7 @@
 # Browser Identity
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-browser-identity.png" width="1" height="1" alt="">
+
 The largest group here, because it is where most detection actually starts: the
 plain-JavaScript properties a page reads in the first few milliseconds, before it
 draws anything. Individually most of these are one line each. What makes them a

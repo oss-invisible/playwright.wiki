@@ -1,5 +1,7 @@
 # Automating TOTP-Based 2FA Login with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/automating-totp-2fa-login-playwright.png" width="1" height="1" alt="">
+
 This page is about a specific, ordinary testing need: your own application, or an
 account you control, has authenticator-app two-factor authentication turned on,
 and a test or a script needs to complete the login end to end without a human

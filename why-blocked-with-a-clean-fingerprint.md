@@ -1,5 +1,7 @@
 # Why am I blocked with a clean fingerprint?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/why-blocked-with-a-clean-fingerprint.png" width="1" height="1" alt="">
+
 You checked the thing everyone tells you to check. The fingerprint reads as a real
 Firefox: CreepJS finds nothing contradictory, BotD returns human, sannysoft is all
 green, the TLS handshake matches the browser you claim to be. And the session still

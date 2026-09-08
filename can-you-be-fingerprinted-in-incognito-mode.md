@@ -1,5 +1,7 @@
 # Can you be fingerprinted in incognito mode?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-you-be-fingerprinted-in-incognito-mode.png" width="1" height="1" alt="">
+
 Yes. This is the single most common misunderstanding about private browsing, and it is
 worth stating plainly before the details: incognito mode clears **state**, not
 **identity**. It empties cookies and site storage at the end of a session. It does not

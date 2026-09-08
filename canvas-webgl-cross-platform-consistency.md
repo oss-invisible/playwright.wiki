@@ -1,5 +1,7 @@
 # Canvas and WebGL fingerprints, identical across OSes
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/canvas-webgl-cross-platform-consistency.png" width="1" height="1" alt="">
+
 A GPU-backed render surface can't be read from or written to directly and safely, so
 the fix intercepts the one place JavaScript can actually see the result instead - the
 same seed then produces a byte-identical canvas and WebGL hash on Windows and Linux.

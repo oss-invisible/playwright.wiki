@@ -1,5 +1,7 @@
 # Does Playwright Trigger reCAPTCHA More Often?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-trigger-recaptcha.png" width="1" height="1" alt="">
+
 Often, yes, but not for the reason most people assume. There is no single "this is
 Playwright" flag that reCAPTCHA flips. What it does is build a risk score out of many
 inputs, and a default Playwright session happens to push several of those inputs in the

@@ -1,5 +1,7 @@
 # GeeTest v4 (Slide/Click Captcha), Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/geetest-v4-explained.png" width="1" height="1" alt="">
+
 GeeTest is a commercial captcha vendor, widely deployed on sites outside the United
 States, especially across e-commerce, gaming and finance in Asia. Version 4 of its
 Behavior Verification product is the one most people mean when they say "GeeTest":

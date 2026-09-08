@@ -1,5 +1,7 @@
 # Playwright User Agent: Why You Should Not Set It
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-user-agent.png" width="1" height="1" alt="">
+
 The standard advice is to set a realistic user agent and rotate it. Search for it and
 every result agrees.
 

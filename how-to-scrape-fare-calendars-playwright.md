@@ -1,5 +1,7 @@
 # How to scrape flexible-date fare calendars with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-fare-calendars-playwright.png" width="1" height="1" alt="">
+
 To scrape a flexible-date fare calendar with Playwright, wait for each month's price XHR
 to land before you read the grid, wrap every month-turn's click in that same wait, and run
 the whole multi-month sweep on one pinned identity so the host sees one browser instead of

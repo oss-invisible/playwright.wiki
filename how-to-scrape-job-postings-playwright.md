@@ -1,5 +1,7 @@
 # How to scrape job postings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-job-postings-playwright.png" width="1" height="1" alt="">
+
 To scrape job postings with Playwright, drive the board's faceted search controls instead
 of walking URLs, wait for the specific results XHR, not for `networkidle`, and read
 each posting from its `JobPosting` JSON-LD instead of brittle card selectors. Run the whole

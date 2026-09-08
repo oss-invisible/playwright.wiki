@@ -1,5 +1,7 @@
 # invisible_playwright vs hrequests
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-hrequests.png" width="1" height="1" alt="">
+
 hrequests pairs a TLS-impersonating HTTP client with a browser mode that launches
 someone else's anti-detect browser instead of driving one of its own; invisible_playwright
 is a single browser whose fingerprint comes from inside a patched engine it maintains

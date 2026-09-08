@@ -1,5 +1,7 @@
 # How to scrape car listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-car-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape car listings with Playwright, drive the faceted filter sidebar with real inputs,
 wait on the results XHR keyed to each filter state and read the typed JSON it returns,
 follow the listing ids to each detail page for the VIN and specs, and dedupe on the VIN

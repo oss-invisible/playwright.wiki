@@ -1,5 +1,7 @@
 # HTTP/2 fingerprint: the layer above the TLS handshake
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/http2-fingerprint-detection.png" width="1" height="1" alt="">
+
 The HTTP/2 fingerprint is the pattern a client reveals when it opens an HTTP/2 session,
 its SETTINGS frame, connection window update, priority tree and pseudo-header order,
 one signal layer above the JA3/JA4 TLS handshake, emitted by the networking engine

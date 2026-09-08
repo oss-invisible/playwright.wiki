@@ -1,5 +1,7 @@
 # How to scrape flight seat maps with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-seat-maps-playwright.png" width="1" height="1" alt="">
+
 To scrape flight seat maps with Playwright, capture the seat map response scoped to the
 exact flight number, date and cabin you selected, not to the route you searched,
 read each seat's row, column and id from its own data attribute instead of its position

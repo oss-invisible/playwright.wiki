@@ -1,5 +1,7 @@
 # Record a video of a Playwright browser session
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/record-video-of-playwright-session.png" width="1" height="1" alt="">
+
 When an automated run fails on a page you cannot watch, the fastest way to find out
 what actually happened is to record it. Playwright can write a video of the whole
 session to disk, one file per page, and play it back frame by frame afterwards.

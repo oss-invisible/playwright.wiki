@@ -1,5 +1,7 @@
 # How to scrape school term calendars with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-school-term-calendars-playwright.png" width="1" height="1" alt="">
+
 To scrape term dates, look for the **calendar feed** before parsing the page. Schools and
 districts publish the same information three ways: an HTML table, a PDF, and very often an
 iCalendar subscription for parents. The feed is structured, dated, and already carries the

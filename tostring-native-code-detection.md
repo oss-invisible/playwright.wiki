@@ -1,5 +1,7 @@
 # Function.prototype.toString and the [native code] check
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/tostring-native-code-detection.png" width="1" height="1" alt="">
+
 Every override you write in JavaScript is a function, and every function carries its
 source. That single fact is why page-level stealth has a ceiling, and it is worth
 understanding in detail because it explains a whole category of detection rather than

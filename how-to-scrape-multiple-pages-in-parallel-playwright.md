@@ -1,5 +1,7 @@
 # How to scrape pages in parallel with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-multiple-pages-in-parallel-playwright.png" width="1" height="1" alt="">
+
 To scrape pages in parallel with Playwright, run each worker as its own browser launch,
 gather them on one event loop with `asyncio.gather`, and give every worker a distinct seed
 and a distinct exit IP so it reads as a separate person. Concurrency is the easy half; the

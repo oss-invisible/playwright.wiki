@@ -1,5 +1,7 @@
 # How to scrape patent listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-patent-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape patent listings with Playwright, read every date, status, code, and
 name from its explicit field label instead of its position on the row, keep
 each family member and each claim's dependency structure intact instead of

@@ -1,5 +1,7 @@
 # AI Agents and Frameworks
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-ai-agents.png" width="1" height="1" alt="">
+
 The newest category here, and the one with the most room to grow. An AI agent that
 drives a browser inherits every fingerprinting surface a human-scripted session
 does, plus one of its own: the rhythm of an agent's actions is not a human's rhythm,

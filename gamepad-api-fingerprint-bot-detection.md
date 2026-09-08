@@ -1,5 +1,7 @@
 # Can the Gamepad API fingerprint or detect a bot?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/gamepad-api-fingerprint-bot-detection.png" width="1" height="1" alt="">
+
 Short version: it helps a detector cross-check your user agent, and it cannot detect
 you on its own. The [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) is a rarely-audited input surface, which is exactly
 why it is worth getting right. Most stealth work pours effort into canvas, WebGL and

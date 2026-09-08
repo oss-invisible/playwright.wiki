@@ -1,5 +1,7 @@
 # Canvas fingerprint changes every run: use a seed
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/canvas-fingerprint-changes-every-run.png" width="1" height="1" alt="">
+
 A canvas fingerprint that changes on every Playwright run is not a leak or a bug. Without
 a seed, each session is handed a fresh, self-consistent device, so the canvas, WebGL and
 audio readbacks are recomputed at every launch. Pass a fixed seed and all three come back

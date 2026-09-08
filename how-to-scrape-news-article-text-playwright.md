@@ -1,5 +1,7 @@
 # How to scrape news article text with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-news-article-text-playwright.png" width="1" height="1" alt="">
+
 To scrape a news article cleanly, work in order: read the headline, author and
 date from the page's JSON-LD, isolate the single node that holds the article
 prose, expand any "continue reading" control, then strip the boilerplate that

@@ -1,5 +1,7 @@
 # Computer-use agents and browser fingerprint detection
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/computer-use-agents-browser-detection.png" width="1" height="1" alt="">
+
 This page moved to the AIHawk wiki, retargeted at the question people
 actually search:
 

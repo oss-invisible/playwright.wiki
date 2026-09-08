@@ -1,5 +1,7 @@
 # Slow browser launch: a per-request timeout is not a budget
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/slow-browser-launch-timeout-budget.png" width="1" height="1" alt="">
+
 When a browser launch is randomly slow with no error, the usual cause is a
 multi-step network operation where every individual call has its own timeout but
 nothing bounds the sequence as a whole. The fix is a total budget for the step, not a

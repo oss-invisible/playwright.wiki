@@ -1,5 +1,7 @@
 # How to scrape hotel room prices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-hotel-prices-playwright.png" width="1" height="1" alt="">
+
 The first thing to understand about hotel room prices is that there is no price on the
 page to scrape. Open a property page with no dates chosen and there is nothing to read:
 a per-night rate does not exist until you tell the server who is staying and when. The

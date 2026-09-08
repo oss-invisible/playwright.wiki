@@ -1,5 +1,7 @@
 # How to scrape infinite carousels with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-infinite-carousels-playwright.png" width="1" height="1" alt="">
+
 **To scrape an infinite carousel with Playwright, treat it as a ring with duplicated ends
 instead of a list: pause the autoplay before reading anything, mark the cloned wrap slides
 by the marker the widget puts on them rather than by matching their text, read a real

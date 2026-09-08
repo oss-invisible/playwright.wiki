@@ -1,5 +1,7 @@
 # reCAPTCHA Enterprise vs reCAPTCHA v3
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/recaptcha-enterprise-vs-v3.png" width="1" height="1" alt="">
+
 This page assumes you already know what reCAPTCHA v3's score measures and why a fresh automated browser scores badly even with a clean fingerprint. [That is covered in full on its own page](recaptcha-v3-score), and this one does not repeat it. What follows is specifically what changes when a site upgrades to the Enterprise tier: what Enterprise adds, what it costs, and which parts are still, underneath, the same score-based model.
 
 The short version: Enterprise is not a stricter v3. It is v3's scoring model wrapped in an assessment API that explains itself, extended with account-level behavioral detection v3 does not have, and sold as a metered Google Cloud product instead of a free embed.

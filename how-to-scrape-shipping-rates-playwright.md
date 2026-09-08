@@ -1,5 +1,7 @@
 # How to scrape shipping rates with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-shipping-rates-playwright.png" width="1" height="1" alt="">
+
 To scrape shipping rates with Playwright, drive a real basket to the step where the site
 actually quotes, capture the quote response rather than the total drawn on screen, and key
 every row to destination, billable weight, parcel dimensions and service level, because a

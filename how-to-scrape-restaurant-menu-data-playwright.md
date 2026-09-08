@@ -1,5 +1,7 @@
 # How to scrape restaurant menu data with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-restaurant-menu-data-playwright.png" width="1" height="1" alt="">
+
 To scrape restaurant menu data with Playwright, read the structured tree the page
 already ships rather than the rendered cards: parse the JSON-LD `Restaurant` node and
 its `hasMenu` field first, fall back to the "View menu" tab's XHR when the menu is not in

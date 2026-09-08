@@ -1,5 +1,7 @@
 # AI browser agents and stealth: what fits and what does not
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ai-browser-agents-stealth.png" width="1" height="1" alt="">
+
 Most AI browser agents cannot run a stealth Firefox, because they speak the Chrome
 DevTools Protocol (CDP) and Firefox does not answer it. The few built on Playwright can
 select Firefox in principle, but rarely expose a custom binary. And on a server the engine

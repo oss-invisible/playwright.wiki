@@ -1,5 +1,7 @@
 # How to test bot detection without a false pass
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-test-bot-detection.png" width="1" height="1" alt="">
+
 Test bot detection by comparing your automated browser against a stock browser on the
 same machine, field by field, run at least ten times through the same proxy production
 uses - and treat any suppressed or empty signal as a failure, not a pass. A single

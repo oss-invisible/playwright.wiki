@@ -1,5 +1,7 @@
 # Fastly Bot Management, Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/fastly-bot-management-explained.png" width="1" height="1" alt="">
+
 Fastly is a content delivery network, and its bot detection runs where the rest of its business runs: at the edge, before a request reaches whatever origin server it is actually addressed to. That positioning matters more than it sounds. It means Fastly can act on a request before your own application does anything, and it means the detection Fastly publishes is split cleanly into what happens automatically, on every request, and a specific opt-in JavaScript check aimed at one thing: headless browsers.
 
 Read from Fastly's own developer documentation on 2026-08-30.

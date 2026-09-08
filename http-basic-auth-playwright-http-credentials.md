@@ -1,5 +1,7 @@
 # Handle HTTP basic auth in Playwright (http_credentials)
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/http-basic-auth-playwright-http-credentials.png" width="1" height="1" alt="">
+
 A staging environment or an internal page behind HTTP basic auth answers the very
 first request with `401` and a `WWW-Authenticate: Basic` header. In a headed browser
 that pops the small native username-and-password dialog. In automation there is no one

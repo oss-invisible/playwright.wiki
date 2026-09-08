@@ -1,5 +1,7 @@
 # How to take full-page screenshots with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-take-full-page-screenshots-playwright.png" width="1" height="1" alt="">
+
 To take a full-page screenshot in Playwright, call `page.screenshot(path="page.png",
 full_page=True)`: it captures the entire scrollable document as a single PNG, not just the
 visible viewport. Here the captured image is the true rendered pixels even though this

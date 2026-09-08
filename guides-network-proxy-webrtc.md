@@ -1,5 +1,7 @@
 # Network, Proxy and WebRTC
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-network-proxy-webrtc.png" width="1" height="1" alt="">
+
 The layer below the page: the IP a site sees, the DNS queries behind it, the
 candidates WebRTC exposes regardless of what the page's JavaScript does, the
 timezone that has to agree with the exit node, and the TLS handshake that happens

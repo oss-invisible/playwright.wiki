@@ -1,5 +1,7 @@
 # Back a computer-use agent with a real browser engine
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/back-computer-use-agent-real-browser.png" width="1" height="1" alt="">
+
 A computer-use agent is a loop: take a screenshot, send it to a model, get back a
 coordinate to click or some text to type, apply it, screenshot again. The interesting
 question for anyone running one against real sites is not the model. It is what browser

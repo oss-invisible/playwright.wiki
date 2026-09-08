@@ -1,5 +1,7 @@
 # How to scrape apartment rentals with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-apartment-rentals-playwright.png" width="1" height="1" alt="">
+
 To scrape apartment rentals with Playwright, launch a real browser, wait for the
 unit-availability XHR the listing fires after it loads, and parse the per-floorplan price
 table it returns, keying each row on its move-in date. A requests-only scraper never fires

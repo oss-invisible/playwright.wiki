@@ -1,5 +1,7 @@
 # When to use an HTTP client vs a real browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/http-client-vs-real-browser.png" width="1" height="1" alt="">
+
 Reaching for a full browser is the most expensive tool choice you can make, and most
 scrapes do not need it. The question is not "which is more capable" - a browser wins
 that every time - but "does this specific page hand me the data without one". A plain

@@ -1,5 +1,7 @@
 # Read and set cookies in a Playwright context
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/read-set-cookies-playwright-context.png" width="1" height="1" alt="">
+
 Cookies in Playwright do not belong to a page. They belong to the browser context,
 which is the isolated session a page runs inside. That single fact is why you can
 inspect every cookie a site has set with one call, and why you can inject a cookie

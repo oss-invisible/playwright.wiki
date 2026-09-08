@@ -1,5 +1,7 @@
 # navigator.webdriver is not the tell you think it is
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-webdriver-explained.png" width="1" height="1" alt="">
+
 [`navigator.webdriver`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/webdriver) is a real, specified browser property: the WebIDL declares it a
 plain `boolean`, `true` while under automation control and `false` otherwise, in
 every current build of Chrome, Firefox and Safari. It is the cheapest signal in

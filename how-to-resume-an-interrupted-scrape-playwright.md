@@ -1,5 +1,7 @@
 # How to resume an interrupted scrape with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-resume-an-interrupted-scrape-playwright.png" width="1" height="1" alt="">
+
 To resume an interrupted Playwright scrape, write a small durable checkpoint after each
 unit of work, then on restart skip the work already done, re-validate the boundary item,
 and relaunch with the same seed so the site sees one returning visitor instead of a new

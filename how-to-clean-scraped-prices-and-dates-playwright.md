@@ -1,5 +1,7 @@
 # How to clean scraped prices and dates with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-clean-scraped-prices-and-dates-playwright.png" width="1" height="1" alt="">
+
 To clean scraped prices and dates, read the browser's resolved locale and timezone once
 per page, then parse every value against that single locale: numbers through a
 locale-aware library into `Decimal`, and relative or localized dates into UTC. Do not

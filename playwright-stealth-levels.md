@@ -1,5 +1,7 @@
 # Playwright stealth in Python: three levels that work
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-stealth-levels.png" width="1" height="1" alt="">
+
 Playwright stealth tools operate at three different levels: patching the page's
 JavaScript, patching the automation driver, or patching the browser engine itself.
 Each level fixes a different set of tells and stops at a different wall, which is

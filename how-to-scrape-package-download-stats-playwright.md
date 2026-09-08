@@ -1,5 +1,7 @@
 # How to scrape package download statistics with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-package-download-stats-playwright.png" width="1" height="1" alt="">
+
 To scrape download statistics, take the **series the chart is drawing**, not the chart.
 Every registry dashboard renders its graph from a JSON response, and that response has the
 per-day numbers at full precision, already aligned to dates, without the rounding and

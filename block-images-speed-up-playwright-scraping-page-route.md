@@ -1,5 +1,7 @@
 # Block images to speed up scraping (and when not to)
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/block-images-speed-up-playwright-scraping-page-route.png" width="1" height="1" alt="">
+
 Aborting image, font and media requests is one of the biggest speed wins available to a
 Playwright scraper, and it is two lines of code. It is also, on the wrong page, a clean
 way to get yourself noticed. A browser that fetches HTML and JavaScript and never a

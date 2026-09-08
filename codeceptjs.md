@@ -1,5 +1,7 @@
 # Using invisible_playwright with CodeceptJS
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/codeceptjs.png" width="1" height="1" alt="">
+
 CodeceptJS spreads whatever you put under the browser's own key straight into
 Playwright's launch options, so a `firefox` block carries both halves: the patched
 binary and the seeded preferences.

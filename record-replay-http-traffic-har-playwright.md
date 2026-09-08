@@ -1,5 +1,7 @@
 # Record and replay HTTP traffic with HAR in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/record-replay-http-traffic-har-playwright.png" width="1" height="1" alt="">
+
 A HAR file is a plain JSON log of every request and response a page made: URLs,
 headers, status codes and, if you ask for it, the response bodies. Playwright can
 write one for you while a session runs, and then serve the whole thing back to a

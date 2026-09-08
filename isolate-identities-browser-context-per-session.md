@@ -1,5 +1,7 @@
 # Isolate identities with a browser context per session
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/isolate-identities-browser-context-per-session.png" width="1" height="1" alt="">
+
 If two automated sessions share cookies, local storage or cache, they are the same
 session as far as a site is concerned, no matter how careful the rest of your code is.
 A browser context is the unit that fixes this. Each one is a fresh cookie jar, its own

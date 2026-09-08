@@ -1,5 +1,7 @@
 # Firefox or Chromium for anti-detect automation
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/firefox-vs-chromium-antidetect.png" width="1" height="1" alt="">
+
 Firefox is the stronger engine for anti-detect automation when the target's detection is
 Chromium-tuned, which most of it is: it exposes no CDP automation protocol, keeps one copy
 of its identity instead of three, and ships one binary instead of a separate headless one.

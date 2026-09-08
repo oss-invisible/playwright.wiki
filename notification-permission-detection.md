@@ -1,5 +1,7 @@
 # Notification.permission as a bot-detection signal
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/notification-permission-detection.png" width="1" height="1" alt="">
+
 There is a cheap, quiet check that a lot of detection scripts run and almost nobody
 talks about. It asks the browser the same question twice, through two different APIs,
 and looks at whether the two answers agree. On a real browser they always do. On many

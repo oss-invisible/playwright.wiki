@@ -1,5 +1,7 @@
 # Residential vs datacenter vs mobile proxies explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/residential-datacenter-mobile-proxies-explained.png" width="1" height="1" alt="">
+
 There are two completely separate things a site reads about your session, and they are
 easy to confuse - especially when the question is which of residential, datacenter or
 mobile proxies to use. One is the browser: the fingerprint, the driver layer, the TLS

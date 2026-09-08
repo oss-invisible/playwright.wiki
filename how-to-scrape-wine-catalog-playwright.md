@@ -1,5 +1,7 @@
 # How to scrape wine and spirits catalogs with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-wine-catalog-playwright.png" width="1" height="1" alt="">
+
 To scrape a wine and spirits catalog with Playwright, key every row by name, vintage
 and bottle size together, not by name alone, treat the size selector the way
 you would treat a variant selector on any e-commerce page and wait for its own price

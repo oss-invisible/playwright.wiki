@@ -1,5 +1,7 @@
 # Set geolocation and permissions per Playwright context
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/set-geolocation-permissions-per-playwright-context.png" width="1" height="1" alt="">
+
 A page that calls `navigator.geolocation.getCurrentPosition()` normally triggers a
 permission prompt, and an automated run that never answers it just hangs on a dialog no
 one clicks. Playwright solves the mechanics of this cleanly: a browser context can be

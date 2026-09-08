@@ -1,5 +1,7 @@
 # Migrating from Puppeteer to Playwright for stealth
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/migrate-puppeteer-to-playwright-stealth.png" width="1" height="1" alt="">
+
 If you are moving off Puppeteer because your sessions get flagged, it helps to be
 precise about what the move buys you. Most of the migration is a boring API rename:
 `page.goto`, `page.$`, `waitForSelector` all have close equivalents and the mental

@@ -1,5 +1,7 @@
 # How to rate limit your own Playwright scraper
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-rate-limit-your-scraper-playwright.png" width="1" height="1" alt="">
+
 Rate limit your own Playwright scraper by putting a minimum gap plus random jitter between
 navigations, capping how many pages run in parallel, and backing off when the site returns
 a `429`. Do it because request velocity is a scored detection signal, not courtesy: a

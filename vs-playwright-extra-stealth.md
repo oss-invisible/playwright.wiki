@@ -1,5 +1,7 @@
 # playwright-extra stealth plugins vs a patched browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-playwright-extra-stealth.png" width="1" height="1" alt="">
+
 `playwright-extra` and a patched browser both aim to make automation look human, from
 two different layers: `playwright-extra` injects JavaScript into the page to override
 what a script reads back; a patched browser changes the compiled engine itself, so

@@ -1,5 +1,7 @@
 # Is changing the user agent enough to avoid detection?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/is-changing-user-agent-enough.png" width="1" height="1" alt="">
+
 Short version: no. The user agent is one string the browser reports about itself, and
 every modern detector treats it as a claim to be checked rather than a fact to be
 recorded. It gets compared against half a dozen other surfaces that describe the same

@@ -1,5 +1,7 @@
 # speechSynthesis voices as a cross-platform fingerprint
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/speech-synthesis-voices-fingerprint.png" width="1" height="1" alt="">
+
 The Web Speech API has a small method that turns out to be a large tell.
 [`speechSynthesis.getVoices()`](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/getVoices)
 returns the list of text-to-speech voices the browser can use, and that list does not

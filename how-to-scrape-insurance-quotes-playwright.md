@@ -1,5 +1,7 @@
 # How to scrape insurance quotes with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-insurance-quotes-playwright.png" width="1" height="1" alt="">
+
 To scrape insurance quotes with Playwright, treat the quote as the output of the
 entire risk profile rather than of any one field: fill the whole multi-step form
 fresh for each profile instead of editing and resubmitting a partial one, wait for

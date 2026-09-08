@@ -1,5 +1,7 @@
 # Scrape an SPA that changes URL via history API
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-spa-history-url-changes-playwright.png" width="1" height="1" alt="">
+
 A single-page app does not load a new document when you move between views. It
 rewrites the address bar with `history.pushState`, swaps some DOM, and fetches the
 new view's data over XHR. The URL changes, but nothing that Playwright calls a

@@ -1,5 +1,7 @@
 # net::ERR_CONNECTION_RESET in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-connection-reset-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_CONNECTION_RESET` means the TCP connection was torn down with a reset
 packet, an RST, rather than a clean close. Something on the path decided the
 connection should stop existing right now, instead of finishing whatever request or

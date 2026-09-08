@@ -1,5 +1,7 @@
 # How to scrape snow reports with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-snow-reports-playwright.png" width="1" height="1" alt="">
+
 To scrape a snow report, normalise the **unit** at capture and keep each measurement
 point separate. A resort publishes several numbers that all look like "snow depth": base,
 mid-mountain, summit, new snow in 24 hours, new snow in 48 hours, season total. They are

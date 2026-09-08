@@ -1,5 +1,7 @@
 # Wait for a specific API response in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/wait-for-specific-api-response-playwright.png" width="1" height="1" alt="">
+
 To wait for a specific API response in Playwright, wrap the action that triggers the
 call in `page.expect_response` with a URL predicate that matches the request you want,
 then read `.json()` on the `Response` object it hands back - no DOM parsing involved.

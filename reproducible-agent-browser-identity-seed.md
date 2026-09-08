@@ -1,5 +1,7 @@
 # Give each AI agent a reproducible browser identity
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/reproducible-agent-browser-identity-seed.png" width="1" height="1" alt="">
+
 An agent that relaunches the browser between steps, or retries a task the next day,
 usually gets a brand new device each time: a different GPU string, a different canvas
 hash, a different screen, a different timezone. To anything watching, that is one

@@ -1,5 +1,7 @@
 # How to Read a Stealth-Browser Benchmark Without Being Misled
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-read-a-stealth-browser-benchmark.png" width="1" height="1" alt="">
+
 Say the conflict of interest first, because every comparison in this space has one and
 most don't say so: this project publishes comparison pages too, and they are written by
 the people who maintain the tool being compared. That does not make them wrong, but it

@@ -1,5 +1,7 @@
 # Playwright "Element Is Not Attached to the DOM"
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-element-not-attached-to-dom.png" width="1" height="1" alt="">
+
 ```
 Error: locator.click: Element is not attached to the DOM
 ```

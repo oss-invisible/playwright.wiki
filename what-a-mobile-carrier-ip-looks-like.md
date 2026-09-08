@@ -1,5 +1,7 @@
 # What does a mobile carrier IP look like to a site?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/what-a-mobile-carrier-ip-looks-like.png" width="1" height="1" alt="">
+
 A mobile carrier IP does not look like a home broadband line, and sites know the
 difference. It sits behind carrier-grade NAT, its ASN belongs to a mobile operator, it is
 shared by many real subscribers at once, and it changes without meaning. Those three

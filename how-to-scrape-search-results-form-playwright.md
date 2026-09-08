@@ -1,5 +1,7 @@
 # Scrape search results by driving a form in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-search-results-form-playwright.png" width="1" height="1" alt="">
+
 **To scrape search results from a form in Playwright, set the fields with `fill`, `type`
 and `select_option` so the page's own `input` and `change` handlers run, wait for the
 gated submit button to enable itself, then race the results container against the

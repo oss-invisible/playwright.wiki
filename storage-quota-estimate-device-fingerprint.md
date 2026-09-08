@@ -1,5 +1,7 @@
 # Does storage quota estimate reveal disk size?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/storage-quota-estimate-device-fingerprint.png" width="1" height="1" alt="">
+
 Partly, and it is one of the surfaces almost no stealth tool audits. When a page calls
 [`navigator.storage.estimate()`](https://developer.mozilla.org/en-US/docs/Web/API/StorageManager/estimate),
 the browser answers with two numbers: how much origin-scoped storage is already used,

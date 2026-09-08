@@ -1,5 +1,7 @@
 # invisible_playwright vs fingerprint-suite: injection vs engine
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-fingerprint-suite.png" width="1" height="1" alt="">
+
 **invisible_playwright and fingerprint-suite generate a browser fingerprint the
 same way - as one coherent statistical identity instead of a grab-bag of
 independently randomized fields - but apply it at different layers.**

@@ -1,5 +1,7 @@
 # Scrape local business results from a map with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-map-based-local-results-playwright.png" width="1" height="1" alt="">
+
 A map-based results list is not a page of rows you can paginate. It is a projection of
 whatever falls inside the current latitude and longitude bounding box, and the list only
 changes when the box changes. Pan the map, zoom the map, and the box moves, which fires a

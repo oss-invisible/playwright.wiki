@@ -1,5 +1,7 @@
 # How to scrape product reviews with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-product-reviews-playwright.png" width="1" height="1" alt="">
+
 To scrape product reviews with Playwright, open the reviews widget, confirm a real row
 rendered, drive its own sort and pagination, and read each review into plain Python
 before turning the page. The product HTML itself carries only a count and a star average,

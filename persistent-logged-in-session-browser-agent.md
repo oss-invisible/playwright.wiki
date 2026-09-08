@@ -1,5 +1,7 @@
 # Give a browser agent a persistent logged-in session
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/persistent-logged-in-session-browser-agent.png" width="1" height="1" alt="">
+
 An agent that authenticates at the start of every task is doing the one thing most
 likely to get an account flagged: logging in, over and over, from a session that
 remembers nothing about the last time. Each login is a fresh risk event, and a fresh

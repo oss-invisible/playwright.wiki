@@ -1,5 +1,7 @@
 # How to scrape printer-friendly pages with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-printer-friendly-pages-playwright.png" width="1" height="1" alt="">
+
 To scrape printer-friendly pages with Playwright, look for a separate print URL first, fall
 back to `page.emulate_media(media="print")` on the same document when there is no second
 URL, and choose between the two views with a diff that reads the same selector under both

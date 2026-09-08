@@ -1,5 +1,7 @@
 # Run stealth Playwright tests with pytest fixtures
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/stealth-playwright-tests-with-pytest-fixtures.png" width="1" height="1" alt="">
+
 If you drive a stealth browser from a Python test suite, you want two things that pull
 in opposite directions: launch the browser as few times as possible, because launching
 is the slow part, and give every test a clean, isolated identity, because shared state

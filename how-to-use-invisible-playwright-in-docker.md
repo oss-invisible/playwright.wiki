@@ -1,5 +1,7 @@
 # How to use invisible_playwright in Docker
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-use-invisible-playwright-in-docker.png" width="1" height="1" alt="">
+
 To run `invisible_playwright` in Docker, start from a maintained Playwright
 base image for the OS-level shared libraries, `pip install
 invisible-playwright`, fetch the patched Firefox engine at build time, and

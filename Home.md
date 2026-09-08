@@ -1,5 +1,7 @@
 # Browser fingerprinting and bot detection, from the source
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/Home.png" width="1" height="1" alt="">
+
 Documentation for [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
 plus a set of standalone explainers. Each one is written against the current source of
 the thing it describes, and several of them record something we got wrong first.

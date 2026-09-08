@@ -1,5 +1,7 @@
 # How to scrape store locator pages with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-store-locator-pages-playwright.png" width="1" height="1" alt="">
+
 To scrape a store locator with Playwright, treat it as a search over geography rather
 than a list to paginate: seed the search with a grid of points instead of a postcode
 list, capture the radius endpoint the page calls instead of parsing the rendered cards,

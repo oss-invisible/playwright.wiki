@@ -1,5 +1,7 @@
 # How to scrape size charts with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-size-charts-playwright.png" width="1" height="1" alt="">
+
 To scrape a size chart with Playwright, click the trigger that opens the modal or tab
 holding it, wait for the table instead of the trigger, record which unit the toggle had
 active at the moment you read the cells, detect whether measurements run along the rows or

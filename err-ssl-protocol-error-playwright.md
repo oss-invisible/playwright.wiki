@@ -1,5 +1,7 @@
 # net::ERR_SSL_PROTOCOL_ERROR in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-ssl-protocol-error-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_SSL_PROTOCOL_ERROR` means the TLS handshake itself failed at the protocol
 level, before the browser ever got to the step of evaluating whether a certificate is
 trustworthy. Chromium's own network error list defines it in five words, code -107, "An

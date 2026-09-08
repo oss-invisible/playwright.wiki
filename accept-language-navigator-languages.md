@@ -1,5 +1,7 @@
 # Accept-Language header vs navigator.languages
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/accept-language-navigator-languages.png" width="1" height="1" alt="">
+
 A real browser reports its preferred languages in two completely separate places. It
 sends an `Accept-Language` header on every HTTP request, decided by the network stack
 before any page runs. And it exposes `navigator.language` and `navigator.languages` to

@@ -1,5 +1,7 @@
 # How to scrape to JSON Lines with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-to-json-lines-playwright.png" width="1" height="1" alt="">
+
 **To scrape to JSON Lines with Playwright, write one `json.dumps` object per line and
 call `fh.flush()` after each write.** Every record is then a complete, valid line the
 moment it lands, so a mid-crawl crash costs you at most the single line in flight instead

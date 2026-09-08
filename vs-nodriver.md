@@ -1,5 +1,7 @@
 # Playwright stealth vs undetected-chromedriver and nodriver
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-nodriver.png" width="1" height="1" alt="">
+
 nodriver and undetected-chromedriver are Chrome-only automation tools with their
 own API, not Playwright forks, and neither claims to hide your IP or change your
 browser fingerprint. Choosing between them and a Playwright-based stealth setup is

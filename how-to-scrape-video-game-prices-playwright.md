@@ -1,5 +1,7 @@
 # How to scrape video game prices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-video-game-prices-playwright.png" width="1" height="1" alt="">
+
 To scrape video game prices with Playwright, key every row on the edition or SKU
 instead of the title text, capture the region and currency the storefront used to
 decide that price, record the final discounted price and the total percent-off

@@ -1,5 +1,7 @@
 # Playwright screenshot returns noise: readback fix
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-screenshot-returns-noise.png" width="1" height="1" alt="">
+
 [`page.screenshot()`](https://playwright.dev/python/docs/api/class-page#page-screenshot)
 returned a full-frame PNG of colored static, tens of
 megabytes of it, because a canvas anti-fingerprint defense also rewrote the

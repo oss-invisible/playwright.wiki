@@ -1,5 +1,7 @@
 # Does Playwright Support Firefox Stealth?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-support-firefox-stealth.png" width="1" height="1" alt="">
+
 Short answer: Playwright drives Firefox well, but it does not make Firefox
 stealthy. The bundled Firefox it launches is an ordinary build, and it exposes
 the same automation signals any driver would. Stealth is not something the

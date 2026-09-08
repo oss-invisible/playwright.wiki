@@ -1,5 +1,7 @@
 # navigator.platform and oscpu on a spoofed OS
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-platform-oscpu-consistency.png" width="1" height="1" alt="">
+
 The user agent gets all the attention, but it is not the only string that names your
 operating system. `navigator.platform`, `navigator.oscpu` and `navigator.appVersion`
 each carry an OS identity too, and in Firefox they come from a different place than the

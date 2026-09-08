@@ -1,5 +1,7 @@
 # IPv6 vs IPv4: which does your proxy expose?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ipv6-vs-ipv4-which-does-your-proxy-use.png" width="1" height="1" alt="">
+
 You set a proxy, an IP-echo page shows the proxy's IPv4, and you assume every request
 exits there. On a machine that has working IPv6 that assumption has a hole in it, and
 the hole is not in JavaScript or in WebRTC. It is one layer lower, in which network

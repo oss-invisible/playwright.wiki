@@ -1,5 +1,7 @@
 # ERR_HTTP2_PROTOCOL_ERROR in Playwright: causes and how to diagnose it
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-http2-protocol-error-playwright.png" width="1" height="1" alt="">
+
 `ERR_HTTP2_PROTOCOL_ERROR` means the client detected a violation of the HTTP/2 framing
 rules and killed the connection itself, usually with an `RST_STREAM` or `GOAWAY` frame
 carrying `PROTOCOL_ERROR`. It is not a timeout, not a DNS failure, and not on its own

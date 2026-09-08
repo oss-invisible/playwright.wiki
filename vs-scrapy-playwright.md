@@ -1,5 +1,7 @@
 # scrapy-playwright vs a patched Firefox for stealth
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-scrapy-playwright.png" width="1" height="1" alt="">
+
 This reads like a versus and it is not one. `scrapy-playwright` and a patched
 Firefox solve two different problems, and the useful setup uses both. Scrapy owns
 the crawl: the scheduler, the retry middleware, the item pipelines, the throttling.

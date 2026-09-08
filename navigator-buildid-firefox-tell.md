@@ -1,5 +1,7 @@
 # navigator.buildID and the stale build date tell
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-buildid-firefox-tell.png" width="1" height="1" alt="">
+
 Do not spoof `navigator.buildID`. It is a Firefox-only property that reports
 when the browser binary was compiled, and pinning it to a fixed constant on a
 current build creates a build date that disagrees with your version and engine.

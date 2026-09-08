@@ -1,5 +1,7 @@
 # Scraping with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-scraping-with-playwright.png" width="1" height="1" alt="">
+
 The rest of the Guides explain how a single surface gives you away. This group is the
 other direction: a concrete task, in order, with the code that does it and the specific
 thing that breaks it.

@@ -1,5 +1,7 @@
 # How to scrape EV charging availability with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-ev-charging-availability-playwright.png" width="1" height="1" alt="">
+
 To scrape charger availability, capture the **status feed** the map is drawing from,
 not the map, and stamp every reading with the time you took it. Availability is
 not an attribute of a charging point. It is a measurement that was true for a few

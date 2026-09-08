@@ -1,5 +1,7 @@
 # Playwright "Executable Doesn't Exist" After Install
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-executable-doesnt-exist.png" width="1" height="1" alt="">
+
 ```
 Error: browserType.launch: Executable doesn't exist at /root/.cache/ms-playwright/chromium-1140/chrome-linux/chrome
 ```

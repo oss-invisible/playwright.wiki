@@ -1,5 +1,7 @@
 # How to scrape live sports scores with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-live-sports-scores-playwright.png" width="1" height="1" alt="">
+
 To scrape live sports scores with Playwright, treat the score as one field inside a
 larger, time-stamped update instead of a number you read off the page: capture match
 state alongside the score so a 0-0 reading means something, timestamp each update against

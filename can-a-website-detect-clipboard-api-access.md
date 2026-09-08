@@ -1,5 +1,7 @@
 # Can a website detect Clipboard API access?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-a-website-detect-clipboard-api-access.png" width="1" height="1" alt="">
+
 Short version: a page can see that `navigator.clipboard` exists, and it can ask the
 Permissions API about `clipboard-read`, which answers with a state on Chromium and throws
 on Firefox, so either way it can observe your relationship with the clipboard. What it

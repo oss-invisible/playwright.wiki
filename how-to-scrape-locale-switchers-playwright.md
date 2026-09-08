@@ -1,5 +1,7 @@
 # How to scrape currency and locale switchers with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-locale-switchers-playwright.png" width="1" height="1" alt="">
+
 **To scrape currency and locale switchers with Playwright, work out which signal the site
 actually obeys before changing anything: move one signal per run (the cookie, the URL, the
 context locale, or the proxy exit), read back the final URL, the cookies and the rendered

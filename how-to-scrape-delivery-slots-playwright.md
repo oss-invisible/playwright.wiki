@@ -1,5 +1,7 @@
 # How to scrape delivery slots with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-delivery-slots-playwright.png" width="1" height="1" alt="">
+
 To scrape delivery slots with Playwright, set the postcode and the basket the reading
 belongs to, capture the grid response the page fetches per week instead of reading the
 rendered cells, and write every row with a UTC timestamp, the postcode, the basket state

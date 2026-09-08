@@ -1,5 +1,7 @@
 # How to scrape to CSV with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-to-csv-playwright.png" width="1" height="1" alt="">
+
 To scrape to CSV with Playwright, drive the page in a real browser, extract each row with
 `page.evaluate`, and write it with Python's `csv.DictWriter` using `encoding="utf-8-sig"`
 and `newline=""`. That pulls the JavaScript-rendered value a human actually sees and

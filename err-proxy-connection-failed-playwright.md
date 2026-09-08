@@ -1,5 +1,7 @@
 # net::ERR_PROXY_CONNECTION_FAILED in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-proxy-connection-failed-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_PROXY_CONNECTION_FAILED` means the browser could not open a connection to
 the proxy server itself. Chromium's own network error list defines it precisely:
 "Could not create a connection to the proxy server. An error occurred either in

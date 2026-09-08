@@ -1,5 +1,7 @@
 # How to scrape server-sent events with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-server-sent-events-playwright.png" width="1" height="1" alt="">
+
 **To scrape server-sent events with Playwright, do not reach for a network event at all:
 install a `page.add_init_script` that replaces `window.EventSource` and wraps `fetch`
 before any of the page's own scripts run, pair it with `page.expose_function` so each

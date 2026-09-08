@@ -1,5 +1,7 @@
 # How to download files with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-download-files-playwright.png" width="1" height="1" alt="">
+
 The Playwright download API is small and it is the whole story: wait for a
 download with `page.expect_download()`, then write the bytes with
 `download.save_as()`. There is nothing to learn beyond the upstream docs.

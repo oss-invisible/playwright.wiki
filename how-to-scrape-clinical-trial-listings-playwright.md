@@ -1,5 +1,7 @@
 # How to scrape clinical trial listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-clinical-trial-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape clinical trial listings with Playwright, timestamp every status read since the
 status field decays between visits, carry both the registry's own identifier and any
 international identifier the same trial carries in a different country's registry, keep

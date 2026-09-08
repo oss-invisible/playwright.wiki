@@ -1,5 +1,7 @@
 # Run invisible_playwright in Celery task workers
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-in-celery-workers.png" width="1" height="1" alt="">
+
 Running invisible_playwright inside Celery means launching one browser per
 worker process at startup and reusing it for every task, opening and closing
 a page per task, passing the seed as a task argument so retries stay

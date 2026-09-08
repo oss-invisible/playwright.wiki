@@ -1,5 +1,7 @@
 # Does Playwright Change My Browser Fingerprint?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-change-my-fingerprint.png" width="1" height="1" alt="">
+
 Short version: no. Stock Playwright launches a browser and hands you whatever that
 browser reports on the machine it runs on. It does not randomize the fingerprint, it
 does not repair it, and it does not make it look like anything other than what it is.

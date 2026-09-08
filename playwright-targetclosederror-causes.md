@@ -1,5 +1,7 @@
 # Playwright TargetClosedError: the causes and the fixes
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-targetclosederror-causes.png" width="1" height="1" alt="">
+
 `TargetClosedError` means the thing Playwright was talking to went away. The client
 had a live connection to a browser or a page, the other end vanished, and the next
 call you made threw. That is all the error itself tells you, which is why the top

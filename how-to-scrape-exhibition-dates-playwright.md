@@ -1,5 +1,7 @@
 # How to scrape museum and gallery exhibition dates with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-exhibition-dates-playwright.png" width="1" height="1" alt="">
+
 To scrape museum and gallery exhibition dates with Playwright, read the run as a range
 instead of a point: pull `startDate` and `endDate` from the page's own Event node instead
 of a single displayed date, key each run by the pair of exhibition and venue so a touring

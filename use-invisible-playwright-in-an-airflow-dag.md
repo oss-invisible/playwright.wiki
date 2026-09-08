@@ -1,5 +1,7 @@
 # Use invisible_playwright in an Airflow DAG
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/use-invisible-playwright-in-an-airflow-dag.png" width="1" height="1" alt="">
+
 Airflow is a scheduler, not a browser. It gives you retries, dependencies and a
 calendar; it does not touch the fingerprint your browser presents or the address your
 requests leave from. So the useful question is not "does invisible_playwright work with

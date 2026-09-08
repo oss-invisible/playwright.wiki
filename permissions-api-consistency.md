@@ -1,5 +1,7 @@
 # Permissions API: the two answers that must agree
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/permissions-api-consistency.png" width="1" height="1" alt="">
+
 **The [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) and [`Notification.permission`](https://developer.mozilla.org/en-US/docs/Web/API/Notification/permission_static) describe the same permission state
 through two code paths, and a real browser gives the same answer both ways.** When they
 disagree - classically `Notification.permission` says `denied` while

@@ -1,5 +1,7 @@
 # Web Scraping Proxy Costs: Build vs. Buy Your Stealth Stack
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/web-scraping-proxy-costs-build-vs-buy.png" width="1" height="1" alt="">
+
 Almost every published "build vs. buy" comparison in this space is written by a company
 selling the buy side, and it shows in the numbers: a precise, large multi-year total for
 building it yourself next to a vague or absent total for their own service, in the same

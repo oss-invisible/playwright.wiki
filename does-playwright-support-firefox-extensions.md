@@ -1,5 +1,7 @@
 # Does Playwright Support Firefox Extensions?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-support-firefox-extensions.png" width="1" height="1" alt="">
+
 Not the way it supports them on Chromium. Playwright's documented extension-loading
 API, a persistent context launched with `--disable-extensions-except` and
 `--load-extension`, is explicitly Chromium-only, and Firefox has no first-class

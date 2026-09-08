@@ -1,5 +1,7 @@
 # What bot.sannysoft.com actually checks, row by row
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/sannysoft-explained.png" width="1" height="1" alt="">
+
 bot.sannysoft.com runs three groups of checks: a legacy pass/fail table of automation
 flags, an unscored dump of `navigator` and `screen` properties, and a set of canvas
 tests that quietly run twice, once in the page and once inside an iframe, then compare

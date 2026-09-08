@@ -1,5 +1,7 @@
 # Record a Playwright trace to debug a failed scrape
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/record-playwright-trace-debug-scraper.png" width="1" height="1" alt="">
+
 A scrape that fails once in twenty runs is the worst kind to debug, because by the
 time you read the exception the page is gone. The selector timed out, the process
 exited, and all you have is a line number and a stack trace that tells you where the

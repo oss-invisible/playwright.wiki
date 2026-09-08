@@ -1,5 +1,7 @@
 # crawl4ai stealth mode and custom browser engines
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/crawl4ai-stealth-custom-browser.png" width="1" height="1" alt="">
+
 crawl4ai cannot launch a custom (patched) browser binary today, because its
 `BrowserConfig` has no `executable_path` field, so `browser_type="firefox"` always gets
 Playwright's own managed Firefox build. crawl4ai ships two anti-detection features and a

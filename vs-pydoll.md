@@ -1,5 +1,7 @@
 # pydoll vs invisible_playwright: CDP without a driver
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-pydoll.png" width="1" height="1" alt="">
+
 pydoll is an actively developed async Python library that automates Chrome by
 speaking the Chrome DevTools Protocol directly, with no chromedriver or WebDriver
 binary in the loop. Removing that binary removes a whole category of classic driver

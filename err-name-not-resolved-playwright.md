@@ -1,5 +1,7 @@
 # net::ERR_NAME_NOT_RESOLVED in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-name-not-resolved-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_NAME_NOT_RESOLVED` means DNS resolution of a hostname failed outright.
 Chromium's own network error list defines it in five words: "the host name could not
 be resolved." `page.goto()` throws it before any connection to a destination or a

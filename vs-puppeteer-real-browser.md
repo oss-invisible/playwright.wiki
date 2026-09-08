@@ -1,5 +1,7 @@
 # puppeteer-real-browser vs invisible_playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-puppeteer-real-browser.png" width="1" height="1" alt="">
+
 Both projects exist to answer the same complaint: a real page and an automated
 one come back different, and the automated one loses. They take opposite routes
 to that goal, and the route is the whole story. This page is where each one puts

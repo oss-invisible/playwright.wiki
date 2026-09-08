@@ -1,5 +1,7 @@
 # zendriver vs invisible_playwright: Chrome CDP vs Firefox
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-zendriver.png" width="1" height="1" alt="">
+
 These two tools solve overlapping problems from opposite ends, so "which is
 better" is the wrong question. One removes the signals that announce
 *automation*. The other builds a browser that reads as a genuine *machine* at

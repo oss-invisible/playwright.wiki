@@ -1,5 +1,7 @@
 # How to generate a PDF with Playwright and Firefox
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-generate-pdf-with-playwright-firefox.png" width="1" height="1" alt="">
+
 To generate a PDF with Playwright on a Firefox engine you cannot use `page.pdf()`: it is
 Chromium-only and raises on Firefox. Use one of two routes that do run on Firefox - a
 full-page screenshot wrapped into a PDF (a faithful image, no selectable text), or a

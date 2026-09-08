@@ -1,5 +1,7 @@
 # ERR_TUNNEL_CONNECTION_FAILED in Playwright: what it means and how to fix it
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-tunnel-connection-failed-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_TUNNEL_CONNECTION_FAILED` means the browser tried to open an HTTP CONNECT
 tunnel through your proxy for an HTTPS destination, and the proxy would not complete
 it. `page.goto()` throws it, the navigation never gets a response, and the error tells

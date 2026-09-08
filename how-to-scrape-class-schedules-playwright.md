@@ -1,5 +1,7 @@
 # How to scrape fitness class schedules with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-class-schedules-playwright.png" width="1" height="1" alt="">
+
 To scrape fitness class schedules with Playwright, read each row into a natural key
 of studio, class name, room and start time instead of trusting the row's own
 occurrence id, fetch spots remaining and waitlist state from the separate endpoints

@@ -1,5 +1,7 @@
 # invisible_playwright vs Ulixee Hero
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-ulixee-hero.png" width="1" height="1" alt="">
+
 invisible_playwright and Ulixee Hero both automate a browser that reads as an ordinary
 one, but they differ in where the fingerprint is produced. Ulixee Hero replays real-browser
 data captured in its datasets onto a stock headless Chromium at the automation layer;

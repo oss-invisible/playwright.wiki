@@ -1,5 +1,7 @@
 # WebGL shader precision as a fingerprint surface
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webgl-shader-precision-fingerprint.png" width="1" height="1" alt="">
+
 WebGL shader precision is a third browser-fingerprinting surface, read with
 `getShaderPrecisionFormat` and hashed separately from the numeric `getParameter` limits and
 the `getSupportedExtensions` list. It is the component most likely to reveal a browser

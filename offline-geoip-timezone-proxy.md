@@ -1,5 +1,7 @@
 # Offline timezone resolution from a proxy exit IP
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/offline-geoip-timezone-proxy.png" width="1" height="1" alt="">
+
 The wrapper resolves the browser timezone offline: it reads the proxy exit IP once, over
 the proxy it was already using, and maps that IP to an [IANA timezone](https://www.iana.org/time-zones) against a locally
 cached geolocation database, with no per-launch call to a geolocation service. That keeps

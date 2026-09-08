@@ -1,5 +1,7 @@
 # Your renderer string says NVIDIA. Your pixels say software.
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/renderer-string-vs-render.png" width="1" height="1" alt="">
+
 A story about a detection flag we chased in the wrong direction for a while, and the
 general lesson underneath it, which is the most expensive one in this area:
 

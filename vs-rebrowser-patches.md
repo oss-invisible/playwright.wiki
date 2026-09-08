@@ -1,5 +1,7 @@
 # invisible_playwright vs rebrowser-patches: the same CDP fix
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-rebrowser-patches.png" width="1" height="1" alt="">
+
 **invisible_playwright and rebrowser-patches do not compete; they work at
 different layers.** rebrowser-patches fixes a Chromium CDP leak (`Runtime.enable`)
 inside Puppeteer and Playwright's own source, while invisible_playwright patches

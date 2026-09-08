@@ -1,5 +1,7 @@
 # Using the engine from Go, Java, C#, Ruby and Rust
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/other-languages.png" width="1" height="1" alt="">
+
 The package is Python. The engine is not, and you can drive this patched Firefox from
 Go, Java, C#, Ruby or Rust, because every
 official Playwright binding exposes the two launch options it needs. Python is how

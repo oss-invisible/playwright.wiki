@@ -1,5 +1,7 @@
 # Does clearing cookies stop fingerprint tracking?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-clearing-cookies-stop-fingerprinting.png" width="1" height="1" alt="">
+
 Short version: no. Clearing cookies deletes something the site handed you and asked
 you to hold. Fingerprinting never handed you anything to delete. It reads what your
 browser is, every time you show up, and rebuilds the same identifier from scratch.

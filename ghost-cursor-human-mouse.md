@@ -1,5 +1,7 @@
 # ghost-cursor human mouse paths with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ghost-cursor-human-mouse.png" width="1" height="1" alt="">
+
 Two things get a session flagged, and they are not the same thing. One is what the
 browser reports about itself: the GPU, the fonts, the screen, the driver flags. The
 other is what the browser does once it is on the page: where the pointer goes, how

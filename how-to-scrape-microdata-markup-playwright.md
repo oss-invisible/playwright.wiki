@@ -1,5 +1,7 @@
 # How to scrape microdata and RDFa markup with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-microdata-markup-playwright.png" width="1" height="1" alt="">
+
 To scrape microdata and RDFa markup with Playwright, walk the DOM yourself: select
 every element carrying `itemscope` that does not also carry `itemprop`, gather its
 properties including the ones `itemref` pulls in from elsewhere in the document, and

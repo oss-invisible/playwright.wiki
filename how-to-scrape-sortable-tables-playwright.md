@@ -1,5 +1,7 @@
 # How to scrape sortable data tables with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-sortable-tables-playwright.png" width="1" height="1" alt="">
+
 To scrape a sortable data table with Playwright, read the rows once in their default
 order keyed on a stable row identifier, treat the `aria-sort` attribute (never a count
 of clicks) as the only trustworthy signal of the current sort state, and sort the

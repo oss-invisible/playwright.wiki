@@ -1,5 +1,7 @@
 # speechSynthesis.getVoices() returns an empty array
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/speech-synthesis-voices.png" width="1" height="1" alt="">
+
 There are two separate problems hiding behind the same symptom, and the fixes have
 nothing to do with each other.
 

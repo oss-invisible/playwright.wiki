@@ -1,5 +1,7 @@
 # How to scrape GraphQL endpoints with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-graphql-endpoints-playwright.png" width="1" height="1" alt="">
+
 To scrape GraphQL endpoints with Playwright, stop filtering on the URL and filter on the
 operation name inside the POST body: read `response.request.post_data`, key each captured
 response by its `operationName`, parse the payload along the exact field names the sent

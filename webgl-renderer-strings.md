@@ -1,5 +1,7 @@
 # Firefox WebGL renderer strings: what ANGLE reports
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webgl-renderer-strings.png" width="1" height="1" alt="">
+
 [`UNMASKED_VENDOR_WEBGL` and `UNMASKED_RENDERER_WEBGL`](https://developer.mozilla.org/en-US/docs/Web/API/WEBGL_debug_renderer_info) name your graphics hardware in
 plain text, and they decide more than people expect. This is what Firefox reports on
 each platform, why it says ANGLE and Google Inc. on Windows, and why a software

@@ -1,5 +1,7 @@
 # How to scrape course catalogs with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-course-catalogs-playwright.png" width="1" height="1" alt="">
+
 To scrape a course catalog with Playwright, treat it as a four-level tree instead of a
 list of courses: walk department to course to section to meeting time, pin the term in
 the query string so every request describes the same academic period, read seat counts

@@ -1,5 +1,7 @@
 # Can a website detect a virtual machine?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-a-website-detect-a-virtual-machine.png" width="1" height="1" alt="">
+
 Short version: a website cannot see your hypervisor directly, but it can read a
 handful of browser-visible values that a virtual machine or a cloud instance tends to
 get wrong, and it can add them up into a VM-likelihood score. So the honest answer is

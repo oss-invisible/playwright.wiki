@@ -1,5 +1,7 @@
 # Playwright mobile emulation on Firefox and isMobile
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-firefox-mobile-emulation.png" width="1" height="1" alt="">
+
 Playwright mobile emulation does not work on Firefox the way it does on Chromium. The
 `isMobile` option is unsupported by Playwright on Firefox, so an iPhone-class device
 preset raises an error instead of applying, and the screen size is owned by the seeded

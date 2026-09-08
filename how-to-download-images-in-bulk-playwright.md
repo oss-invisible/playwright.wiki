@@ -1,5 +1,7 @@
 # How to download images in bulk with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-download-images-in-bulk-playwright.png" width="1" height="1" alt="">
+
 To download images in bulk with Playwright reliably, resolve each image's
 full-resolution URL from `srcset` or `data-src` after triggering the lazy load, then
 fetch the bytes through the page's own request context (`page.request`) so every request

@@ -1,5 +1,7 @@
 # WebRTC ICE candidate spoofing: the fields that give it away
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webrtc-ice-candidate-spoofing.png" width="1" height="1" alt="">
+
 Every guide about hiding your address in WebRTC stops at the address. Rewrite the
 server-reflexive candidate to say the proxy's IP and you are done.
 

@@ -1,5 +1,7 @@
 # How to scrape event and ticket listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-event-and-ticket-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape event and ticket listings with Playwright, wait for the availability request
 instead of the initial HTML, attach each event's declared source timezone and store UTC
 alongside it, step the calendar widget to reach future dates, and poll the state attribute

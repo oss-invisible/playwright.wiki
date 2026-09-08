@@ -1,5 +1,7 @@
 # navigator.vendor and productSub: the Firefox tells
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-vendor-productsub-firefox.png" width="1" height="1" alt="">
+
 On a real Firefox, `navigator.vendor` is the empty string `""` and
 `navigator.productSub` is the frozen literal `"20100101"`; on the Chromium family they are
 `"Google Inc."` and `"20030107"`. Both are read-only brand constants baked into the engine,

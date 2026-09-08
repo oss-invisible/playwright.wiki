@@ -1,5 +1,7 @@
 # Playwright persistent profile: what it fixes and breaks
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/persistent-profiles.png" width="1" height="1" alt="">
+
 A persistent profile solves a real problem: logging in once instead of every run. It
 also carries three traps, one of which silently switches off protection you believe you
 have, and none of them appear in the guides about keeping sessions alive.

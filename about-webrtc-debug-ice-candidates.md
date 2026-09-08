@@ -1,5 +1,7 @@
 # about:webrtc: read your real ICE candidates
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/about-webrtc-debug-ice-candidates.png" width="1" height="1" alt="">
+
 A public leak site gives you a verdict and a couple of IP strings. Firefox ships a
 page that gives you the raw material behind that verdict: every
 [ICE candidate](https://datatracker.ietf.org/doc/html/rfc8445) the

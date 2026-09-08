@@ -1,5 +1,7 @@
 # How to scrape fuel prices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-fuel-prices-playwright.png" width="1" height="1" alt="">
+
 To scrape fuel prices, set the location **explicitly** and keep three things with every
 number: the grade, the unit, and who reported it. A fuel price page answers a question
 about a place, so the page has to decide where you are before it can show you anything,

@@ -1,5 +1,7 @@
 # Combine invisible_playwright with httpx for speed
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/combine-invisible-playwright-with-httpx-for-speed.png" width="1" height="1" alt="">
+
 A browser is expensive. It starts a process, renders a page, runs the site's
 JavaScript, and holds memory the whole time. If you need one page a minute that is fine.
 If you need a thousand JSON responses from an endpoint the site already exposes, paying

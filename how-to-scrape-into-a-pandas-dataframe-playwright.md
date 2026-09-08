@@ -1,5 +1,7 @@
 # How to scrape into a pandas DataFrame with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-into-a-pandas-dataframe-playwright.png" width="1" height="1" alt="">
+
 **To scrape into a pandas DataFrame with Playwright, hand `read_html` the browser's
 rendered `page.content()` string instead of a URL, then set the column dtypes yourself
 instead of trusting the ones it guesses.** Those two moves fix the two ways `read_html`

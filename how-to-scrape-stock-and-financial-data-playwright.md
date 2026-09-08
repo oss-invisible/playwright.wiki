@@ -1,5 +1,7 @@
 # How to scrape stock and financial data with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-stock-and-financial-data-playwright.png" width="1" height="1" alt="">
+
 A financial quote page is three different data sources wearing one layout, and the
 mistake almost everyone makes is scraping all three the same way. The fundamentals sit
 in a table and hold still. The live price does not live in the DOM in any stable sense:

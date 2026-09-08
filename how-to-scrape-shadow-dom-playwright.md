@@ -1,5 +1,7 @@
 # How to scrape shadow DOM content with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-shadow-dom-playwright.png" width="1" height="1" alt="">
+
 Playwright locators already cross open shadow roots, so you do not need a special
 traversal helper to scrape shadow DOM content. A `css=` or text selector reaches into a
 web component with no extra API, because the selector engine descends through open roots

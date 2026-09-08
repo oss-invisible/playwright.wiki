@@ -1,5 +1,7 @@
 # Run invisible_playwright in GitHub Actions CI
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-in-github-actions.png" width="1" height="1" alt="">
+
 The integration is undramatic, which is the good news. On a hosted runner the engine
 downloads itself on first use, `headless=True` behaves, and stock Playwright code runs
 unchanged. You can have a green job in ten minutes.

@@ -1,5 +1,7 @@
 # Run parallel browser agents with distinct fingerprints
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/parallel-browser-agents-distinct-fingerprints.png" width="1" height="1" alt="">
+
 You want to run several browser agents at once, each looking like a different person
 on a different machine. The direct answer: give every agent its own process and its
 own seed, and each process derives a full, internally-consistent set of fingerprint

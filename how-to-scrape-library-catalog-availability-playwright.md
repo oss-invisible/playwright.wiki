@@ -1,5 +1,7 @@
 # How to scrape library catalog availability with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-library-catalog-availability-playwright.png" width="1" height="1" alt="">
+
 To scrape catalogue availability, read the **holdings table**, not the title page. A
 library record is one work with many physical copies, each at a branch, each with its own
 status, and the headline "Available" on the record page is a summary that hides which

@@ -1,5 +1,7 @@
 # How to extract Open Graph and meta tags with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-open-graph-metadata-playwright.png" width="1" height="1" alt="">
+
 To extract Open Graph and meta tags with Playwright, read the rendered `<head>` after
 JavaScript has run: query both `<meta property>` and `<meta name>` elements, take each
 `content` attribute, resolve a relative `og:image` against `page.url`, and fall back to

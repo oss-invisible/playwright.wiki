@@ -1,5 +1,7 @@
 # hCaptcha Enterprise vs Standard
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/hcaptcha-enterprise-vs-standard.png" width="1" height="1" alt="">
+
 This page assumes you already know how hCaptcha's two-stage mechanism works, the
 invisible risk pass and the visual puzzle it escalates to when that pass is unsure.
 [That is covered in full on its own page](hcaptcha-explained), and this one does not

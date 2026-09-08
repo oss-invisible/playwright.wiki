@@ -1,5 +1,7 @@
 # navigator.maxTouchPoints and pointer consistency
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-maxtouchpoints-pointer.png" width="1" height="1" alt="">
+
 On a spoofed desktop, [`navigator.maxTouchPoints`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/maxTouchPoints) should read `0`, and the CSS
 pointer media queries have to agree with it: [`(pointer: fine)`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer) and
 `(any-hover: hover)` match, while [`(any-pointer: coarse)`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/any-pointer) is false. A

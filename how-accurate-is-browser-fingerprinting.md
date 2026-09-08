@@ -1,5 +1,7 @@
 # How accurate is browser fingerprinting?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-accurate-is-browser-fingerprinting.png" width="1" height="1" alt="">
+
 Accurate at what, exactly. Fingerprinting is not one measurement, and "how accurate is
 it" collapses two different questions that pull in opposite directions: can this browser
 be told apart from every other browser, and will it still look like the same browser an

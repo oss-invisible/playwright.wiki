@@ -1,5 +1,7 @@
 # Playwright 1.62: Headless No Longer Shares the OS Clipboard
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-162-clipboard-isolation-headless.png" width="1" height="1" alt="">
+
 Playwright 1.62, released 24 July 2026, changed a detail easy to overlook and
 occasionally expensive to hit: a headless browser calling `navigator.clipboard` used
 to read and write the actual clipboard of the machine it ran on. Playwright's own

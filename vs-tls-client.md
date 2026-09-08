@@ -1,5 +1,7 @@
 # tls-client vs a real browser: when TLS is enough
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-tls-client.png" width="1" height="1" alt="">
+
 `tls-client` is a Go library with Python bindings that reproduces a browser's TLS
 handshake and HTTP/2 settings at the socket level. It is a genuinely good tool, and for
 a large class of targets it is the *right* tool, lighter and faster than anything that

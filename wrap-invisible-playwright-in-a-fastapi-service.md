@@ -1,5 +1,7 @@
 # Wrap invisible_playwright in a FastAPI service
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/wrap-invisible-playwright-in-a-fastapi-service.png" width="1" height="1" alt="">
+
 To wrap invisible_playwright in a FastAPI service, start one browser in the
 app's lifespan instead of one per request, hand each incoming request a fresh
 page from it, bound concurrency with an asyncio semaphore, and return the

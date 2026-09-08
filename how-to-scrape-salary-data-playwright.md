@@ -1,5 +1,7 @@
 # How to scrape salary and pay scale data with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-salary-data-playwright.png" width="1" height="1" alt="">
+
 To scrape salary and pay scale data with Playwright, expand any tooltip or collapsed row
 before you read a figure, keep the period, currency, and base-versus-total flag attached
 to every value, store a range as two numbers instead of a collapsed midpoint, and tag

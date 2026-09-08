@@ -1,5 +1,7 @@
 # Firefox launches but Playwright can't drive it: packaging gap
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/juggler-missing-packaged-build.png" width="1" height="1" alt="">
+
 A Firefox build that launches, renders a page, and takes a screenshot from the command
 line looks like a working build. Handing that same binary to Playwright can still fail
 immediately, with an error that has nothing to do with the page and everything to do

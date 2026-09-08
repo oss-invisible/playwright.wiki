@@ -1,5 +1,7 @@
 # How to scrape social media profiles with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-social-media-profiles-playwright.png" width="1" height="1" alt="">
+
 A profile page looks like a simple list of posts. It is one of the harder things to
 scrape correctly, for three reasons that are all invisible until you hit them: the feed
 is virtualized so most of it is never in the DOM at once, the numbers you want are

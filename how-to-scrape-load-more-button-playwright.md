@@ -1,5 +1,7 @@
 # Scrape load-more button pages with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-load-more-button-playwright.png" width="1" height="1" alt="">
+
 **To scrape a load-more list with Playwright, hold the button as a
 `page.locator()` instead of a captured element, click it in a loop, wait for the
 item count to grow after each click, and stop when the button disappears or goes

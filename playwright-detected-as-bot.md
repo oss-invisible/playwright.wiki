@@ -1,5 +1,7 @@
 # Playwright detected as a bot: the checklist to fix it
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-detected-as-bot.png" width="1" height="1" alt="">
+
 A troubleshooting order for when automation gets a different page than a human does.
 It is written for Playwright but almost none of it is Playwright-specific.
 

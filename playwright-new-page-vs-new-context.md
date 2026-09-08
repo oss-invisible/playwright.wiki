@@ -1,5 +1,7 @@
 # Playwright new_page vs new_context: the viewport tell
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-new-page-vs-new-context.png" width="1" height="1" alt="">
+
 **The difference between `new_page` and `new_context` is who owns the context
 settings.** `new_context` hands you a fresh, isolated browser profile and lets you
 set its viewport, device pixel ratio and colour scheme yourself. `new_page`

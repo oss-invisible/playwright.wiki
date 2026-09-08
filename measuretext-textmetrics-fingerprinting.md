@@ -1,5 +1,7 @@
 # measureText and TextMetrics as a fingerprinting surface
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/measuretext-textmetrics-fingerprinting.png" width="1" height="1" alt="">
+
 [`CanvasRenderingContext2D.measureText()`](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/measureText) is a fingerprinting surface: it returns a
 [`TextMetrics`](https://developer.mozilla.org/en-US/docs/Web/API/TextMetrics) object whose ten-plus numbers depend on the exact font file, shaping engine
 and rendering backend, so the same probe string measures differently across platforms and

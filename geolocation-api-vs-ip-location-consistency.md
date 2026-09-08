@@ -1,5 +1,7 @@
 # Geolocation API vs IP location: keep them consistent
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/geolocation-api-vs-ip-location-consistency.png" width="1" height="1" alt="">
+
 A site that cares where you are does not read one location. It reads three, from three
 different mechanisms, and then checks whether they agree. Grant a page precise
 coordinates in one country while your traffic leaves from another, and you have handed

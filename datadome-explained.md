@@ -1,5 +1,7 @@
 # How DataDome's bot detection actually works
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/datadome-explained.png" width="1" height="1" alt="">
+
 DataDome is not a library you install and read the source of. It is a paid
 service run partly on its own servers, so most of what circulates about it
 online is reverse-engineered from the outside rather than read from a

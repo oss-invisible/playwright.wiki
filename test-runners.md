@@ -1,5 +1,7 @@
 # Cypress, WebdriverIO, TestCafe and Nightwatch integration
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/test-runners.png" width="1" height="1" alt="">
+
 Four test runners, four mechanisms, and they do not all carry the same amount.
 Verified from source on 2026-07-27. None of the four mentions this project, so
 nothing here is a correction of somebody else's page.

@@ -1,5 +1,7 @@
 # Can scrollbar width reveal my operating system?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/scrollbar-width-reveals-operating-system.png" width="1" height="1" alt="">
+
 Short version: yes, it can, and it does it without touching a single `navigator`
 property. A classic Windows scrollbar is about seventeen pixels wide. An overlay
 scrollbar, the kind that fades in over the content and reserves no space, is zero

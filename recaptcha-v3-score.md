@@ -1,5 +1,7 @@
 # reCAPTCHA v3 score: why a fresh browser scores badly
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/recaptcha-v3-score.png" width="1" height="1" alt="">
+
 reCAPTCHA v3 does not give you a puzzle. It gives the site a number between 0.0 and
 1.0, and a clean automated browser tends to land at the bottom of that range even when
 every fingerprint check it faces comes back clean.

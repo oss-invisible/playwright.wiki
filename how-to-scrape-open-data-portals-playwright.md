@@ -1,5 +1,7 @@
 # How to scrape open data portals with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-open-data-portals-playwright.png" width="1" height="1" alt="">
+
 **To scrape an open data portal with Playwright, identify which catalogue product it runs
 before writing a single selector: probe `/api/3/action/package_search`,
 `/api/explore/v2.1/catalog/datasets` and `/api/feed/dcat-us/1.1.json` on the portal host,

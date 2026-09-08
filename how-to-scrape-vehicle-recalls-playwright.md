@@ -1,5 +1,7 @@
 # How to scrape vehicle recall notices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-vehicle-recalls-playwright.png" width="1" height="1" alt="">
+
 **To scrape vehicle recall notices with Playwright, key every row to the campaign
 identifier plus the range it applies to, a VIN range or a build-date range and never a
 model name, carry the notice revision so an amended notice updates that row instead of

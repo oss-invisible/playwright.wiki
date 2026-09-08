@@ -1,5 +1,7 @@
 # hCaptcha, Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/hcaptcha-explained.png" width="1" height="1" alt="">
+
 hCaptcha is a real captcha, not a background score wearing a captcha's name. Most of the
 time a visitor never sees it: an invisible pass runs first and only escalates to a
 visible puzzle when that pass is unsure. When it escalates, the puzzle is an actual

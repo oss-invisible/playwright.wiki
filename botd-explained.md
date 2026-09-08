@@ -1,5 +1,7 @@
 # What BotD actually detects, and what it does not
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/botd-explained.png" width="1" height="1" alt="">
+
 BotD is the open-source bot detector from the FingerprintJS team. It is small, it is
 readable, and reading it changes how you think about this problem, because most of
 its nineteen detectors are not looking for automation at all.

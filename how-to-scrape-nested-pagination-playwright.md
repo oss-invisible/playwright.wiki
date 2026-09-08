@@ -1,5 +1,7 @@
 # Scrape nested pagination with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-nested-pagination-playwright.png" width="1" height="1" alt="">
+
 To scrape nested pagination with Playwright, treat it as a loop inside a loop: carry an
 outer cursor over the containers and an inner page number within each, read the whole outer
 level into plain data before you descend so an inner navigation cannot lose your place, and

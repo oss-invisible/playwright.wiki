@@ -1,5 +1,7 @@
 # Is Playwright headless detectable? What sites check
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/is-playwright-headless-detectable.png" width="1" height="1" alt="">
+
 Historically, yes, and for a specific reason: headless mode used to answer several
 questions differently from a browser with a window on screen. The honest short version is
 that headless is only as detectable as the difference between its output and a real

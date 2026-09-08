@@ -1,5 +1,7 @@
 # How to scrape deals and coupon codes with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-deals-and-coupon-codes-playwright.png" width="1" height="1" alt="">
+
 To scrape deals and coupon codes with Playwright, drive a real browser that fires a trusted
 click on each card's reveal button, then capture the code from wherever the click sends it
 (a new tab, the clipboard, or an XHR response) and read expiry from the card's data

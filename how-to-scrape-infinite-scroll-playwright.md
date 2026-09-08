@@ -1,5 +1,7 @@
 # How to scrape infinite scroll pages with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-infinite-scroll-playwright.png" width="1" height="1" alt="">
+
 Most infinite-scroll code looks the same: scroll down, sleep a couple of seconds, scroll
 again, repeat a fixed number of times. It works on the page you tested it on and breaks
 on the next one, because a fixed sleep is a guess about a network and a render pipeline

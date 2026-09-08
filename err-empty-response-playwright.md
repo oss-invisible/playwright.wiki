@@ -1,5 +1,7 @@
 # net::ERR_EMPTY_RESPONSE in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-empty-response-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_EMPTY_RESPONSE` means the connection to the server was made, the request went
 out, and the server closed the connection without sending anything back at all: no
 status line, no headers, no body. Chromium's own network error list defines it exactly

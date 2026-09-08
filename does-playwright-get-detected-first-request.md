@@ -1,5 +1,7 @@
 # Does Playwright Get Detected on the First Request?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-get-detected-first-request.png" width="1" height="1" alt="">
+
 Yes, it can, and the surprising part is that it can happen before a single line
 of your page's JavaScript runs. People picture detection as something that
 inspects `navigator.webdriver` or reads a canvas hash after the page loads. Those

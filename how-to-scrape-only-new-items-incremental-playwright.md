@@ -1,5 +1,7 @@
 # Incremental scraping: only new items since last run
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-only-new-items-incremental-playwright.png" width="1" height="1" alt="">
+
 **To scrape only the new items instead of the whole feed, keep the id of the newest item
 you already have as a high-water mark, walk the feed newest-first on each run, and stop the
 moment you reach that id.** Everything above it is new; everything from it down you already

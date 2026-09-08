@@ -1,5 +1,7 @@
 # TLS fingerprint vs User-Agent: the contradiction
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/tls-fingerprint-user-agent-mismatch.png" width="1" height="1" alt="">
+
 Most advice about TLS fingerprinting stops at "your handshake looks automated". That
 frames the problem as one value being wrong in isolation, which is not usually what
 gets a session blocked. The sharper failure is a disagreement: the User-Agent string

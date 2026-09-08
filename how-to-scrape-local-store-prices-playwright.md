@@ -1,5 +1,7 @@
 # How to scrape location-based store prices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-local-store-prices-playwright.png" width="1" height="1" alt="">
+
 To scrape location-based store prices with Playwright, drive the store or ZIP picker
 first, read the location cookie back to confirm the site accepted it, then crawl with
 your proxy exit and browser timezone pointed at the same region as the store. Skip that

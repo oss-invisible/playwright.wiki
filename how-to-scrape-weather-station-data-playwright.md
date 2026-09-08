@@ -1,5 +1,7 @@
 # How to scrape weather station data with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-weather-station-data-playwright.png" width="1" height="1" alt="">
+
 To scrape weather station data with Playwright, capture the underlying observation
 feed instead of parsing the rendered table, convert every timestamp to UTC once using
 the offset the feed itself carries, keep each reading tagged with a station id, a

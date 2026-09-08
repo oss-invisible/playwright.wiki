@@ -1,5 +1,7 @@
 # The ChromeDriver `cdc_` variable, and why renaming it fails
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cdc-variable-explained.png" width="1" height="1" alt="">
+
 **The `cdc_` variable is a property that ChromeDriver injects into every page it
 controls, and its presence is a one-line test for Selenium automation. Renaming the
 string in the binary hides it from a check that greps for the exact prefix, but not

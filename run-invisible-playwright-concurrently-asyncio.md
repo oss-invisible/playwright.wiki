@@ -1,5 +1,7 @@
 # Run invisible_playwright concurrently with asyncio
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-concurrently-asyncio.png" width="1" height="1" alt="">
+
 The async API lets one launched browser hold many pages and contexts at once, and
 `asyncio.gather` lets them make progress together instead of one after another. That is
 a throughput change. It makes a run finish faster. It is worth being clear up front that

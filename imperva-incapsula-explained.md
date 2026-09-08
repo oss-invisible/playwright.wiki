@@ -1,5 +1,7 @@
 # Imperva (Incapsula), Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/imperva-incapsula-explained.png" width="1" height="1" alt="">
+
 Imperva is a commercial web application firewall and bot management vendor, and its bot product still carries the fingerprints of Incapsula, the company Imperva acquired in 2014 and folded its WAF business into. The cookie names it sets today, `incap_ses_*` and `visid_incap_*`, are Incapsula's own naming, over a decade later. Whether a search leads with "Imperva" or "Incapsula" it is the same detection stack underneath.
 
 Imperva made a second, later acquisition in the same product line: it announced the purchase of Distil Networks on June 4, 2019, a separate bot-detection vendor founded in 2011 that Imperva's own press release called "the industry-recognized leader in Bot Management." Distil ran briefly as its own platform inside Imperva before being fully folded into what Imperva now sells as Advanced Bot Protection, the same product line already covered on this page. A search for the legacy "Distil Networks" name today is looking for the same detection stack this page describes, not a separate, still-active product.

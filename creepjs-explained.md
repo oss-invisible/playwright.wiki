@@ -1,5 +1,7 @@
 # How CreepJS decides you are lying
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/creepjs-explained.png" width="1" height="1" alt="">
+
 Most fingerprinting tests ask what your browser reports. CreepJS mostly asks whether
 your browser is *telling the truth*, which is a different question and a much harder
 one to pass by spoofing.

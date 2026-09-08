@@ -1,5 +1,7 @@
 # Playwright "Page Crashed" Error
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-page-crashed-error.png" width="1" height="1" alt="">
+
 A page crash and an out-of-memory kill produce the same event in Playwright:
 [`page.on('crash')`](https://playwright.dev/python/docs/api/class-page#page-event-crash)
 fires, and the next call you make throws. Playwright's own docs describe the event as

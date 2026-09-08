@@ -1,5 +1,7 @@
 # Using invisible_playwright with Crawlee for JavaScript
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/crawlee-js.png" width="1" height="1" alt="">
+
 Crawlee's JavaScript side takes a browser type and a bag of Playwright launch
 options, so swapping the engine is configuration instead of a subclass. Both halves
 fit: the patched binary and the seeded preferences.

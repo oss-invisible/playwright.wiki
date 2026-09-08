@@ -1,5 +1,7 @@
 # DOM-reading vs screenshot agents: which stealth helps
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/dom-reading-vs-screenshot-agents.png" width="1" height="1" alt="">
+
 Which stealth signal helps depends on how the agent perceives the page, not on the model
 behind it. A DOM-reading agent acts on selectors, so it is exposed at the DOM and driver
 layer, and a patched engine's automation-tell fixes are what carry it. A screenshot agent

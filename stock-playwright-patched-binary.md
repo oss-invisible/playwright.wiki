@@ -1,5 +1,7 @@
 # Stock Playwright, patched Firefox: how they connect
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/stock-playwright-patched-binary.png" width="1" height="1" alt="">
+
 invisible_playwright joins unmodified Playwright to a patched Firefox binary: you keep
 stock Playwright exactly as it ships from upstream, and the stealth lives one layer down,
 inside the patched binary and the preferences it reads. It does not fork or patch

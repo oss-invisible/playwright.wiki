@@ -1,5 +1,7 @@
 # Can a website detect typing by keystroke timing?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/keystroke-timing-detection-playwright.png" width="1" height="1" alt="">
+
 Yes, and it is worth being precise about what "detect" means here, because it is not
 the thing most people worry about. A keystroke-timing detector does not read the
 letters you send, and it does not care whether the events are trusted. It measures

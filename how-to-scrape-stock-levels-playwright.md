@@ -1,5 +1,7 @@
 # How to scrape stock levels with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-stock-levels-playwright.png" width="1" height="1" alt="">
+
 To scrape stock levels with Playwright, read the variant endpoint rather than the
 availability badge: the badge is a bucket like "In stock" or "Low stock" that hides the
 integer, stock is a property of the variant and not of the product, and every reading

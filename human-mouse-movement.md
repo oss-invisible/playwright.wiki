@@ -1,5 +1,7 @@
 # Human-like mouse movement: Bezier curves are the easy part
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/human-mouse-movement.png" width="1" height="1" alt="">
+
 Human-like mouse movement takes two things, not one: a natural path, and pointer
 events whose fields match a real device. The curve is the easy half. A convincing arc
 delivered as events that report, in plain fields any page can read, that no hand

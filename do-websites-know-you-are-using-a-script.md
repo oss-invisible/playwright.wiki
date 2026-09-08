@@ -1,5 +1,7 @@
 # Do websites know you are using a script?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/do-websites-know-you-are-using-a-script.png" width="1" height="1" alt="">
+
 Often, yes, and usually not for the reason people assume. The fingerprint gets most
 of the attention, but a site can tell a script is driving the browser through a
 separate set of tells that have nothing to do with the GPU, the fonts or the screen.

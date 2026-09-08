@@ -1,5 +1,7 @@
 # undetected-chromedriver vs a patched Firefox browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-undetected-chromedriver.png" width="1" height="1" alt="">
+
 These two tools are often mentioned in the same breath, as if they were competing
 answers to one question. They are not. They fix problems at different layers, and once
 you name the layer each works at, choosing between them stops being a matter of taste

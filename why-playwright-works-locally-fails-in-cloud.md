@@ -1,5 +1,7 @@
 # Why Playwright Works Locally but Fails in the Cloud
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/why-playwright-works-locally-fails-in-cloud.png" width="1" height="1" alt="">
+
 You wrote the script, it worked on your laptop, you moved it to a server or a CI
 runner, and now the same script gets a challenge page, a short body, or an outright
 block. Nothing in the code changed. What changed is the exit IP: a home connection is

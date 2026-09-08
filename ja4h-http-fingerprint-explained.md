@@ -1,5 +1,7 @@
 # JA4H: The HTTP-Header-Order Fingerprint, Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ja4h-http-fingerprint-explained.png" width="1" height="1" alt="">
+
 JA4H fingerprints an HTTP client from the request itself, the method, the header names
 and their order, how many headers there are, whether cookies and a referer are present,
 and the first `Accept-Language` value, folded into one readable string. It is [JA4's own

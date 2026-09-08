@@ -1,5 +1,7 @@
 # Playwright dialog and popup handling without a tell
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-dialog-popup-handling.png" width="1" height="1" alt="">
+
 Playwright dismisses every JavaScript dialog automatically unless you register a
 `page.on("dialog", ...)` handler, and that default is an instant, always-cancel answer
 returned in zero milliseconds. It breaks any flow gated on a `confirm()` and hands a

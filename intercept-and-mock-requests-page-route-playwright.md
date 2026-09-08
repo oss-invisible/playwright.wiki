@@ -1,5 +1,7 @@
 # Intercept and mock network requests with page.route
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/intercept-and-mock-requests-page-route-playwright.png" width="1" height="1" alt="">
+
 `page.route` is the Playwright feature for catching requests before they leave the
 browser and deciding what happens to them: return a canned body, drop the request, or
 let it through with edited headers. Because invisible_playwright is stock Playwright

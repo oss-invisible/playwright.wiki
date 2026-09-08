@@ -1,5 +1,7 @@
 # browser-use gets detected: what you can and cannot change
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browser-use-detection.png" width="1" height="1" alt="">
+
 This page moved to the AIHawk wiki, where the agent-experience content now
 lives:
 

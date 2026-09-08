@@ -1,5 +1,7 @@
 # Comparisons
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/comparisons.png" width="1" height="1" alt="">
+
 Most comparisons in this space put tools side by side that are not actually
 comparable: a page-level script against a patched binary, a Chromium tool against a
 Firefox one. These pages try not to do that. Each one names the layer the comparison

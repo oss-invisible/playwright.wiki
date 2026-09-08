@@ -1,5 +1,7 @@
 # How to scrape numbers rendered as images with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-numbers-rendered-as-images-playwright.png" width="1" height="1" alt="">
+
 When a site renders a number as an image, look for the value in the **markup around the
 image** before trying to read pixels. Sites that do this almost always leave the number
 somewhere accessible, because a figure that no screen reader can announce is a figure that

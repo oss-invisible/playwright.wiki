@@ -1,5 +1,7 @@
 # How to scrape business directory listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-business-directory-listings-playwright.png" width="1" height="1" alt="">
+
 To scrape business directory listings with Playwright, drive the search form for each
 location-and-category pair, wait for the results to render, un-obfuscate the contact fields,
 and follow the site's own next control to walk the filtered pagination to its end. Run the

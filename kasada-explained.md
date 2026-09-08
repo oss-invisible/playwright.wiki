@@ -1,5 +1,7 @@
 # How Kasada's bot detection actually works
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/kasada-explained.png" width="1" height="1" alt="">
+
 Kasada is a commercial bot-detection vendor used across retail, travel and ticketing
 sites, and unlike BotD or CreepJS its client-side script is not open source. There is no
 source tree to point at. What follows is pieced together from public

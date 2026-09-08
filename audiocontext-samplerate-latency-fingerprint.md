@@ -1,5 +1,7 @@
 # AudioContext sampleRate and latency as a fingerprint
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/audiocontext-samplerate-latency-fingerprint.png" width="1" height="1" alt="">
+
 An `AudioContext` fingerprints a machine before it renders a single sample: `sampleRate`,
 `outputLatency` and `destination.maxChannelCount` are read straight from the operating
 system's audio driver, so a headless server with no sound hardware answers them with

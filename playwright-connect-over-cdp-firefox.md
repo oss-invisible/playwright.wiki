@@ -1,5 +1,7 @@
 # Playwright connect_over_cdp does not work with Firefox
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-connect-over-cdp-firefox.png" width="1" height="1" alt="">
+
 You reached for `browser_type.connect_over_cdp(...)`, pointed it at a Firefox
 instance, and got nothing to connect to. Most pages that answer this bury the
 reason under a workaround. The reason is the whole answer: connecting to Firefox

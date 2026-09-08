@@ -1,5 +1,7 @@
 # How to scrape HTML tables with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-html-tables-playwright.png" width="1" height="1" alt="">
+
 To scrape an HTML table with Playwright, read the whole table into plain Python in one
 call with `locator.evaluate_all` or `page.evaluate`, and do it before you navigate to the
 next page. That single ordering is the difference between a scrape that comes back whole

@@ -1,5 +1,7 @@
 # How to scrape appointment availability with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-appointment-availability-playwright.png" width="1" height="1" alt="">
+
 To scrape appointment availability with Playwright, capture the calendar response the
 page fetches for each week or month instead of reading the painted cells, key every row
 to the provider, the service type and the location it was resolved for, stamp it in UTC

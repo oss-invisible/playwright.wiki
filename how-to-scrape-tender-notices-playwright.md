@@ -1,5 +1,7 @@
 # How to scrape public tender notices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-tender-notices-playwright.png" width="1" height="1" alt="">
+
 **To scrape public tender notices with Playwright, key every row on the notice
 identifier plus the lot identifier, not on the buyer and the title, take each
 deadline from the offset-bearing value in the underlying response instead of the string

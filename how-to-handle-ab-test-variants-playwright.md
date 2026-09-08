@@ -1,5 +1,7 @@
 # How to handle A/B test variants when scraping with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-ab-test-variants-playwright.png" width="1" height="1" alt="">
+
 **To handle A/B test variants when scraping with Playwright, stop treating the
 difference as flakiness and pin the assignment: find the marker the site already
 writes (a cookie, a `data-` attribute on `html` or `body`, or a global JavaScript

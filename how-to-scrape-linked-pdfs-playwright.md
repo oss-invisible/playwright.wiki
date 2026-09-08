@@ -1,5 +1,7 @@
 # Download and read PDFs linked from a page with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-linked-pdfs-playwright.png" width="1" height="1" alt="">
+
 Downloading PDFs linked from a page is three jobs, not one: find every link that
 actually resolves to a PDF, even ones hidden behind a redirect or a bare query
 string; fetch the bytes through the page's own session so an auth wall does not

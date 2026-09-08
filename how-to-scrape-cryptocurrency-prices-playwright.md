@@ -1,5 +1,7 @@
 # How to scrape cryptocurrency prices with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-cryptocurrency-prices-playwright.png" width="1" height="1" alt="">
+
 To scrape live cryptocurrency prices with Playwright, subscribe to the page's
 WebSocket and read each price from the frames it delivers, not from the DOM node: a
 live ticker overwrites that node several times a second, so the value you read back is

@@ -1,5 +1,7 @@
 # Can websites detect Playwright? What is actually visible
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-websites-detect-playwright.png" width="1" height="1" alt="">
+
 Yes, in principle. Stock Playwright leaves signals in the page that a script can read,
 and any one of them is enough to tell "this is automated" from "this is a person". But
 "in principle" is doing real work in that sentence. Whether a given site catches your

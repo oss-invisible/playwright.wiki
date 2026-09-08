@@ -1,5 +1,7 @@
 # What privacy.resistFingerprinting actually does
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/resist-fingerprinting.png" width="1" height="1" alt="">
+
 Firefox ships an anti-fingerprinting mode, and turning it on is one preference away.
 This is what `privacy.resistFingerprinting` actually changes, what it breaks, and why
 an automation tool is better off leaving it switched off.

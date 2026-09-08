@@ -1,5 +1,7 @@
 # Does a proxy leak DNS? DoH and DNS leaks explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-a-proxy-leak-dns-doh-explained.png" width="1" height="1" alt="">
+
 A proxy moves your connection to a different exit. It does not automatically move the
 step that happens before the connection: turning `example.com` into an IP address. If
 that lookup is done by your own machine while the connection leaves through the proxy,

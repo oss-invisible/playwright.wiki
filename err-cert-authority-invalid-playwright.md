@@ -1,5 +1,7 @@
 # net::ERR_CERT_AUTHORITY_INVALID in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-cert-authority-invalid-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_CERT_AUTHORITY_INVALID` means the certificate presented during the TLS
 handshake does not chain up to a certificate authority the browser trusts.
 Chromium's own network error list defines it exactly: "the server responded with a

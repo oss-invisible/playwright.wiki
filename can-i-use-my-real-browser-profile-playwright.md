@@ -1,5 +1,7 @@
 # Can I Use My Real Browser Profile With Playwright?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-i-use-my-real-browser-profile-playwright.png" width="1" height="1" alt="">
+
 Yes, technically. Playwright can launch against a [persistent user data
 directory](https://playwright.dev/python/docs/api/class-browsertype#browser-type-launch-persistent-context),
 and you can point it at the exact folder your everyday browser uses. The question is not

@@ -1,5 +1,7 @@
 # Playwright in Docker: it runs, and still gets blocked
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-docker-detection.png" width="1" height="1" alt="">
+
 **A Playwright container that starts and renders perfectly can still get blocked,
 because it describes a machine no real person owns.** WebGL reports no GPU, the font
 set is tiny, there is no audio device and no speech voices, the screen is a default

@@ -1,5 +1,7 @@
 # Playwright ERR_BLOCKED_BY_CLIENT via page.route
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-err-blocked-by-client-page-route.png" width="1" height="1" alt="">
+
 `net::ERR_BLOCKED_BY_CLIENT` means the client itself refused to send a request,
 before it ever reached the network. Chromium's own network error list defines it in
 five words, code -20: "The client chose to block the request." The name is precise:

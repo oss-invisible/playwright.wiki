@@ -1,5 +1,7 @@
 # How to scrape software changelogs and release notes with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-software-changelogs-playwright.png" width="1" height="1" alt="">
+
 To scrape software changelogs and release notes with Playwright, decide which of the
 three page shapes you are on before writing a walker, parse every version string into a
 sortable tuple while keeping the original text, read the change type from the heading a

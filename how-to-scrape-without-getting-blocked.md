@@ -1,5 +1,7 @@
 # How to scrape without getting blocked
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-without-getting-blocked.png" width="1" height="1" alt="">
+
 Getting blocked is not one problem, it is at least five independent ones: the address,
 the handshake, the machine, the automation layer, and behaviour. Each needs a different
 fix, and the fastest way to stay blocked is to work on the wrong one first, in the order

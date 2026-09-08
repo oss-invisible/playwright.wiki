@@ -1,5 +1,7 @@
 # Playwright "Frame Was Detached" Error
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-frame-was-detached-error.png" width="1" height="1" alt="">
+
 "Frame was detached" means the frame object itself, usually an iframe, was removed from
 the page entirely: Playwright's own `framedetached` event fired for it, and any
 operation still scoped to that `Frame` object fails because there is no longer a frame

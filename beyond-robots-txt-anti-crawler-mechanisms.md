@@ -1,5 +1,7 @@
 # Beyond robots.txt: How Sites Actually Block AI Crawlers Now
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/beyond-robots-txt-anti-crawler-mechanisms.png" width="1" height="1" alt="">
+
 `robots.txt` is a text file a crawler can read and ignore. Nothing about HTTP forces
 a client to fetch it, parse it, or honor a single line inside it. It has worked as
 well as it has for thirty years because the crawlers that mattered, mostly search

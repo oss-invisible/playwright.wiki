@@ -1,5 +1,7 @@
 # Does a VPN stop browser fingerprinting?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-a-vpn-stop-browser-fingerprinting.png" width="1" height="1" alt="">
+
 No. A VPN changes one thing: the IP address the server sees. The browser
 fingerprint - canvas, WebGL, installed fonts, the user agent, the timezone, the
 hardware counters - is exactly what it was before you connected. Worse, a VPN can

@@ -1,5 +1,7 @@
 # How to scrape parking rates with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-parking-rates-playwright.png" width="1" height="1" alt="">
+
 To scrape parking rates, capture the tariff **table**, not a price: a garage does
 not have "a rate", it has duration bands whose boundaries move by day of week and time
 of arrival. Read every row as a triple of lower bound, upper bound and amount, record

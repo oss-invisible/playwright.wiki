@@ -1,5 +1,7 @@
 # Can websites detect a datacenter or proxy IP?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-websites-detect-a-datacenter-proxy-ip.png" width="1" height="1" alt="">
+
 Yes, directly. The server sees the address your connection arrives on before a
 single line of your JavaScript runs, and it can look that address up: which
 network owns it, whether it belongs to a hosting provider or a home broadband

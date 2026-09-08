@@ -1,5 +1,7 @@
 # How to check if a proxy leaks your real IP
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-check-proxy-ip-leak.png" width="1" height="1" alt="">
+
 The reliable proxy-leak check confirms the correct WebRTC, IPv6, DNS and timezone values
 are present for the proxy's exit, not that the wrong ones are absent. Most checks do the
 opposite: they are written as a list of things that must not appear - the real LAN

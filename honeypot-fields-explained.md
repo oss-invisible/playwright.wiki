@@ -1,5 +1,7 @@
 # Honeypot Fields and Hidden Links: How Sites Trap Scrapers
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/honeypot-fields-explained.png" width="1" height="1" alt="">
+
 A honeypot is a form field or a link that exists in a page's HTML, is hidden from a
 human visitor by CSS, and does something a real person never does when a script
 touches it: fills it in, or follows it. It is one of the oldest anti-scraping tricks

@@ -1,5 +1,7 @@
 # curl_cffi vs invisible_playwright: TLS client vs browser
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-curl-cffi.png" width="1" height="1" alt="">
+
 These two tools solve overlapping problems from opposite ends. `curl_cffi` is an
 HTTP client that makes its TLS handshake look like a browser's. `invisible_playwright`
 is an actual browser. If your only obstacle is the network handshake, the client is

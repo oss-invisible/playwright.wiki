@@ -1,5 +1,7 @@
 # Run invisible_playwright in a Jupyter notebook
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-in-a-jupyter-notebook.png" width="1" height="1" alt="">
+
 Run invisible_playwright in a notebook by importing from
 `invisible_playwright.async_api` instead of the top-level package and awaiting each
 call in a cell - the ordinary synchronous API raises because the Jupyter kernel

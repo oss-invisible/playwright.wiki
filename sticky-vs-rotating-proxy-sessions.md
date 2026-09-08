@@ -1,5 +1,7 @@
 # Sticky vs rotating proxy sessions: which to use
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/sticky-vs-rotating-proxy-sessions.png" width="1" height="1" alt="">
+
 Most proxy providers sell the same pool two ways: a sticky endpoint that keeps
 one exit IP for the life of a session, and a rotating endpoint that hands you a
 new exit on some schedule or on every request. The question that brings people

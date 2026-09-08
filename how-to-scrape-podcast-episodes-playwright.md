@@ -1,5 +1,7 @@
 # How to scrape podcast episode listings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-podcast-episodes-playwright.png" width="1" height="1" alt="">
+
 To scrape podcast episode listings with Playwright, find the show's RSS feed instead of
 reading the player: take it from the `<link rel="alternate" type="application/rss+xml">`
 tag or out of the player's own configuration object, open that URL in the same browser,

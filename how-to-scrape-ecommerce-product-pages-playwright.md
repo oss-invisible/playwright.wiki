@@ -1,5 +1,7 @@
 # How to scrape e-commerce product pages with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-ecommerce-product-pages-playwright.png" width="1" height="1" alt="">
+
 To scrape an e-commerce product page with Playwright, drive a real browser, select each
 variant, wait for the offers XHR that the selection fires, and read the price and stock
 from that response, then cross-check it against the page's Product JSON-LD. The price you

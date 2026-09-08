@@ -1,5 +1,7 @@
 # Orphaned Firefox processes on Windows: the killed-runner leak
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/orphaned-browser-process-windows.png" width="1" height="1" alt="">
+
 Orphaned Firefox processes on Windows almost always come from one specific failure:
 the parent process, usually a test runner, is killed from outside, so no in-process
 cleanup code ever runs. A clean exit never leaks a process, and an exception out of a

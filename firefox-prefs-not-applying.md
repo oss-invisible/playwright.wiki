@@ -1,5 +1,7 @@
 # Firefox preferences that silently do nothing
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/firefox-prefs-not-applying.png" width="1" height="1" alt="">
+
 You set a preference, the browser starts, and the value is not there. No error, no
 warning, nothing in the log. This page is the list of reasons, in the order they
 actually happen.

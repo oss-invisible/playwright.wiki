@@ -1,5 +1,7 @@
 # Drag and drop elements in Playwright with drag_to
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/drag-and-drop-playwright-firefox-drag-to.png" width="1" height="1" alt="">
+
 Dragging one element onto another is one of those interactions that looks trivial
 and then quietly fails. A hand-dispatched `dragstart` event runs the site's handler,
 the element does not move, and nothing tells you why. Playwright has a proper helper

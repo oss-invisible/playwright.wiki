@@ -1,5 +1,7 @@
 # Save and reuse login with storage_state in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/save-reuse-login-storage-state-playwright.png" width="1" height="1" alt="">
+
 Logging in on every run is slow, and it drives the one flow on most sites that gets
 watched hardest. Playwright already ships the tool that skips it:
 [`storage_state`](https://playwright.dev/python/docs/api/class-browsercontext#browser-context-storage-state)

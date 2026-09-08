@@ -1,5 +1,7 @@
 # net::ERR_ABORTED in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-aborted-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_ABORTED` means a request was cancelled before it finished, not that it
 failed. Chromium's own network error list defines it as "an operation was aborted
 (due to user action)," and the cancelling "action" is very often something your own

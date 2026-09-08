@@ -1,5 +1,7 @@
 # Why Playwright Locators Never Throw StaleElementReferenceException
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-vs-selenium-stale-element-reference.png" width="1" height="1" alt="">
+
 Playwright locators do not throw `StaleElementReferenceException` because there is no
 Playwright equivalent of the object that goes stale. Selenium's `WebElement` is a
 handle to one specific DOM node, found once and reused; the moment that node is

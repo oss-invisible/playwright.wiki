@@ -1,5 +1,7 @@
 # How to scrape star ratings with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-reviews-and-ratings-playwright.png" width="1" height="1" alt="">
+
 To scrape star ratings with Playwright, read the rating from its
 `aria-label` or CSS fill-width instead of its text, click each per-review "Read more"
 before you extract the body, and page the "load more" XHR until the DOM count stops

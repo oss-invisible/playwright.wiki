@@ -1,5 +1,7 @@
 # Playwright set_input_files uploads and the tell
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-set-input-files-upload.png" width="1" height="1" alt="">
+
 To upload a file with Playwright in this Firefox, call
 `page.set_input_files(selector, path)`. It attaches the file straight to the
 `<input type=file>`, and no native OS file picker opens for a driven input, so there is

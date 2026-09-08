@@ -1,5 +1,7 @@
 # Keep Playwright Firefox memory flat on long runs
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-firefox-memory-long-runs.png" width="1" height="1" alt="">
+
 Playwright Firefox memory grows for four ordinary reasons: contexts and pages that
 never get closed, listeners piling up on a page you keep reusing, response data held
 in a Python list across thousands of requests, and one context accumulating state

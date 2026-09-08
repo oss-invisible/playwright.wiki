@@ -1,5 +1,7 @@
 # Web Workers: where page-level fingerprint patches fail
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/web-workers-fingerprint.png" width="1" height="1" alt="">
+
 A Web Worker runs in a **separate JavaScript realm** with its own `navigator`, so a website
 can fingerprint it independently of the page. A stealth patch injected into the document
 never runs inside a worker: the worker did not inherit it, cannot see it, and answers every

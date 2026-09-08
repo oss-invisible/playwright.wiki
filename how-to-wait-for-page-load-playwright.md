@@ -1,5 +1,7 @@
 # How to wait for content to load in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-wait-for-page-load-playwright.png" width="1" height="1" alt="">
+
 To wait for content to load in Playwright, wait for the specific signal you actually
 need - a specific element with `wait_for_selector`, or a condition with
 `wait_for_function` - not for the network to go quiet with `networkidle`, and never for a

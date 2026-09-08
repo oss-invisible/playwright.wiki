@@ -1,5 +1,7 @@
 # How to scrape domain WHOIS records with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-domain-whois-records-playwright.png" width="1" height="1" alt="">
+
 To scrape domain WHOIS records with Playwright, read the record page as labeled
 key-value lines instead of fixed positions, treat REDACTED FOR PRIVACY as a real
 value instead of a missing field, keep the raw EPP status code instead of

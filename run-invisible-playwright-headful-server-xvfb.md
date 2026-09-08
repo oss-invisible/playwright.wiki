@@ -1,5 +1,7 @@
 # Run invisible_playwright headful on a server with Xvfb
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-headful-server-xvfb.png" width="1" height="1" alt="">
+
 Search for "headless gets detected" and the top answer is almost always the same:
 install Xvfb, run a real headful window, and the giveaway disappears. It is a folk fix
 built on a wrong premise. Headless mode is not the tell a serious stealth engine fixes;

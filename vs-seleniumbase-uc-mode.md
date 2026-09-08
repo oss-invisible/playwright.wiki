@@ -1,5 +1,7 @@
 # invisible_playwright vs SeleniumBase UC Mode
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-seleniumbase-uc-mode.png" width="1" height="1" alt="">
+
 invisible_playwright and SeleniumBase UC Mode fix automation blocks at different layers.
 UC Mode is a Selenium driver-timing trick: it detaches `chromedriver` from Chrome during
 clicks and navigations, so no automation channel is attached at the moment a page looks,

@@ -1,5 +1,7 @@
 # Service workers, storage partitioning and automation
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/service-workers-storage-partitioning.png" width="1" height="1" alt="">
+
 Two things about service workers matter for automation and neither appears in the privacy
 write-ups that rank for this topic.
 

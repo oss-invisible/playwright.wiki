@@ -1,5 +1,7 @@
 # How to scrape accordion and tab content with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-accordion-and-tab-content-playwright.png" width="1" height="1" alt="">
+
 To scrape accordion and tab content with Playwright, work out first whether the panels
 already sit in the DOM hidden by CSS or arrive over the network on first expand, then read
 the hidden ones with `text_content()` and, for the fetched ones, click the control, wait on

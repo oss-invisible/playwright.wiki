@@ -1,5 +1,7 @@
 # How to scrape image galleries with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-image-galleries-playwright.png" width="1" height="1" alt="">
+
 To scrape an image gallery with Playwright, do four things in order: scroll so
 lazy-loaded tiles promote their real URLs, parse each `srcset` and take the widest
 candidate, open the lightbox and read `currentSrc` for the full-resolution asset, then

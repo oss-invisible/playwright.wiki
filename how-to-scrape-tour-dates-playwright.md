@@ -1,5 +1,7 @@
 # How to scrape concert and tour dates with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-tour-dates-playwright.png" width="1" height="1" alt="">
+
 To scrape concert and tour dates with Playwright, key every row on the event page's
 URL instead of its date, stamp each status read with the time you read it, treat a
 missing ticket link before the announced on-sale moment as an unopened sale rather

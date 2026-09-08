@@ -1,5 +1,7 @@
 # Use BeautifulSoup with invisible_playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/use-beautifulsoup-with-invisible-playwright.png" width="1" height="1" alt="">
+
 There is a common assumption worth correcting up front: BeautifulSoup does not help
 you get past a detection wall. It is a pure HTML parser. It never opens a socket,
 never sends a header, never touches a TLS handshake or a fingerprint. If a page is

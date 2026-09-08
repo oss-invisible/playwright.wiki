@@ -1,5 +1,7 @@
 # Does Playwright Trigger hCaptcha More Often?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-trigger-hcaptcha.png" width="1" height="1" alt="">
+
 Often, yes. hCaptcha runs an invisible risk pass before it ever shows anything, and a
 default Playwright session gives that pass more reasons to escalate than a browser a
 person has actually been using does. That is not a single "this is Playwright" flag

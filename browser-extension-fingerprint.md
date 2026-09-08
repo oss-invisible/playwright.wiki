@@ -1,5 +1,7 @@
 # Browser extensions are a fingerprint surface
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browser-extension-fingerprint.png" width="1" height="1" alt="">
+
 Yes, a website can detect an installed browser extension, and it can do so three
 separate ways: by probing the resources the extension exposes, by watching what it
 changes on the page, and by spotting the traces its API overrides leave behind. So an

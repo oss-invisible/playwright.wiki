@@ -1,5 +1,7 @@
 # Scrape autocomplete and typeahead inputs with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-autocomplete-typeahead-playwright.png" width="1" height="1" alt="">
+
 An autocomplete or typeahead field looks like an ordinary text input and behaves
 nothing like one. It does not read what the box contains. It reacts to the act of
 typing: each keystroke restarts a short timer, the timer fires one request for the

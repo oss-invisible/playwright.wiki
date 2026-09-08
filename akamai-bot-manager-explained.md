@@ -1,5 +1,7 @@
 # How Akamai Bot Manager actually works
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/akamai-bot-manager-explained.png" width="1" height="1" alt="">
+
 Akamai Bot Manager is not one check, it is a scoring pipeline. A JavaScript sensor
 collects on the order of a hundred browser and device signals, encodes them into a
 payload, and a server-side model combines that payload with the request's network-level

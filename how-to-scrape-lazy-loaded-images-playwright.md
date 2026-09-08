@@ -1,5 +1,7 @@
 # Scrape lazy-loaded images with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-lazy-loaded-images-playwright.png" width="1" height="1" alt="">
+
 To scrape lazy-loaded images with Playwright, read the deferred `data-src` attribute
 (or `data-srcset`) straight off the DOM with `get_attribute` instead of scrolling every
 image into view. The real URL is in the markup from first paint, so you get every link

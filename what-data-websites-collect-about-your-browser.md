@@ -1,5 +1,7 @@
 # What data does a website collect about your browser?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/what-data-websites-collect-about-your-browser.png" width="1" height="1" alt="">
+
 Far more than most people expect, and most of it without asking. By the time a
 page has finished its first paint it has usually read a few hundred values off
 your browser, hashed several of them together, and compared the answers against

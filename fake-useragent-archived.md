@@ -1,5 +1,7 @@
 # fake-useragent is archived: what changes and what doesn't
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/fake-useragent-archived.png" width="1" height="1" alt="">
+
 The `fake-useragent` Python package was archived by its own maintainer in 2026.
 Archived means read-only: no new releases, no merged fixes, and a bundled string
 database frozen at whatever it held on the archive date. If a script that used to

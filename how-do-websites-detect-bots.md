@@ -1,5 +1,7 @@
 # How do websites detect bots?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-do-websites-detect-bots.png" width="1" height="1" alt="">
+
 Not with one check. A modern detector reads four independent layers, scores each,
 and blocks on the combination. That is the single most useful thing to understand
 here, because it explains why a fix that clearly works still leaves you blocked: you

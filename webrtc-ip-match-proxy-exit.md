@@ -1,5 +1,7 @@
 # WebRTC IP that matches the proxy exit, by design
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webrtc-ip-match-proxy-exit.png" width="1" height="1" alt="">
+
 WebRTC is kept matching the proxy exit by discovering the exit address once, then
 swapping it into the real [server-reflexive](https://developer.mozilla.org/en-US/docs/Web/API/RTCIceCandidate/type) (`srflx`) candidate in place while preserving
 the actual NAT port. HTTP and WebRTC then report the same public address, and the

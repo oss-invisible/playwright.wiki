@@ -1,5 +1,7 @@
 # WebDriver BiDi vs CDP: does the new protocol hide you
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/bidi-vs-cdp-detection.png" width="1" height="1" alt="">
+
 There is a hope, repeated often enough that it is worth answering directly, that
 WebDriver BiDi is the fix for automation detection. The reasoning goes: the old
 Chrome DevTools Protocol had a famous leak, everyone is moving to a standardized

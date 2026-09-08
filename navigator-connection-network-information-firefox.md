@@ -1,5 +1,7 @@
 # Is navigator.connection a fingerprint in Firefox?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-connection-network-information-firefox.png" width="1" height="1" alt="">
+
 Short version: yes, but not in the way people expect. [`navigator.connection`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/connection) is
 useless as a *value* on Firefox, because the value does not exist. It is useful as a
 *presence* check. The [Network Information API](https://developer.mozilla.org/en-US/docs/Web/API/Network_Information_API) is a Chromium feature, so a genuine

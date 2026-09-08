@@ -1,5 +1,7 @@
 # Why automating login is riskier than reusing a session
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/automating-login-vs-session-reuse.png" width="1" height="1" alt="">
+
 **Automating a login form is riskier than reusing a session because the login form is
 the single most heavily monitored flow on most sites, and reusing a saved session avoids
 that flow entirely.** The catch is that a reused session only holds if the browser

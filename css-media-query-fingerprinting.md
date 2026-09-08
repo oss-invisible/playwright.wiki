@@ -1,5 +1,7 @@
 # CSS fingerprinting: what media queries reveal
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/css-media-query-fingerprinting.png" width="1" height="1" alt="">
+
 **CSS fingerprinting identifies a machine using only stylesheet media queries and system
 colours, with no JavaScript at all.** Media queries reveal the pointer type, the
 operating-system dark-mode setting, display resolution and colour gamut, the screen size,

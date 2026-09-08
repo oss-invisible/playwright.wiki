@@ -1,5 +1,7 @@
 # How to scrape sports stats and box scores with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-sports-scores-and-stats-playwright.png" width="1" height="1" alt="">
+
 **To scrape sports stats and box scores with Playwright, read the data feed instead of
 the rendered widget: subscribe to the WebSocket (or the polling XHR) that carries the
 score, click each stat tab to trigger the request that loads its panel, route live and

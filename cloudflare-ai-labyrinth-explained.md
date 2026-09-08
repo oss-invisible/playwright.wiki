@@ -1,5 +1,7 @@
 # Cloudflare's AI Labyrinth, Explained
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cloudflare-ai-labyrinth-explained.png" width="1" height="1" alt="">
+
 Every other page in this corpus is about a gate: a check that decides whether a request gets through. AI Labyrinth is a different idea entirely. It does not block anything. When Cloudflare's systems flag a crawler that is ignoring the site's stated crawl preferences, instead of returning a 403 or a challenge, they hand that crawler an endless supply of real, readable, AI-generated pages that link to more of the same, and let it keep "succeeding" indefinitely against content that was never the site it thinks it is reading.
 
 Cloudflare announced this on 2025-03-19 as a free, opt-in feature available to every customer, including those on free plans. Read from Cloudflare's own announcement post and its current developer documentation, both retrieved 2026-08-30.

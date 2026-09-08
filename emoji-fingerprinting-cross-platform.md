@@ -1,5 +1,7 @@
 # Emoji fingerprinting: why emoji look the same on any OS
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/emoji-fingerprinting-cross-platform.png" width="1" height="1" alt="">
+
 Emoji look the same on any OS in Firefox because Firefox draws colour emoji from
 its own bundled font instead of the platform's, so the render is host-independent.
 That is worth explaining, because emoji are otherwise one of the oldest

@@ -1,5 +1,7 @@
 # How to scrape book metadata with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-book-metadata-playwright.png" width="1" height="1" alt="">
+
 To scrape book metadata with Playwright, read the `Book` node the page already ships and
 treat its `workExample` entries as the rows: one row per edition, keyed on an ISBN
 normalised to ISBN-13 with the printed form kept beside it, contributor roles split out of

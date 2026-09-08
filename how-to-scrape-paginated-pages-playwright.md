@@ -1,5 +1,7 @@
 # How to scrape paginated pages with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-paginated-pages-playwright.png" width="1" height="1" alt="">
+
 To scrape paginated pages with Playwright without the `Execution context was destroyed`
 crash, re-query your element handles after every page turn and never reuse a handle you
 took before a navigation. Pagination is a re-query problem, not a loop problem: each page

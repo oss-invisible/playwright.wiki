@@ -1,5 +1,7 @@
 # Why AI browser agents have their own timing signal
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ai-agent-timing-signal.png" width="1" height="1" alt="">
+
 This page moved to the AIHawk wiki, where the agent-experience content now
 lives:
 

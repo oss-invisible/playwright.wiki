@@ -1,5 +1,7 @@
 # How to scrape nutrition labels with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-nutrition-labels-playwright.png" width="1" height="1" alt="">
+
 To scrape nutrition labels with Playwright, attach a basis to every number before you
 store it: map each column header to per 100 g, per serving or per package, split the
 serving size into a household measure and a metric one, keep kilojoules and kilocalories

@@ -1,5 +1,7 @@
 # Stagehand and stealth: why a Firefox engine won't drop in
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/stagehand-firefox-engine-fit.png" width="1" height="1" alt="">
+
 **Short answer: no.** A Python-launched Firefox cannot serve as the engine under
 Stagehand's act/observe/extract loop, and the reason is not stealth quality - it is that
 two seams do not line up: the language runtime and the browser engine. That is the honest

@@ -1,5 +1,7 @@
 # Scrape a map-based search with Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-map-based-search-playwright.png" width="1" height="1" alt="">
+
 To scrape a map-based search with Playwright, capture the bounding-box marker request
 the map fires for the visible rectangle, drive pan and zoom to move that viewport across
 the area, tile the area into a grid to beat the per-box marker cap, and deduplicate the

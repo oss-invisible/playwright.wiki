@@ -1,5 +1,7 @@
 # Battery API fingerprint: does Firefox expose it?
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/battery-api-fingerprint-firefox.png" width="1" height="1" alt="">
+
 Short version: on the desktop, no. Firefox removed the
 [Battery Status API](https://developer.mozilla.org/en-US/docs/Web/API/Battery_Status_API)'s
 `navigator.getBattery()` from web content in the 52 series back in 2017, on privacy

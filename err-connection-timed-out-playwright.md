@@ -1,5 +1,7 @@
 # net::ERR_CONNECTION_TIMED_OUT in Playwright
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-connection-timed-out-playwright.png" width="1" height="1" alt="">
+
 `net::ERR_CONNECTION_TIMED_OUT` means the browser's own network stack attempted a
 connection and gave up waiting for anything to answer. Chromium's own network error
 list defines it in five words, code -118, "A connection attempt timed out."

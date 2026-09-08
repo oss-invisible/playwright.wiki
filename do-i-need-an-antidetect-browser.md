@@ -1,5 +1,7 @@
 # Anti-detect browser or Playwright stealth: which you need
 
+<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/do-i-need-an-antidetect-browser.png" width="1" height="1" alt="">
+
 The honest version of this question is not "which one wins". It is "which
 layers do I actually need, and which am I paying for twice". A commercial
 anti-detect browser and a patched-engine library overlap on exactly one layer
