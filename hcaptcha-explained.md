@@ -130,7 +130,7 @@ engine claiming to be a real browser actually behaves like one. Whatever hCaptch
 undisclosed "thousands of factors" include on the fingerprint side, a genuinely real
 engine answers that category the way any other real instance of that engine does, for
 the same reason argued on [the Turnstile page](cloudflare-turnstile-explained#where-an-engine-level-browser-actually-helps-and-where-it-does-not)
-and [the GeeTest page](geetest-v4-explained.md#what-invisible_playwright-does-and-does-not-do-here).
+and [the GeeTest page](geetest-v4-explained#what-invisible_playwright-does-and-does-not-do-here).
 
 That is where the honest boundary sits, and it sits well short of the puzzle. Selecting
 the images that match a label is a human-interaction and image-recognition problem, not
