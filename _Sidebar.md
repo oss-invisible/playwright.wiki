@@ -100,6 +100,7 @@
   - [net::ERR_CONNECTION_REFUSED in Playwright](err-connection-refused-playwright)
   - [net::ERR_INVALID_AUTH_CREDENTIALS in Playwright](err-invalid-auth-credentials-playwright)
   - [JA4H: The HTTP-Header-Order Fingerprint, Explained](ja4h-http-fingerprint-explained)
+  - [How to check a proxy's status before you rely on it](check-proxy-status)
 - [The Automation Layer](guides-automation-layer)
   - [Function.prototype.toString and the [native code] check](tostring-native-code-detection)
   - [The ChromeDriver `cdc_` variable, and why renaming it fails](cdc-variable-explained)
@@ -147,6 +148,9 @@
   - [Playwright 1.62: Headless No Longer Shares the OS Clipboard](playwright-162-clipboard-isolation-headless)
   - [Closed shadow roots: what Playwright cannot see](closed-shadow-root-playwright)
   - [Running Playwright Firefox on ARM64 Linux](playwright-firefox-arm64-linux)
+  - [What is headless browser automation, and what differs](what-is-headless-browser-automation)
+  - [Python browser automation without Selenium: the options](python-browser-automation-without-selenium)
+  - [Is Python good for automation? Yes, and here is why](is-python-good-for-automation)
 - [AI Agents and Frameworks](guides-ai-agents)
   - [AI browser agents and stealth: what fits and what does not](ai-browser-agents-stealth)
   - [browser-use gets detected: what you can and cannot change](browser-use-detection)
@@ -243,6 +247,8 @@
   - [Playwright ERR_BLOCKED_BY_CLIENT via page.route](playwright-err-blocked-by-client-page-route)
   - [Missing fonts in Docker break Playwright screenshots](playwright-firefox-fonts-docker)
   - [First Firefox launch fails on Windows, then works](first-firefox-launch-fails-then-works-windows)
+  - [Selenium detected by Cloudflare: the defaults that fail](selenium-detected-by-cloudflare)
+  - [Playwright blocked by CORS policy: not bot detection](playwright-blocked-by-cors-policy)
 - [Scraping with Playwright](guides-scraping-with-playwright)
   - [How to scrape without getting blocked](how-to-scrape-without-getting-blocked)
   - [How to scrape a site that blocks headless browsers](how-to-scrape-headless-blocked)
@@ -414,6 +420,7 @@
   - [How to scrape spare part compatibility with Playwright](how-to-scrape-spare-part-compatibility-playwright)
   - [How to scrape numbers rendered as images with Playwright](how-to-scrape-numbers-rendered-as-images-playwright)
   - [How to scrape CSS pseudo-element content with Playwright](how-to-scrape-css-pseudo-element-content-playwright)
+  - [Puppeteer scraping examples, and what a real defense does](puppeteer-scraping-examples)
 
 **Comparisons**
 - [Playwright stealth in Python: three levels that work](playwright-stealth-levels)
@@ -454,6 +461,9 @@
 - [Web Scraping Proxy Costs: Build vs. Buy Your Stealth Stack](web-scraping-proxy-costs-build-vs-buy)
 - [Why Playwright Locators Never Throw StaleElementReferenceException](playwright-vs-selenium-stale-element-reference)
 - [invisible_playwright vs browser-use: different jobs](vs-browser-use)
+- [Selenium vs Playwright: the differences that matter](difference-between-selenium-and-playwright)
+- [Alternative Chromium browsers for automation: what differs](alternative-chromium-browsers-for-automation)
+- [Browser automation testing tools: where each one fits](browser-automation-testing-tools)
 
 **Integrations**
 - [Using invisible_playwright with CodeceptJS](codeceptjs)
