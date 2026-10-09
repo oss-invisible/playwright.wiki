@@ -6,6 +6,7 @@
 - [Configuration](configuration)
 - [Pinning fingerprint fields](pinning)
 - [CLI reference](cli-reference)
+- [Differences from Playwright](differences-from-playwright)
 
 **Guides**
 - [Browser Identity](guides-browser-identity)
