@@ -2,10 +2,10 @@
 
 <img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/agent-retry-loops-rate-limits.png" width="1" height="1" alt="">
 
-This page moved to the AIHawk wiki, where the agent-experience content now
+This page moved to the invisible_playwright_mcp wiki, where the agent-experience content now
 lives:
 
-**[Agent retry loops trip rate limits, not fingerprints](https://github.com/feder-cr/AIHawk/wiki/agent-retry-loops-rate-limits)**
+**[Agent retry loops trip rate limits, not fingerprints](https://github.com/feder-cr/invisible_playwright_mcp/wiki/agent-retry-loops-rate-limits)**
 
 The one-paragraph version: an agent that retries and re-plans multiplies its
 requests, and volume is scored server-side against your address and account.

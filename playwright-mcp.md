@@ -3,13 +3,12 @@
 <img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-mcp.png" width="1" height="1" alt="">
 
 **There is a server for this engine:**
-[`aihawk`](https://github.com/feder-cr/AIHawk/wiki/mcp-server),
-shipped inside AIHawk.
+[`invisible-playwright-mcp`](https://github.com/feder-cr/invisible_playwright_mcp/wiki/mcp-server).
 One line, and it carries the seeded profile and the humanised pointer that the
 route on this page cannot:
 
 ```bash
-claude mcp add stealth -- uvx aihawk
+claude mcp add stealth -- uvx invisible-playwright-mcp
 ```
 
 This page is for the other case: you are already committed to Microsoft's
@@ -117,8 +116,8 @@ knowing before you trust the session.
 ## Short answers to the questions that lead here
 
 **Is there an MCP server for this project?** Yes:
-[`aihawk`](https://github.com/feder-cr/AIHawk/wiki/mcp-server),
-`uvx aihawk`. It launches through the engine, so the seeded
+[`invisible-playwright-mcp`](https://github.com/feder-cr/invisible_playwright_mcp/wiki/mcp-server),
+`uvx invisible-playwright-mcp`. It launches through the engine, so the seeded
 profile and the humanised pointer come with it.
 
 Microsoft's own `playwright-mcp` also accepts `--browser firefox` together with
