@@ -1,6 +1,6 @@
 # Save and reuse login with storage_state in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/save-reuse-login-storage-state-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/save-reuse-login-storage-state-playwright.png" width="1" height="1" alt="">
 
 Logging in on every run is slow, and it drives the one flow on most sites that gets
 watched hardest. Playwright already ships the tool that skips it:
@@ -214,7 +214,7 @@ break](persistent-profiles) for when a saved file is not enough.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The cookie and the machine
 that minted it are a pair; this page is mostly about keeping them together.*
 

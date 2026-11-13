@@ -1,6 +1,6 @@
 # Function.prototype.toString and the [native code] check
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/tostring-native-code-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/tostring-native-code-detection.png" width="1" height="1" alt="">
 
 Every override you write in JavaScript is a function, and every function carries its
 source. That single fact is why page-level stealth has a ceiling, and it is worth
@@ -162,7 +162,7 @@ about artefacts you did not choose to add.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. There is no toString shim anywhere in this codebase for
 the pristine-reference check to catch, because the getter it would have to disguise was
 never overridden in the first place.*

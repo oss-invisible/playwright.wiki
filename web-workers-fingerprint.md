@@ -1,6 +1,6 @@
 # Web Workers: where page-level fingerprint patches fail
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/web-workers-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/web-workers-fingerprint.png" width="1" height="1" alt="">
 
 A Web Worker runs in a **separate JavaScript realm** with its own `navigator`, so a website
 can fingerprint it independently of the page. A stealth patch injected into the document
@@ -201,7 +201,7 @@ whose worker check is this idea applied to one value.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The two-line worker comparison is the test we would
 run first on anything claiming to be undetectable, including ours.*
 

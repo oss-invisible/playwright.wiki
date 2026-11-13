@@ -1,6 +1,6 @@
 # How to resume an interrupted scrape with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-resume-an-interrupted-scrape-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-resume-an-interrupted-scrape-playwright.png" width="1" height="1" alt="">
 
 To resume an interrupted Playwright scrape, write a small durable checkpoint after each
 unit of work, then on restart skip the work already done, re-validate the boundary item,
@@ -270,7 +270,7 @@ persist the profile alongside the checkpoint.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The checkpoint-and-same-seed
 pattern is how a long run recovers from a crash without looking like a new visitor each
 time it restarts.*

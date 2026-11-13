@@ -1,6 +1,6 @@
 # invisible_playwright vs playwright-with-fingerprints
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-playwright-with-fingerprints.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-playwright-with-fingerprints.png" width="1" height="1" alt="">
 
 `playwright-with-fingerprints` and `invisible_playwright` answer the same
 question - where does a believable fingerprint come from - at different layers.
@@ -140,7 +140,7 @@ for why an engine version pin is worth checking rather than assuming is harmless
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, with no remote service in the path between a
 seed and the fingerprint it produces.*
 

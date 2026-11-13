@@ -1,6 +1,6 @@
 # Does Playwright Support Firefox Extensions?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-support-firefox-extensions.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-playwright-support-firefox-extensions.png" width="1" height="1" alt="">
 
 Not the way it supports them on Chromium. Playwright's documented extension-loading
 API, a persistent context launched with `--disable-extensions-except` and
@@ -201,7 +201,7 @@ depends on.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The honest answer here is a persistent profile and
 a handful of old GitHub issues, not a launch flag, and pretending otherwise would just
 cost someone an afternoon finding that out the hard way.*

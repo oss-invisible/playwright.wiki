@@ -1,6 +1,6 @@
 # Run invisible_playwright concurrently with asyncio
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-concurrently-asyncio.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/run-invisible-playwright-concurrently-asyncio.png" width="1" height="1" alt="">
 
 The async API lets one launched browser hold many pages and contexts at once, and
 `asyncio.gather` lets them make progress together instead of one after another. That is
@@ -204,7 +204,7 @@ pattern outrank the browser.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It passes most fingerprint,
 TLS and driver checks because the engine is a genuine Firefox; the exit, the pacing and the
 per-account budget are still yours to get right.*

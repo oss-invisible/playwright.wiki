@@ -1,6 +1,6 @@
 # How to clean scraped prices and dates with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-clean-scraped-prices-and-dates-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-clean-scraped-prices-and-dates-playwright.png" width="1" height="1" alt="">
 
 To clean scraped prices and dates, read the browser's resolved locale and timezone once
 per page, then parse every value against that single locale: numbers through a
@@ -254,7 +254,7 @@ mismatch costs beyond broken formats, and
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The locale you parse
 against is a property of the page, and the page's locale is a property of your exit.*
 

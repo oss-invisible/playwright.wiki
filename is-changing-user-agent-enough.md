@@ -1,6 +1,6 @@
 # Is changing the user agent enough to avoid detection?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/is-changing-user-agent-enough.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/is-changing-user-agent-enough.png" width="1" height="1" alt="">
 
 Short version: no. The user agent is one string the browser reports about itself, and
 every modern detector treats it as a claim to be checked rather than a fact to be
@@ -177,7 +177,7 @@ and [navigator.platform and oscpu on a spoofed OS](navigator-platform-oscpu-cons
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The user agent it reports is
 derived from the real engine version, so there is no string to edit and nothing to keep in
 sync.*

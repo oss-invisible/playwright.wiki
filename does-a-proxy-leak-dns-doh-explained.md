@@ -1,6 +1,6 @@
 # Does a proxy leak DNS? DoH and DNS leaks explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-a-proxy-leak-dns-doh-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-a-proxy-leak-dns-doh-explained.png" width="1" height="1" alt="">
 
 A proxy moves your connection to a different exit. It does not automatically move the
 step that happens before the connection: turning `example.com` into an IP address. If
@@ -242,7 +242,7 @@ closed.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The default that keeps DNS and
 the connection exiting together is the whole point of this page; the reputation of the exit is
 still yours to bring.*

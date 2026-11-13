@@ -1,6 +1,6 @@
 # Scrape nested pagination with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-nested-pagination-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-nested-pagination-playwright.png" width="1" height="1" alt="">
 
 To scrape nested pagination with Playwright, treat it as a loop inside a loop: carry an
 outer cursor over the containers and an inner page number within each, read the whole outer
@@ -260,7 +260,7 @@ for the dropped page you will eventually hit.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The two-cursor rule and the
 detach-the-outer-list rule are both mistakes this crawler made first.*
 

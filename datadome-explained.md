@@ -1,6 +1,6 @@
 # How DataDome's bot detection actually works
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/datadome-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/datadome-explained.png" width="1" height="1" alt="">
 
 DataDome is not a library you install and read the source of. It is a paid
 service run partly on its own servers, so most of what circulates about it
@@ -291,7 +291,7 @@ and [the checklist for when one site detects you](playwright-detected-as-bot).
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 DataDome does not publish its scoring model or the full list of what its
 collector checks, so this page draws a line between DataDome's own
 documentation and outside reverse engineering everywhere that line exists,

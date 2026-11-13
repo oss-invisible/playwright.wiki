@@ -1,6 +1,6 @@
 # WebRTC IPv6 leak: why a proxy does not stop it
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webrtc-ipv6-leak-proxy.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/webrtc-ipv6-leak-proxy.png" width="1" height="1" alt="">
 
 You routed everything through a proxy, the page shows the proxy's IPv4, and you
 still got recognised across sessions. The address that gave you away was never on
@@ -216,7 +216,7 @@ and [testing for the presence of the right signal instead of the absence of a wr
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The IPv6 filter on
 this page exists because a live ICE test found a real global address leaking past a
 proxy that was carrying everything else.*

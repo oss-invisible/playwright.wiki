@@ -1,6 +1,6 @@
 # Running Playwright Firefox on ARM64 Linux
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-firefox-arm64-linux.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-firefox-arm64-linux.png" width="1" height="1" alt="">
 
 ARM64 Linux runs Playwright's Firefox natively today, on real ARM servers and on boards like the Raspberry Pi, but "it works" depends on which binaries actually exist for your architecture, whether you are running native or emulated, and how much memory the device gives a browser process. Check the compatibility table for your Playwright version before building anything around it.
 
@@ -99,5 +99,5 @@ Playwright's own system requirements name Debian 12 and 13 and Ubuntu 22.04, 24.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright), which ships and tests its own engine on both Linux architectures, not only the one most laptops happen to have.*
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright), which ships and tests its own engine on both Linux architectures, not only the one most laptops happen to have.*
 

@@ -1,6 +1,6 @@
 # How to handle cookie consent banners in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-cookie-consent-banners-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-handle-cookie-consent-banners-playwright.png" width="1" height="1" alt="">
 
 A cookie consent banner in Playwright usually will not click because it is a cross-origin
 iframe running in a separate browser process, so your selector searches the wrong frame and
@@ -279,7 +279,7 @@ for the session-reuse pattern this one sits next to.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The consent banner is the
 canonical cross-origin iframe, which is why "the button will not click" turned out to be
 a process-model question.*

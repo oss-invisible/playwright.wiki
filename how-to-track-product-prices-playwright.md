@@ -1,6 +1,6 @@
 # How to track product prices with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-track-product-prices-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-track-product-prices-playwright.png" width="1" height="1" alt="">
 
 Price tracking is not one scrape. It is the same URL sampled on a schedule, usually
 daily, where the number you want is not in the HTML the server first sends. It arrives
@@ -247,7 +247,7 @@ keeping one identity's state across daily runs.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seed-per-identity rule
 on this page is the one thing that separates a monitor that looks like a returning visitor
 from one that looks like a new device every morning.*

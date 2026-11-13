@@ -1,6 +1,6 @@
 # selenium-stealth hasn't been updated since November 2020
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/selenium-stealth-unmaintained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/selenium-stealth-unmaintained.png" width="1" height="1" alt="">
 
 **`selenium-stealth` is effectively unmaintained: its repository's last commit is
 from November 2020.** The JavaScript patches it applies still execute, but the list
@@ -107,7 +107,7 @@ the same pattern on a different driver.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on why a patch list's age matters independently
 of whether the patches still technically run.*
 

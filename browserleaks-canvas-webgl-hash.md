@@ -1,6 +1,6 @@
 # BrowserLeaks canvas and WebGL hash, explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browserleaks-canvas-webgl-hash.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/browserleaks-canvas-webgl-hash.png" width="1" height="1" alt="">
 
 The BrowserLeaks canvas and WebGL signature is a hash of the pixels a readback call
 returns, not a fingerprint of your GPU. It sits at the very end of the render pipeline,
@@ -232,7 +232,7 @@ signature is the pixels, the renderer string is a reported value, and both have 
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The two hashes above are
 real measurements, reproduced to the byte on two operating systems from one seed.*
 

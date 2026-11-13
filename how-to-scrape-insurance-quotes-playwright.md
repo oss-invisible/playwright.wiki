@@ -1,6 +1,6 @@
 # How to scrape insurance quotes with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-insurance-quotes-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-insurance-quotes-playwright.png" width="1" height="1" alt="">
 
 To scrape insurance quotes with Playwright, treat the quote as the output of the
 entire risk profile rather than of any one field: fill the whole multi-step form
@@ -309,7 +309,7 @@ by step.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A deductible
 comparison run once patched one field into a cached quote instead of resubmitting
 the form, and every row in that comparison table was wrong by an amount that only

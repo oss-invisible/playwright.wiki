@@ -1,6 +1,6 @@
 # How to scrape store locator pages with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-store-locator-pages-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-store-locator-pages-playwright.png" width="1" height="1" alt="">
 
 To scrape a store locator with Playwright, treat it as a search over geography rather
 than a list to paginate: seed the search with a grid of points instead of a postcode
@@ -238,7 +238,7 @@ for reading the radius call rather than the cards.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The postcode list was the first seed tried, and it is the reason the rural
 branches went missing for a whole run before anyone noticed.*
 

@@ -1,6 +1,6 @@
 # Permissions API: the two answers that must agree
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/permissions-api-consistency.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/permissions-api-consistency.png" width="1" height="1" alt="">
 
 **The [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) and [`Notification.permission`](https://developer.mozilla.org/en-US/docs/Web/API/Notification/permission_static) describe the same permission state
 through two code paths, and a real browser gives the same answer both ways.** When they
@@ -202,7 +202,7 @@ check.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The permission trap is in our notes as a gap with no
 patch, which is why this page tells you to audit rather than promising it is handled.*
 

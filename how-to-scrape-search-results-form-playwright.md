@@ -1,6 +1,6 @@
 # Scrape search results by driving a form in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-search-results-form-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-search-results-form-playwright.png" width="1" height="1" alt="">
 
 **To scrape search results from a form in Playwright, set the fields with `fill`, `type`
 and `select_option` so the page's own `input` and `change` handlers run, wait for the
@@ -279,7 +279,7 @@ grid. The submitted query and its results both live in that request.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The results-versus-empty
 race is here because inferring emptiness from a zero row count quietly loses data on any
 form slow enough to lose it.*

@@ -1,6 +1,6 @@
 # How to scrape shipping rates with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-shipping-rates-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-shipping-rates-playwright.png" width="1" height="1" alt="">
 
 To scrape shipping rates with Playwright, drive a real basket to the step where the site
 actually quotes, capture the quote response rather than the total drawn on screen, and key
@@ -346,7 +346,7 @@ for turning the printed total into a number.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The free-shipping threshold
 is the one that cost real time: a rate table was built from one basket value per
 destination, and half the rows were zeros that only meant the test basket sat above a line

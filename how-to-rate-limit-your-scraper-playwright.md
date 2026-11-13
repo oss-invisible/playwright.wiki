@@ -1,6 +1,6 @@
 # How to rate limit your own Playwright scraper
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-rate-limit-your-scraper-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-rate-limit-your-scraper-playwright.png" width="1" height="1" alt="">
 
 Rate limit your own Playwright scraper by putting a minimum gap plus random jitter between
 navigations, capping how many pages run in parallel, and backing off when the site returns
@@ -249,7 +249,7 @@ model latency, which is the same behaviour layer seen from the other side.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The velocity flag at the
 centre of this page was one our own harness produced before we spaced the runs out.*
 

@@ -1,6 +1,6 @@
 # How to capture XHR and API responses in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-capture-xhr-api-responses-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-capture-xhr-api-responses-playwright.png" width="1" height="1" alt="">
 
 To capture XHR and API responses in Playwright, attach `page.on("response", handler)`
 to read every response, use `page.expect_response(predicate)` to wait for one specific
@@ -290,7 +290,7 @@ absent signal fails the same way a wrong one does.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The abort-everything-heavy
 optimization at the end is one I shipped before I measured what it did to the request
 silhouette.*

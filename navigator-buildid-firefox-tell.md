@@ -1,6 +1,6 @@
 # navigator.buildID and the stale build date tell
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-buildid-firefox-tell.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/navigator-buildid-firefox-tell.png" width="1" height="1" alt="">
 
 Do not spoof `navigator.buildID`. It is a Firefox-only property that reports
 when the browser binary was compiled, and pinning it to a fixed constant on a
@@ -221,7 +221,7 @@ the year should be consistent with your version.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The frozen build
 date was our own mistake, shipped and then measured out.*
 

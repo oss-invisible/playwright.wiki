@@ -1,6 +1,6 @@
 # How to scrape hotel room prices with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-hotel-prices-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-hotel-prices-playwright.png" width="1" height="1" alt="">
 
 The first thing to understand about hotel room prices is that there is no price on the
 page to scrape. Open a property page with no dates chosen and there is nothing to read:
@@ -267,7 +267,7 @@ for spacing the searches without creating a new tell.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The rule that a rate scan
 lives or dies on one coherent identity is something the search loops taught us, not a
 slogan.*

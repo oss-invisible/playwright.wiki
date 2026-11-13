@@ -1,6 +1,6 @@
 # Set geolocation and permissions per Playwright context
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/set-geolocation-permissions-per-playwright-context.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/set-geolocation-permissions-per-playwright-context.png" width="1" height="1" alt="">
 
 A page that calls `navigator.geolocation.getCurrentPosition()` normally triggers a
 permission prompt, and an automated run that never answers it just hangs on a dialog no
@@ -199,7 +199,7 @@ for the order to work through when a session is flagged.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The coordinate is the easy
 part; making it agree with the exit is the work.*
 

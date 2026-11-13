@@ -1,6 +1,6 @@
 # Cloudflare's AI Labyrinth, Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cloudflare-ai-labyrinth-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/cloudflare-ai-labyrinth-explained.png" width="1" height="1" alt="">
 
 Every other page in this corpus is about a gate: a check that decides whether a request gets through. AI Labyrinth is a different idea entirely. It does not block anything. When Cloudflare's systems flag a crawler that is ignoring the site's stated crawl preferences, instead of returning a 403 or a challenge, they hand that crawler an endless supply of real, readable, AI-generated pages that link to more of the same, and let it keep "succeeding" indefinitely against content that was never the site it thinks it is reading.
 
@@ -73,7 +73,7 @@ This is worth being direct about, because it is a genuinely different kind of me
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright), a Firefox
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright), a Firefox
 patched at the C++ level. This mechanism has nothing to do with browser fingerprinting, so this page has
 nothing to claim about engine realness one way or the other, honestly: a scraper that respects a site's
 crawl preferences and does not chase invisible links never triggers it in the first place.*

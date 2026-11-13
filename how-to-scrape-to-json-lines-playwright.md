@@ -1,6 +1,6 @@
 # How to scrape to JSON Lines with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-to-json-lines-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-to-json-lines-playwright.png" width="1" height="1" alt="">
 
 **To scrape to JSON Lines with Playwright, write one `json.dumps` object per line and
 call `fh.flush()` after each write.** Every record is then a complete, valid line the
@@ -260,7 +260,7 @@ timezone on a long crawl.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The array-versus-JSON-Lines
 lesson cost a partial crawl before it cost a paragraph.*
 

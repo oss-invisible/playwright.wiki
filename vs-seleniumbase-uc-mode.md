@@ -1,6 +1,6 @@
 # invisible_playwright vs SeleniumBase UC Mode
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-seleniumbase-uc-mode.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-seleniumbase-uc-mode.png" width="1" height="1" alt="">
 
 invisible_playwright and SeleniumBase UC Mode fix automation blocks at different layers.
 UC Mode is a Selenium driver-timing trick: it detaches `chromedriver` from Chrome during
@@ -242,7 +242,7 @@ for the comparison method to settle it yourself.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. UC Mode's disconnect trick is
 a smart answer to the driver-channel question, and a reminder that the engine and the machine
 are a different question entirely.*

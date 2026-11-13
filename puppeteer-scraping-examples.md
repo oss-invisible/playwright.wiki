@@ -1,6 +1,6 @@
 # Puppeteer scraping examples, and what happens when you run them against a real defense
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/puppeteer-scraping-examples.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/puppeteer-scraping-examples.png" width="1" height="1" alt="">
 
 Every Puppeteer tutorial shows the same six patterns. They are worth having in
 one place, and worth being honest about: none of them, run as written, holds
@@ -147,7 +147,7 @@ for the request-interception pattern done in Playwright's API.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright).
 The code on this page is ordinary Puppeteer, shown honestly next to what it
 does and does not survive, rather than presented as a stealth technique it
 never was.*

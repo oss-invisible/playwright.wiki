@@ -1,6 +1,6 @@
 # Codec fingerprinting: canPlayType and MediaCapabilities
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/codec-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/codec-fingerprinting.png" width="1" height="1" alt="">
 
 Codec fingerprinting identifies a browser by which media formats it claims it can
 decode, and identifies the machine underneath by how efficiently it decodes them. Ask a
@@ -186,7 +186,7 @@ and [Playwright in Docker](playwright-docker-detection), which are the rest of t
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The joint sampling is the same decision made for
 audio, storage quota and antialiasing, and for the same reason: independently sampled
 dimensions contradict each other.*

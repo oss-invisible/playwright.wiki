@@ -1,6 +1,6 @@
 # Service workers, storage partitioning and automation
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/service-workers-storage-partitioning.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/service-workers-storage-partitioning.png" width="1" height="1" alt="">
 
 Two things about service workers matter for automation and neither appears in the privacy
 write-ups that rank for this topic.
@@ -195,7 +195,7 @@ side channel in another place.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The service-worker option is exposed rather than
 forced here, because blocking is the right call for some jobs and a signal for others.*
 

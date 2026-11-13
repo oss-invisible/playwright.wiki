@@ -1,6 +1,6 @@
 # How to scrape wine and spirits catalogs with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-wine-catalog-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-wine-catalog-playwright.png" width="1" height="1" alt="">
 
 To scrape a wine and spirits catalog with Playwright, key every row by name, vintage
 and bottle size together, not by name alone, treat the size selector the way
@@ -321,7 +321,7 @@ for parsing the fields that sit next to vintage on the same row.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The row key on an
 early version of this pattern was name and producer alone, and it ran for months
 before anyone noticed a later vintage had been silently overwriting an earlier

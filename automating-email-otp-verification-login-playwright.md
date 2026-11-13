@@ -1,6 +1,6 @@
 # Automating an Email OTP / Verification-Link Login with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/automating-email-otp-verification-login-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/automating-email-otp-verification-login-playwright.png" width="1" height="1" alt="">
 
 This page is about a specific, ordinary automation need: your own application, or an
 account you control, sends a one-time code or a magic link by email as part of login,
@@ -274,7 +274,7 @@ for the same total-budget thinking applied to a poll loop instead of a request r
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The code arriving is the easy part; keeping the
 browser that asked for it and the one that spends it as the same machine is the part
 worth writing down.*

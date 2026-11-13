@@ -1,6 +1,6 @@
 # AudioContext sampleRate and latency as a fingerprint
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/audiocontext-samplerate-latency-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/audiocontext-samplerate-latency-fingerprint.png" width="1" height="1" alt="">
 
 An `AudioContext` fingerprints a machine before it renders a single sample: `sampleRate`,
 `outputLatency` and `destination.maxChannelCount` are read straight from the operating
@@ -214,7 +214,7 @@ the audio device sits in the order you should debug.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The audio device is one of
 the machine tells no page-level plugin can reach, which is why it is solved in the engine.*
 

@@ -1,6 +1,6 @@
 # How to wait for content to load in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-wait-for-page-load-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-wait-for-page-load-playwright.png" width="1" height="1" alt="">
 
 To wait for content to load in Playwright, wait for the specific signal you actually
 need - a specific element with `wait_for_selector`, or a condition with
@@ -257,7 +257,7 @@ for where a uniform-timing tell sits in the overall order.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The waits on this page are
 the ones its own test suites settled on after a fixed-sleep version under-collected on a
 slower connection.*

@@ -1,6 +1,6 @@
 # How to scrape geotargeted content with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-geotargeted-content-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-geotargeted-content-playwright.png" width="1" height="1" alt="">
 
 Geotargeted content is content a site serves differently by region: prices in a local
 currency, availability that changes by country, copy in a local language. To scrape the
@@ -284,7 +284,7 @@ for the request-header side of the same agreement problem.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The region surfaces above are
 derived from one egress lookup so they cannot drift apart, which is the whole reason a
 geotargeted session holds together.*

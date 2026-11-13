@@ -1,6 +1,6 @@
 # How to scrape newsletter archives with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-newsletter-archives-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-newsletter-archives-playwright.png" width="1" height="1" alt="">
 
 To scrape newsletter archives with Playwright, page through the archive index until a
 page comes back empty or its first item repeats the item from the page before, since
@@ -351,7 +351,7 @@ for the numbered-pagination case this archive's index resembles but does not qui
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A backfilled batch of
 issues once got its archive date treated as the send date in a cadence report, and the
 report showed a two-week silent stretch that had never actually happened.*

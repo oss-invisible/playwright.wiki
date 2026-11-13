@@ -1,6 +1,6 @@
 # invisible_playwright vs rebrowser-patches: the same CDP fix
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-rebrowser-patches.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-rebrowser-patches.png" width="1" height="1" alt="">
 
 **invisible_playwright and rebrowser-patches do not compete; they work at
 different layers.** rebrowser-patches fixes a Chromium CDP leak (`Runtime.enable`)
@@ -120,7 +120,7 @@ its own remaining gaps.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on two unrelated projects finding the same
 answer to the same leak from opposite directions.*
 

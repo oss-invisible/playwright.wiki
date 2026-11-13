@@ -1,6 +1,6 @@
 # How to scrape delivery slots with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-delivery-slots-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-delivery-slots-playwright.png" width="1" height="1" alt="">
 
 To scrape delivery slots with Playwright, set the postcode and the basket the reading
 belongs to, capture the grid response the page fetches per week instead of reading the
@@ -254,7 +254,7 @@ for keeping one basket coherent across a run.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The empty-basket reading was taken for weeks before anyone checked that chilled
 goods change which slots the page will even offer.*
 

@@ -1,6 +1,6 @@
 # botasaurus vs invisible_playwright: framework vs library
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-botasaurus.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-botasaurus.png" width="1" height="1" alt="">
 
 botasaurus is a batteries-included scraping framework built around Chrome;
 invisible_playwright is a patched-Firefox engine plus a seed-reproducible
@@ -205,7 +205,7 @@ and reach for a real engine for the hard ones.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It is a browser and a
 fingerprint, not a scraping framework, and it still needs a clean exit and human
 pacing to matter.*

@@ -1,6 +1,6 @@
 # How to scrape location-based store prices with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-local-store-prices-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-local-store-prices-playwright.png" width="1" height="1" alt="">
 
 To scrape location-based store prices with Playwright, drive the store or ZIP picker
 first, read the location cookie back to confirm the site accepted it, then crawl with
@@ -254,7 +254,7 @@ for keeping the store across runs.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seed keeps the browser
 honest with itself; keeping it honest about where it is standing is still your job.*
 

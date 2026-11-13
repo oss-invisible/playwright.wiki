@@ -1,6 +1,6 @@
 # F5 Distributed Cloud Bot Defense (Shape), Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/f5-shape-distributed-cloud-bot-defense-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/f5-shape-distributed-cloud-bot-defense-explained.png" width="1" height="1" alt="">
 
 F5 Distributed Cloud Bot Defense is not a product F5 built. It is Shape Security, a company F5 acquired in January 2020 for roughly a billion dollars, its single largest acquisition at the time, folded into F5's platform and renamed twice since (Shape Enterprise Defense, then Shape Integrated Bot Defense, now F5 Distributed Cloud Bot Defense). The mechanism underneath is the one Shape built for years of retail, banking and airline traffic before the acquisition.
 
@@ -61,7 +61,7 @@ What it does not touch: the server-side evaluation itself, which happens on F5's
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright), a Firefox
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright), a Firefox
 patched at the C++ level. F5's own documentation stops at category-level language for what its
 telemetry evaluation checks; this page stops there too rather than filling the gap with
 reverse-engineered specifics nobody has published for this particular vendor as of this writing.*

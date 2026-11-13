@@ -1,6 +1,6 @@
 # Does Playwright Get Detected on the First Request?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-get-detected-first-request.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-playwright-get-detected-first-request.png" width="1" height="1" alt="">
 
 Yes, it can, and the surprising part is that it can happen before a single line
 of your page's JavaScript runs. People picture detection as something that
@@ -193,7 +193,7 @@ for the layer just above it.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The handshake is
 real because the browser is real; the exit and the pacing are still yours to get
 right.*

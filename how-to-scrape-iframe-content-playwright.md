@@ -1,6 +1,6 @@
 # How to scrape iframe content with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-iframe-content-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-iframe-content-playwright.png" width="1" height="1" alt="">
 
 Scraping an iframe splits into two cases that look identical in the page source and
 behave nothing alike in code. One is a five-minute job with `frame_locator`. The other
@@ -226,7 +226,7 @@ for the most common cross-origin frame you will actually need to click.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The same-origin code here
 is ordinary Playwright; the cross-origin case is the one that took real engine work.*
 

@@ -1,6 +1,6 @@
 # Playwright TargetClosedError: the causes and the fixes
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-targetclosederror-causes.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-targetclosederror-causes.png" width="1" height="1" alt="">
 
 `TargetClosedError` means the thing Playwright was talking to went away. The client
 had a live connection to a browser or a page, the other end vanished, and the next
@@ -246,7 +246,7 @@ for the version-alignment gate behind cause 2.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. All three causes above are
 failures this project shipped, diagnosed, and gated against, not hypotheticals.*
 

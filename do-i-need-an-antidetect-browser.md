@@ -1,6 +1,6 @@
 # Anti-detect browser or Playwright stealth: which you need
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/do-i-need-an-antidetect-browser.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/do-i-need-an-antidetect-browser.png" width="1" height="1" alt="">
 
 The honest version of this question is not "which one wins". It is "which
 layers do I actually need, and which am I paying for twice". A commercial
@@ -221,7 +221,7 @@ cannot substitute for them.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The engine layer
 is the part I can hand you; the clean IP is the part you still have to bring.*
 

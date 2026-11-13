@@ -1,6 +1,6 @@
 # How to extract JSON-LD structured data with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-json-ld-structured-data-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-extract-json-ld-structured-data-playwright.png" width="1" height="1" alt="">
 
 To extract JSON-LD structured data with Playwright, select every
 `script[type='application/ld+json']` block, read the text of each with
@@ -252,7 +252,7 @@ for keeping the real page in front of your parser.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The empty-block-as-signal
 rule came from a run that "succeeded" on every URL and returned nothing.*
 

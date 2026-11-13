@@ -1,6 +1,6 @@
 # CSS fingerprinting: what media queries reveal
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/css-media-query-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/css-media-query-fingerprinting.png" width="1" height="1" alt="">
 
 **CSS fingerprinting identifies a machine using only stylesheet media queries and system
 colours, with no JavaScript at all.** Media queries reveal the pointer type, the
@@ -216,7 +216,7 @@ platform tell that no script controls, and
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The system-colour palette is pinned here because a
 commercial detector was hashing it and catching the host operating system through it.*
 

@@ -1,6 +1,6 @@
 # What does a mobile carrier IP look like to a site?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/what-a-mobile-carrier-ip-looks-like.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/what-a-mobile-carrier-ip-looks-like.png" width="1" height="1" alt="">
 
 A mobile carrier IP does not look like a home broadband line, and sites know the
 difference. It sits behind carrier-grade NAT, its ASN belongs to a mobile operator, it is
@@ -207,7 +207,7 @@ machine, not the address, is what a fingerprint identifies.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It looks like a real desktop
 browser, which is why it passes most checks; the exit and the pacing are still yours to
 get right.*

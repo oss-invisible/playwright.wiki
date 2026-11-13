@@ -1,6 +1,6 @@
 # How to Handle a PDF That Opens in a New Tab with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-pdf-opens-new-tab-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-handle-pdf-opens-new-tab-playwright.png" width="1" height="1" alt="">
 
 A link that opens a PDF in a new tab hands you two separate problems, and most
 attempts at this fail because they only solve the first one. The first problem is
@@ -221,7 +221,7 @@ for the different problem of producing a PDF rather than consuming one.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The viewer tab is a real
 page and Playwright will happily hand it to you; it is just not the document you
 actually wanted.*

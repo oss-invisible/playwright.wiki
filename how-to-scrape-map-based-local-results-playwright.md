@@ -1,6 +1,6 @@
 # Scrape local business results from a map with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-map-based-local-results-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-map-based-local-results-playwright.png" width="1" height="1" alt="">
 
 A map-based results list is not a page of rows you can paginate. It is a projection of
 whatever falls inside the current latitude and longitude bounding box, and the list only
@@ -286,7 +286,7 @@ why the map needs a real one.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The blank-canvas-on-a-
 software-renderer failure above is one we watched happen before the seed-stable GPU string
 fixed it.*

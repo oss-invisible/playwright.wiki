@@ -1,6 +1,6 @@
 # Why Playwright Locators Never Throw StaleElementReferenceException
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-vs-selenium-stale-element-reference.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-vs-selenium-stale-element-reference.png" width="1" height="1" alt="">
 
 Playwright locators do not throw `StaleElementReferenceException` because there is no
 Playwright equivalent of the object that goes stale. Selenium's `WebElement` is a
@@ -235,7 +235,7 @@ for picking the right wait signal in a dynamic page.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. None of this is a stealth
 feature. It is just one fewer class of bug to carry over from a Selenium codebase.*
 

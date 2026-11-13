@@ -1,6 +1,6 @@
 # Is Playwright Firefox Harder to Detect Than Chromium?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/is-playwright-firefox-harder-to-detect-chromium.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/is-playwright-firefox-harder-to-detect-chromium.png" width="1" height="1" alt="">
 
 Short version: there is one structural reason Firefox starts from a slightly
 cleaner position, it is smaller than most people hope, and it does nothing about
@@ -166,7 +166,7 @@ human behaviour.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The one-family
 advantage is real; the caveat that travels with it is the part worth remembering.*
 

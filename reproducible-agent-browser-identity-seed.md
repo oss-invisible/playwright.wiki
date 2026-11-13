@@ -1,6 +1,6 @@
 # Give each AI agent a reproducible browser identity
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/reproducible-agent-browser-identity-seed.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/reproducible-agent-browser-identity-seed.png" width="1" height="1" alt="">
 
 An agent that relaunches the browser between steps, or retries a task the next day,
 usually gets a brand new device each time: a different GPU string, a different canvas
@@ -203,7 +203,7 @@ and [what stealth does and does not fit for AI browser agents](ai-browser-agents
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seed is the browser;
 the proxy and the pacing are still yours.*
 

@@ -1,6 +1,6 @@
 # Client Hints and Sec-Fetch: headers that must agree
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/client-hints-sec-fetch.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/client-hints-sec-fetch.png" width="1" height="1" alt="">
 
 [Client Hints](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Client_hints) and
 Sec-Fetch are two families of request headers the browser generates from
@@ -202,7 +202,7 @@ the same argument from the other end,
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. Running a real Firefox means the Client Hints
 question answers itself, which is the kind of advantage you only get by not lying in the
 first place.*

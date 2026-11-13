@@ -1,6 +1,6 @@
 # tls-client vs a real browser: when TLS is enough
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-tls-client.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-tls-client.png" width="1" height="1" alt="">
 
 `tls-client` is a Go library with Python bindings that reproduces a browser's TLS
 handshake and HTTP/2 settings at the socket level. It is a genuinely good tool, and for
@@ -194,7 +194,7 @@ browser rather than a verdict.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The rule at the end, socket
 client for response data and a browser only for pages that must run, is how the pipeline
 here is actually split.*

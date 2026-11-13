@@ -1,6 +1,6 @@
 # How to scrape accordion and tab content with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-accordion-and-tab-content-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-accordion-and-tab-content-playwright.png" width="1" height="1" alt="">
 
 To scrape accordion and tab content with Playwright, work out first whether the panels
 already sit in the DOM hidden by CSS or arrive over the network on first expand, then read
@@ -320,7 +320,7 @@ for panels that fetch on first expand.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Expanding every panel first and reading afterwards is the approach that failed
 silently on the accordions that unmount the panel you just left.*
 

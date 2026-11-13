@@ -1,6 +1,6 @@
 # Why content_frame() returns None for a cross-origin iframe
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cross-origin-iframe-unreachable.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/cross-origin-iframe-unreachable.png" width="1" height="1" alt="">
 
 `content_frame()` returns `None` for a cross-origin iframe when Firefox's
 site-isolation feature puts that iframe in a separate OS process: the automation
@@ -133,7 +133,7 @@ for the reproduction discipline that caught the two wrong fixes here.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on a bug that took two wrong committed fixes before
 the actual cause was reproduced.*
 

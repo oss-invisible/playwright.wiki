@@ -1,6 +1,6 @@
 # Scrape a map-based search with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-map-based-search-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-map-based-search-playwright.png" width="1" height="1" alt="">
 
 To scrape a map-based search with Playwright, capture the bounding-box marker request
 the map fires for the visible rectangle, drive pan and zoom to move that viewport across
@@ -264,7 +264,7 @@ still gets blocked.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The 41-versus-612 count
 above is why this page argues the grid is the data and not an optimization.*
 

@@ -1,6 +1,6 @@
 # Playwright "Frame Was Detached" Error
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-frame-was-detached-error.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-frame-was-detached-error.png" width="1" height="1" alt="">
 
 "Frame was detached" means the frame object itself, usually an iframe, was removed from
 the page entirely: Playwright's own `framedetached` event fired for it, and any
@@ -176,7 +176,7 @@ detached.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Frame detachment is the
 page's own DOM management; the automation protocol tracking it is Playwright's, and
 nothing here touches this project's stealth layer.*

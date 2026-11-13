@@ -1,6 +1,6 @@
 # Content-Security-Policy Blocks Playwright's Injected Scripts
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/content-security-policy-blocks-playwright-scripts.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/content-security-policy-blocks-playwright-scripts.png" width="1" height="1" alt="">
 
 A page that ships a
 [`Content-Security-Policy`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Security-Policy)
@@ -193,7 +193,7 @@ rather than a free pass.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. CSP enforcement is the
 browser's own security layer, unaffected by fingerprint patching in either direction.*
 

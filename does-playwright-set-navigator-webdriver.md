@@ -1,6 +1,6 @@
 # Does Playwright Set navigator.webdriver to True?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-set-navigator-webdriver.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-playwright-set-navigator-webdriver.png" width="1" height="1" alt="">
 
 Short version: yes. A browser launched by stock Playwright reports
 [`navigator.webdriver`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/webdriver) `=== true`, and it has done so for years. That single boolean is
@@ -205,7 +205,7 @@ and [the checklist for being detected on one site](playwright-detected-as-bot).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The flag reads false
 because the browser's own code returns false, not because a script overwrote it.*
 

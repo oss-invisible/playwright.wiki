@@ -1,6 +1,6 @@
 # getClientRects fingerprinting: subpixel geometry as ID
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/getclientrects-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/getclientrects-fingerprinting.png" width="1" height="1" alt="">
 
 Most fingerprinting pages measure something you think of as visual: a canvas drawing,
 a WebGL string, an audio buffer. This one measures the position of text on the page,
@@ -207,7 +207,7 @@ a geometry mismatch.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The rects are Windows rects
 because Windows drew them, not because we wrote them down.*
 

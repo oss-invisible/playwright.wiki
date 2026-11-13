@@ -1,6 +1,6 @@
 # How to check if a proxy leaks your real IP
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-check-proxy-ip-leak.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-check-proxy-ip-leak.png" width="1" height="1" alt="">
 
 The reliable proxy-leak check confirms the correct WebRTC, IPv6, DNS and timezone values
 are present for the proxy's exit, not that the wrong ones are absent. Most checks do the
@@ -249,7 +249,7 @@ compare-against-a-real-browser method these checks sit inside.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The negative-only WebRTC gate
 described here is a mistake this project made and then fixed, which is why the rule is
 written in the positive form.*

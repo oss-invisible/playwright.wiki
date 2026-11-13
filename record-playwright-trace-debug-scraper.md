@@ -1,6 +1,6 @@
 # Record a Playwright trace to debug a failed scrape
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/record-playwright-trace-debug-scraper.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/record-playwright-trace-debug-scraper.png" width="1" height="1" alt="">
 
 A scrape that fails once in twenty runs is the worst kind to debug, because by the
 time you read the exception the page is gone. The selector timed out, the process
@@ -188,7 +188,7 @@ for where to go once the trace shows a challenge instead of a page.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A trace shows you the page;
 it cannot show you the address you arrived from.*
 

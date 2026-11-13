@@ -1,6 +1,6 @@
 # Playwright stealth vs undetected-chromedriver and nodriver
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-nodriver.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-nodriver.png" width="1" height="1" alt="">
 
 nodriver and undetected-chromedriver are Chrome-only automation tools with their
 own API, not Playwright forks, and neither claims to hide your IP or change your
@@ -140,7 +140,7 @@ layer neither of these tools works at.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. nodriver and undetected-chromedriver solve a real
 problem neither one overclaims, at a layer this project does not compete at directly.*
 

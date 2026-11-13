@@ -1,6 +1,6 @@
 # Can two devices share a browser fingerprint?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-two-devices-share-a-browser-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/can-two-devices-share-a-browser-fingerprint.png" width="1" height="1" alt="">
 
 Yes, two devices can present the same browser fingerprint, and if your goal is not to
 be followed around, that is the outcome you want rather than the one to avoid.
@@ -189,7 +189,7 @@ and [when the timezone does not match the proxy](timezone-proxy-mismatch).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The anonymity-set framing
 is the one that keeps me from "fixing" a shared fingerprint that was doing its job.*
 

@@ -1,6 +1,6 @@
 # puppeteer-real-browser vs invisible_playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-puppeteer-real-browser.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-puppeteer-real-browser.png" width="1" height="1" alt="">
 
 Both projects exist to answer the same complaint: a real page and an automated
 one come back different, and the automated one loses. They take opposite routes
@@ -191,7 +191,7 @@ browser is actually detected](how-to-test-bot-detection).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seed in the
 example is real; the promise that a good fingerprint fixes a bad IP is not, and
 this page exists partly to say so.*

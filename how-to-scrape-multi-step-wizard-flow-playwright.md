@@ -1,6 +1,6 @@
 # Scrape a multi-step wizard flow with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-multi-step-wizard-flow-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-multi-step-wizard-flow-playwright.png" width="1" height="1" alt="">
 
 To scrape a multi-step wizard flow with Playwright, complete each step in the order the
 server expects instead of deep-linking to a later one, read and carry the per-step token
@@ -247,7 +247,7 @@ mid-step re-render can produce.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The step-three redirect that
 is really a state problem is a mistake I have made more than once.*
 

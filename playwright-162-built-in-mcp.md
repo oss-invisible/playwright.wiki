@@ -1,6 +1,6 @@
 # Playwright 1.62 Ships MCP In the Box
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-162-built-in-mcp.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-162-built-in-mcp.png" width="1" height="1" alt="">
 
 Playwright 1.62, released 24 July 2026, bundles the Playwright MCP server directly
 into the core `playwright` package, alongside a new `playwright-cli`. Both now run
@@ -176,7 +176,7 @@ for what an agent-driven session still needs to handle itself.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A bundled CLI is a
 convenience, not a new capability; the engine underneath it is doing what it was
 already doing.*

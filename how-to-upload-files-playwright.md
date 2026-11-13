@@ -1,6 +1,6 @@
 # How to upload files with Playwright, and verify it landed
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-upload-files-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-upload-files-playwright.png" width="1" height="1" alt="">
 
 To upload a file with Playwright, call `page.set_input_files(selector, path)` when the
 page has an `<input type="file">`, or use `page.expect_file_chooser()` when the input
@@ -271,7 +271,7 @@ assuming the submit worked.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The upload path is plain
 Playwright; what makes it safe is the same trusted-event boundary the pointer work leans
 on.*

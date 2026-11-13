@@ -1,6 +1,6 @@
 # AI Agents and Frameworks
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-ai-agents.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/guides-ai-agents.png" width="1" height="1" alt="">
 
 The newest category here, and the one with the most room to grow. An AI agent that
 drives a browser inherits every fingerprinting surface a human-scripted session
@@ -13,7 +13,7 @@ Playwright, or not to touch Firefox, at all.
 These pages are for developers wiring an agent to this engine. The
 agent-experience side - what to run, which agent products compare how, what to
 check when an agent gets blocked - lives on the
-[invisible_playwright_mcp wiki](https://github.com/feder-cr/invisible_playwright_mcp/wiki), the agent built on this
+[invisible_playwright_mcp wiki](https://github.com/oss-invisible/playwright_mcp/wiki), the agent built on this
 same engine.
 
 ## Framework integrations

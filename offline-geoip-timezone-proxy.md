@@ -1,6 +1,6 @@
 # Offline timezone resolution from a proxy exit IP
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/offline-geoip-timezone-proxy.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/offline-geoip-timezone-proxy.png" width="1" height="1" alt="">
 
 The wrapper resolves the browser timezone offline: it reads the proxy exit IP once, over
 the proxy it was already using, and maps that IP to an [IANA timezone](https://www.iana.org/time-zones) against a locally
@@ -247,7 +247,7 @@ where each new exit is a fresh resolution.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The offline path exists because
 the online one, convenient in a harness, is a request a real browser never makes.*
 

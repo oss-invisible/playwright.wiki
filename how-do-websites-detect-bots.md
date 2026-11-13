@@ -1,6 +1,6 @@
 # How do websites detect bots?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-do-websites-detect-bots.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-do-websites-detect-bots.png" width="1" height="1" alt="">
 
 Not with one check. A modern detector reads four independent layers, scores each,
 and blocks on the combination. That is the single most useful thing to understand
@@ -206,7 +206,7 @@ for the handshake half of layer three.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It closes the fingerprint
 and driver layers so you can spend your attention on the two it honestly cannot: the IP
 and the pacing.*

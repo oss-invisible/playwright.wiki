@@ -1,6 +1,6 @@
 # Arkose Labs (FunCaptcha), Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/arkose-labs-funcaptcha-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/arkose-labs-funcaptcha-explained.png" width="1" height="1" alt="">
 
 FunCaptcha looks different from the CAPTCHAs it competes with. Instead of distorted text or a grid of storefronts, Arkose Labs presents a small interactive puzzle: rotate a 3D object to the right orientation, match a shape, answer a short audio or logic prompt. Arkose maintains a large, growing library of these, over 1,250 puzzle variants by one practitioner count.
 
@@ -70,7 +70,7 @@ The **puzzle itself is a different kind of gate entirely**, the same structural 
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright), a Firefox
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright), a Firefox
 patched at the C++ level. Arkose's own materials stop at category-level claims about its risk engine,
 and this page stops there too for anything not independently corroborated. It does not describe, and
 this project does not build, a way to solve FunCaptcha's puzzles for you.*

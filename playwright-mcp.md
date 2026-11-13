@@ -1,9 +1,9 @@
 # Using invisible_playwright with Microsoft's Playwright MCP
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-mcp.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-mcp.png" width="1" height="1" alt="">
 
 **There is a server for this engine:**
-[`invisible-playwright-mcp`](https://github.com/feder-cr/invisible_playwright_mcp/wiki/mcp-server).
+[`invisible-playwright-mcp`](https://github.com/oss-invisible/playwright_mcp/wiki/mcp-server).
 One line, and it carries the seeded profile and the humanised pointer that the
 route on this page cannot:
 
@@ -30,7 +30,7 @@ uv add invisible-playwright
 uv run python -c "from invisible_playwright import ensure_binary; print(ensure_binary())"
 ```
 
-Run them in a uv project; [the README's install steps](https://github.com/feder-cr/invisible_playwright#install) create one.
+Run them in a uv project; [the README's install steps](https://github.com/oss-invisible/playwright#install) create one.
 
 The second command downloads the patched Firefox on first run, caches it, and prints
 the path. Give that path to the MCP server:
@@ -116,7 +116,7 @@ knowing before you trust the session.
 ## Short answers to the questions that lead here
 
 **Is there an MCP server for this project?** Yes:
-[`invisible-playwright-mcp`](https://github.com/feder-cr/invisible_playwright_mcp/wiki/mcp-server),
+[`invisible-playwright-mcp`](https://github.com/oss-invisible/playwright_mcp/wiki/mcp-server),
 `uvx invisible-playwright-mcp`. It launches through the engine, so the seeded
 profile and the humanised pointer come with it.
 

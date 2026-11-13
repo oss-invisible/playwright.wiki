@@ -1,6 +1,6 @@
 # invisible_playwright vs DrissionPage
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-drission-page.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-drission-page.png" width="1" height="1" alt="">
 
 invisible_playwright and DrissionPage solve two different problems. DrissionPage fuses a
 fast HTTP session mode with a CDP-driven Chromium browser mode in one object;
@@ -217,7 +217,7 @@ for working a real block in the right order.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The dual-mode split is not a
 knock on DrissionPage; it is what happens when one object carries two identities.*
 

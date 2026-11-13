@@ -1,6 +1,6 @@
 # Wrap invisible_playwright in a FastAPI service
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/wrap-invisible-playwright-in-a-fastapi-service.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/wrap-invisible-playwright-in-a-fastapi-service.png" width="1" height="1" alt="">
 
 To wrap invisible_playwright in a FastAPI service, start one browser in the
 app's lifespan instead of one per request, hand each incoming request a fresh
@@ -272,7 +272,7 @@ and [how to test whether the result is actually detected](how-to-test-bot-detect
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The service shape
 is easy; the single-IP cost is the part people ship without noticing.*
 

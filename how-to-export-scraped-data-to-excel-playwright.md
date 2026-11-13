@@ -1,6 +1,6 @@
 # How to export scraped data to Excel with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-export-scraped-data-to-excel-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-export-scraped-data-to-excel-playwright.png" width="1" height="1" alt="">
 
 To export scraped data to Excel with Playwright without it getting corrupted, read the
 values from a rendered browser as exact strings, then write them with openpyxl and set the
@@ -257,7 +257,7 @@ for the client-updated prices that make a static parse insufficient.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The export is only as good as
 the values going into it, and the values are only correct if the browser was treated as
 real.*

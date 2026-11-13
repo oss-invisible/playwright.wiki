@@ -1,6 +1,6 @@
 # How to scrape podcast transcripts with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-podcast-transcripts-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-podcast-transcripts-playwright.png" width="1" height="1" alt="">
 
 To scrape podcast transcripts with Playwright, find the direct link or API response
 carrying the VTT or SRT file before touching the rendered panel, parse it into cues that
@@ -338,7 +338,7 @@ for the sibling problem on video pages that carry captions instead of an audio t
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The first version of this
 scraper joined every cue into one string before storing it, and the day someone asked
 "what minute does she mention the merger" there was no way to answer without re-parsing

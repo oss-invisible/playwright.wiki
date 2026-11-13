@@ -1,6 +1,6 @@
 # Why Does My Playwright Script Get Blocked?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/why-does-my-playwright-script-get-blocked.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/why-does-my-playwright-script-get-blocked.png" width="1" height="1" alt="">
 
 Because "blocked" is not one thing. A block is a decision made by combining several
 independent signals, and the frustrating part is that fixing the loudest one does
@@ -177,7 +177,7 @@ for the machine tells that surface in the cloud.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It fixes the layer it can
 prove it fixes, and says plainly which three it leaves to you.*
 

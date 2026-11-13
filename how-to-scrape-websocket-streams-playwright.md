@@ -1,6 +1,6 @@
 # How to scrape WebSocket streams with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-websocket-streams-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-websocket-streams-playwright.png" width="1" height="1" alt="">
 
 **To scrape a WebSocket stream with Playwright, subscribe with `page.on("websocket")`,
 attach a `framereceived` handler to every socket it reports, classify each frame before
@@ -370,7 +370,7 @@ how a capture ends.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The connection id is the
 field that was missing the first time: a six-hour capture crossed two silent reconnects,
 looked complete, and held three overlapping sequence ranges nobody saw until it was

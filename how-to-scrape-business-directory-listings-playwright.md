@@ -1,6 +1,6 @@
 # How to scrape business directory listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-business-directory-listings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-business-directory-listings-playwright.png" width="1" height="1" alt="">
 
 To scrape business directory listings with Playwright, drive the search form for each
 location-and-category pair, wait for the results to render, un-obfuscate the contact fields,
@@ -274,7 +274,7 @@ and [why a click needs to be trusted](playwright-clicks-istrusted).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The nested-loop shape and the
 honest split between fingerprint and volume are both mistakes I made before I wrote them
 down.*

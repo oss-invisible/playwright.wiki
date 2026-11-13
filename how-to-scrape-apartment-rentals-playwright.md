@@ -1,6 +1,6 @@
 # How to scrape apartment rentals with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-apartment-rentals-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-apartment-rentals-playwright.png" width="1" height="1" alt="">
 
 To scrape apartment rentals with Playwright, launch a real browser, wait for the
 unit-availability XHR the listing fires after it loads, and parse the per-floorplan price
@@ -283,7 +283,7 @@ for the case where units are rendered in rather than fetched, and
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The unit-level table, the
 move-in-date key, and the snapshot caveat are all things a real rental crawl teaches you the
 hard way.*

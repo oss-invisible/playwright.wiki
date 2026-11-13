@@ -1,6 +1,6 @@
 # How to scrape vacation rental listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-vacation-rental-listings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-vacation-rental-listings-playwright.png" width="1" height="1" alt="">
 
 To scrape vacation rental listings with Playwright, drive a listing's date and guest
 inputs so the site prices a concrete stay, then read the fee-inclusive total from the
@@ -298,7 +298,7 @@ currency and tax on a listing depend on where the request appears to come from.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The first version of this
 crawl stored the card's headline rate as the price, and the gap only surfaced when a spot
 check against the checkout total came back different on every single row.*

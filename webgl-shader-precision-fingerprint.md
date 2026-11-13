@@ -1,6 +1,6 @@
 # WebGL shader precision as a fingerprint surface
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webgl-shader-precision-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/webgl-shader-precision-fingerprint.png" width="1" height="1" alt="">
 
 WebGL shader precision is a third browser-fingerprinting surface, read with
 `getShaderPrecisionFormat` and hashed separately from the numeric `getParameter` limits and
@@ -237,7 +237,7 @@ enabling it.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The shader precision
 component was carrying half a tampering signal that no numeric-parameter check would ever
 have found.*

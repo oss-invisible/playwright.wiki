@@ -1,6 +1,6 @@
 # How to scrape multi-select facet filters with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-multi-select-facets-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-multi-select-facets-playwright.png" width="1" height="1" alt="">
 
 To scrape multi-select facet filters with Playwright, expand every "show more" control
 before reading a group, wait for the facet response, not for the URL to change,
@@ -341,7 +341,7 @@ for the general "hidden or absent" test the show-more case is one instance of.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Reading the counts as soon as
 the URL changed is the mistake this page corrects: the address bar updates inside the click
 handler and the numbers repaint after the response, so a whole facet table came back shifted

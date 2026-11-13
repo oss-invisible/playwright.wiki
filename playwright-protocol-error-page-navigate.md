@@ -1,6 +1,6 @@
 # Playwright "Protocol Error (Page.navigate)"
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-protocol-error-page-navigate.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-protocol-error-page-navigate.png" width="1" height="1" alt="">
 
 `Page.navigate` is not a Chromium-only string. It is the internal channel-and-method
 name Playwright's own driver uses for a navigation command, and reports of it firing
@@ -168,7 +168,7 @@ by a navigation racing your own code rather than being refused outright.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Navigation dispatch is
 Playwright's own client code, so this is a driver-mechanics problem to diagnose, not a
 fingerprint one.*

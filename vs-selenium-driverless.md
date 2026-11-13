@@ -1,6 +1,6 @@
 # selenium-driverless vs invisible_playwright stealth
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-selenium-driverless.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-selenium-driverless.png" width="1" height="1" alt="">
 
 selenium-driverless is a real, established Python library with a substantial user
 base. It keeps a
@@ -179,7 +179,7 @@ and Chromium](firefox-vs-chromium-antidetect).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It passes most detection
 because it is built to look like a real browser driven by a real person, and it still needs
 a clean exit and human pacing from you.*

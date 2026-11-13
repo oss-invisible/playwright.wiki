@@ -1,6 +1,6 @@
 # DOM-reading vs screenshot agents: which stealth helps
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/dom-reading-vs-screenshot-agents.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/dom-reading-vs-screenshot-agents.png" width="1" height="1" alt="">
 
 Which stealth signal helps depends on how the agent perceives the page, not on the model
 behind it. A DOM-reading agent acts on selectors, so it is exposed at the DOM and driver
@@ -200,7 +200,7 @@ and [can websites detect Playwright](can-websites-detect-playwright).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The engine changes what the
 page can measure about the browser; the address and the pacing are still yours to bring.*
 

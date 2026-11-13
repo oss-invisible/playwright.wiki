@@ -1,6 +1,6 @@
 # Scrape date-picker calendars with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-date-picker-calendar-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-date-picker-calendar-playwright.png" width="1" height="1" alt="">
 
 To scrape a date-picker calendar with Playwright, drive it the way a person does: click
 the field to open the widget, page to the target month by reading the header, filter to
@@ -281,7 +281,7 @@ or contradicts the exit IP mid-walk is what a long session is good at exposing.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The calendar mechanics are
 the same for every tool; the one-identity-across-a-long-sweep part is why this one exists.*
 

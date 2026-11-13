@@ -1,6 +1,6 @@
 # How to rotate proxies when scraping with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-rotate-proxies-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-rotate-proxies-playwright.png" width="1" height="1" alt="">
 
 To rotate proxies in Playwright, assign one proxy per browser session and keep it for
 the life of that session, authenticate it on the path that carries its scheme, resolve
@@ -255,7 +255,7 @@ for where proxy rotation sits among the other layers a block can come from.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level and driven by stock Playwright. The IP is the part
 every rotation tutorial covers; the timezone it leaves behind is the part that gets
 sessions caught.*

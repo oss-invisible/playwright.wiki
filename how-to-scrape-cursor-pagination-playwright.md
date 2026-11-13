@@ -1,6 +1,6 @@
 # How to scrape cursor-based pagination with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-cursor-pagination-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-cursor-pagination-playwright.png" width="1" height="1" alt="">
 
 To scrape cursor-based pagination with Playwright, read the cursor out of the JSON
 payload rather than the DOM, hand it back to the next request exactly as the server
@@ -353,7 +353,7 @@ the fan-out a chain forces one level up.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The checkpoint that stored
 only the cursor is the mistake this page corrects: an expired token came back as a
 healthy 200 carrying the head of the list, and the resume reported success while

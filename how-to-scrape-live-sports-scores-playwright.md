@@ -1,6 +1,6 @@
 # How to scrape live sports scores with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-live-sports-scores-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-live-sports-scores-playwright.png" width="1" height="1" alt="">
 
 To scrape live sports scores with Playwright, treat the score as one field inside a
 larger, time-stamped update instead of a number you read off the page: capture match
@@ -303,7 +303,7 @@ on a real signal.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of a
 score validator here rejected a decrease as a parsing bug; the decrease was a goal
 overturned by video review, and the fix was reading the state field, not tightening the

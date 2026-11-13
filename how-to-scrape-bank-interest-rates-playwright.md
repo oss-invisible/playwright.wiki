@@ -1,6 +1,6 @@
 # How to scrape bank interest rates with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-bank-interest-rates-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-bank-interest-rates-playwright.png" width="1" height="1" alt="">
 
 To scrape published rates, capture the **footnote with the number**. A rate table on a
 bank site is a set of headline figures whose real meaning lives in the small print

@@ -1,6 +1,6 @@
 # Playwright download files with Firefox and the tell
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-download-files-firefox.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-download-files-firefox.png" width="1" height="1" alt="">
 
 To download a file with Playwright and this Firefox, arm `page.expect_download()` before
 the click that triggers the download, read the `download` object off `.value` after the
@@ -221,7 +221,7 @@ logged-in session.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The download works like
 stock Playwright; the honest note about what is and is not page-observable is the part
 worth keeping.*

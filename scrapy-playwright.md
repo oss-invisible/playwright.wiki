@@ -1,6 +1,6 @@
 # Using invisible_playwright with scrapy-playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/scrapy-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/scrapy-playwright.png" width="1" height="1" alt="">
 
 There are two ways to run a patched Firefox inside a Scrapy spider, and they are not
 equivalent: a browser provider, which carries the engine and the seeded profile, or

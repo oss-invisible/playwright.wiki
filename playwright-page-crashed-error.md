@@ -1,6 +1,6 @@
 # Playwright "Page Crashed" Error
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-page-crashed-error.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-page-crashed-error.png" width="1" height="1" alt="">
 
 A page crash and an out-of-memory kill produce the same event in Playwright:
 [`page.on('crash')`](https://playwright.dev/python/docs/api/class-page#page-event-crash)
@@ -204,7 +204,7 @@ benign navigation-timing error that a crash listener helps you avoid confusing t
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Memory management and
 crash handling are inherited from Firefox unchanged; nothing here is a stealth feature,
 and this page does not claim otherwise.*

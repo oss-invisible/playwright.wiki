@@ -1,6 +1,6 @@
 # Crawl list pages to detail pages with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-crawl-list-to-detail-pages-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-crawl-list-to-detail-pages-playwright.png" width="1" height="1" alt="">
 
 To crawl from list pages to detail pages with Playwright, split the crawl into two phases:
 first read every summary card on the list into plain Python values, each carrying its
@@ -290,7 +290,7 @@ for shaping the fan-out.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The two-phase split and the
 velocity flag above are both mistakes this project made before writing them down.*
 

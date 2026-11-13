@@ -1,6 +1,6 @@
 # Run invisible_playwright in Celery task workers
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-in-celery-workers.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/run-invisible-playwright-in-celery-workers.png" width="1" height="1" alt="">
 
 Running invisible_playwright inside Celery means launching one browser per
 worker process at startup and reusing it for every task, opening and closing
@@ -237,7 +237,7 @@ for pacing the queue's concurrency reads as a request rate.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The one-browser-per-process
 rule is here because launching one per task is a mistake that looks fine until the queue fills up.*
 

@@ -1,6 +1,6 @@
 # Using invisible_playwright with Crawlee for Python
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/crawlee-python.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/crawlee-python.png" width="1" height="1" alt="">
 
 Crawlee drives browsers through a plugin, so a different browser backend is a
 subclass instead of a fork. This page is the integration guide for

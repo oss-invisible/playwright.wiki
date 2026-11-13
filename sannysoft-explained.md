@@ -1,6 +1,6 @@
 # What bot.sannysoft.com actually checks, row by row
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/sannysoft-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/sannysoft-explained.png" width="1" height="1" alt="">
 
 bot.sannysoft.com runs three groups of checks: a legacy pass/fail table of automation
 flags, an unscored dump of `navigator` and `screen` properties, and a set of canvas
@@ -193,7 +193,7 @@ and [how to test your own setup against bot detection](how-to-test-bot-detection
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 sannysoft is a release gate here. The element ids above were read off the page, not
 remembered.*
 

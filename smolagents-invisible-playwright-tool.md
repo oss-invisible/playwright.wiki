@@ -1,6 +1,6 @@
 # smolagents: hand the agent an invisible_playwright tool
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/smolagents-invisible-playwright-tool.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/smolagents-invisible-playwright-tool.png" width="1" height="1" alt="">
 
 To hand a smolagents agent an invisible_playwright browser, skip the framework's
 built-in vision-browser tool and register a custom tool function instead: launch
@@ -192,7 +192,7 @@ what carries the disguise.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The tool wrapper here is the
 same two-line launch every other page uses; only the caller changed.*
 

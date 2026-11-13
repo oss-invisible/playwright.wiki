@@ -1,6 +1,6 @@
 # reCAPTCHA v3 score: why a fresh browser scores badly
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/recaptcha-v3-score.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/recaptcha-v3-score.png" width="1" height="1" alt="">
 
 reCAPTCHA v3 does not give you a puzzle. It gives the site a number between 0.0 and
 1.0, and a clean automated browser tends to land at the bottom of that range even when
@@ -172,7 +172,7 @@ consistency argument in its clearest form; and
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The excluded deprecated
 cookie is a real line in our source, with a comment explaining why, because we did
 include it once.*

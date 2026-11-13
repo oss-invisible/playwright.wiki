@@ -1,6 +1,6 @@
 # SOCKS5 vs HTTP proxy: what each does in the browser
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/socks5-vs-http-proxy-browser.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/socks5-vs-http-proxy-browser.png" width="1" height="1" alt="">
 
 **The practical difference between a SOCKS5 and an HTTP proxy in the browser is who
 authenticates and where, not speed.** With a `socks5://` URL the patched Firefox
@@ -229,7 +229,7 @@ browser rather than trusting the scheme alone.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The SOCKS5
 authentication described here exists because the stock engine did not do it, and the
 patch is the reason the scheme can be handed back to the engine at all.*

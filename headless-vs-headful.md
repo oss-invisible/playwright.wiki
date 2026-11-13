@@ -1,6 +1,6 @@
 # Playwright headless vs headed: what detectors see
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/headless-vs-headful.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/headless-vs-headful.png" width="1" height="1" alt="">
 
 The usual advice is that headless gets caught and headful is safer, so run headful if
 you can afford the resources. It points in roughly the right direction for the wrong
@@ -213,7 +213,7 @@ this sits at step three.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. `headless=True` here means headed and hidden, which
 is a decision made specifically because the headless code path is observable.*
 

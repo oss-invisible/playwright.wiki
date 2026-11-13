@@ -1,6 +1,6 @@
 # IPv6 vs IPv4: which does your proxy expose?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ipv6-vs-ipv4-which-does-your-proxy-use.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/ipv6-vs-ipv4-which-does-your-proxy-use.png" width="1" height="1" alt="">
 
 You set a proxy, an IP-echo page shows the proxy's IPv4, and you assume every request
 exits there. On a machine that has working IPv6 that assumption has a hole in it, and
@@ -238,7 +238,7 @@ through the tunnel in the first place.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The transport-answer
 check on this page exists because "the page shows the proxy" and "the log shows the
 proxy" are not the same sentence on a dual-stack host.*

@@ -1,6 +1,6 @@
 # Extract data from canvas charts with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-data-from-canvas-charts-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-extract-data-from-canvas-charts-playwright.png" width="1" height="1" alt="">
 
 **To extract data from a canvas chart with Playwright, read one of the two places the
 numbers exist before they are painted: the network response the page fetched to build the
@@ -241,7 +241,7 @@ for the same mechanism seen from the screenshot side.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The endpoint-first order on
 this page is the one that survives both a markup change and this browser's own canvas
 defense.*

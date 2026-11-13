@@ -1,6 +1,6 @@
 # Vercel Bot Protection (BotID), Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vercel-bot-protection-botid-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vercel-bot-protection-botid-explained.png" width="1" height="1" alt="">
 
 BotID is Vercel's own bot-detection product, sold as an "invisible CAPTCHA" you drop
 in front of a specific route rather than a whole site. It shows nothing to a real
@@ -162,7 +162,7 @@ product like this one is built to catch.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 BotID's own documentation names Playwright as part of what it is built to catch; this
 page describes that mechanism honestly rather than claiming any tool clears it, and
 the false positives above came from Vercel's own users, not from anyone testing this

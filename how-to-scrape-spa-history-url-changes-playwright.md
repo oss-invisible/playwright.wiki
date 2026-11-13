@@ -1,6 +1,6 @@
 # Scrape an SPA that changes URL via history API
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-spa-history-url-changes-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-spa-history-url-changes-playwright.png" width="1" height="1" alt="">
 
 A single-page app does not load a new document when you move between views. It
 rewrites the address bar with `history.pushState`, swaps some DOM, and fetches the
@@ -277,7 +277,7 @@ and [the two causes of a destroyed execution context](execution-context-destroye
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The stale-handle bug in
 section four cost me an afternoon before I understood it was a lifecycle problem, not a
 selector one.*

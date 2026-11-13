@@ -1,6 +1,6 @@
 # How to scrape virtual scrolling tables with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-virtual-scrolling-tables-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-virtual-scrolling-tables-playwright.png" width="1" height="1" alt="">
 
 **To scrape a virtual scrolling table with Playwright, treat the DOM as a moving
 window instead of the dataset: measure the row pitch from the rendered rows, scroll
@@ -380,7 +380,7 @@ locator-versus-handle rule in its simpler form.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The recycled-node read is
 the one that cost a whole dataset here: the references never threw, they resolved against
 reused rows, and the run wrote one record's id beside another record's cells.*

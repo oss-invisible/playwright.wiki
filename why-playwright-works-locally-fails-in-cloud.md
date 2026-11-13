@@ -1,6 +1,6 @@
 # Why Playwright Works Locally but Fails in the Cloud
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/why-playwright-works-locally-fails-in-cloud.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/why-playwright-works-locally-fails-in-cloud.png" width="1" height="1" alt="">
 
 You wrote the script, it worked on your laptop, you moved it to a server or a CI
 runner, and now the same script gets a challenge page, a short body, or an outright
@@ -183,7 +183,7 @@ and [rotating proxies across a run](how-to-rotate-proxies-playwright).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seed that pins the
 browser is what let me prove, more than once, that a failing cloud run was the exit
 and not the code.*

@@ -1,6 +1,6 @@
 # Stock Playwright, patched Firefox: how they connect
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/stock-playwright-patched-binary.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/stock-playwright-patched-binary.png" width="1" height="1" alt="">
 
 invisible_playwright joins unmodified Playwright to a patched Firefox binary: you keep
 stock Playwright exactly as it ships from upstream, and the stealth lives one layer down,
@@ -207,7 +207,7 @@ for the one seam an upgrade can affect.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The two-line launch is the
 whole surface area; everything else in this page is what sits behind that line.*
 

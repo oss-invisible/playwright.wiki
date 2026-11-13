@@ -1,6 +1,6 @@
 # How to scrape forum and community threads with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-forum-and-community-threads-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-forum-and-community-threads-playwright.png" width="1" height="1" alt="">
 
 To scrape forum and community threads with Playwright, treat each thread as a tree:
 walk the reply nesting depth-first, expand every collapsed "load more replies" branch
@@ -253,7 +253,7 @@ span many pages.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The tree walk and the
 quote-stripping are stock Playwright; the one seeded identity across a broad crawl is the
 part the wrapper adds.*

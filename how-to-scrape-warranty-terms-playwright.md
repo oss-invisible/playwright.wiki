@@ -1,6 +1,6 @@
 # How to scrape warranty terms with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-warranty-terms-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-warranty-terms-playwright.png" width="1" height="1" alt="">
 
 To scrape warranty terms with Playwright, do not compress the page into one "warranty length" field: read every labeled duration separately (parts, labor, powertrain, battery), pair each stated time period with the usage cap that limits it under "whichever comes first," tag the row with the region and the acquisition channel the term applies to, follow through to any separate registration page before deciding the term is complete, keep the exclusion list as plain text with a small set of keyword flags rather than forcing it into a schema, and record the document's own revision date so a term read today is never assumed to describe a purchase from last year.
 
@@ -218,7 +218,7 @@ for turning the loose date and duration text into comparable values.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of this
 parser matched "battery" against the first duration on the page, a promotional footnote,
 and overwrote the real battery figure on every row until the guard against re-matching

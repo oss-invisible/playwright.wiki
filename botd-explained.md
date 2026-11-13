@@ -1,6 +1,6 @@
 # What BotD actually detects, and what it does not
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/botd-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/botd-explained.png" width="1" height="1" alt="">
 
 BotD is the open-source bot detector from the FingerprintJS team. It is small, it is
 readable, and reading it changes how you think about this problem, because most of
@@ -163,7 +163,7 @@ which takes the consistency idea considerably further.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 We gate every release on BotD, so the detector names and the compared values above
 come out of its source and not out of memory.*
 

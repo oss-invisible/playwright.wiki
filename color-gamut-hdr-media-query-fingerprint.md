@@ -1,6 +1,6 @@
 # Color-gamut and HDR media queries as a fingerprint
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/color-gamut-hdr-media-query-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/color-gamut-hdr-media-query-fingerprint.png" width="1" height="1" alt="">
 
 Most of the fingerprint surfaces people worry about live in JavaScript: `navigator`,
 canvas, WebGL, audio. This one does not. The [`color-gamut`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/color-gamut), [`dynamic-range`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/dynamic-range) and
@@ -203,7 +203,7 @@ and [screen sizes that give a headless machine away](screen-size-headless-tells)
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The color-gamut and
 colorDepth disagreement is one I would rather find in my own diff than have a page find
 for me.*

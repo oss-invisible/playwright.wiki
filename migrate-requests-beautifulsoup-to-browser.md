@@ -1,6 +1,6 @@
 # Migrating from requests + BeautifulSoup to a browser
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/migrate-requests-beautifulsoup-to-browser.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/migrate-requests-beautifulsoup-to-browser.png" width="1" height="1" alt="">
 
 `requests` fetches bytes and `BeautifulSoup` parses them. Between those two steps
 there is a thing neither of them does: run JavaScript. That gap is why a scraper that
@@ -214,7 +214,7 @@ rest on `requests`.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The grep test at the top
 has saved more migrations than it has caused - most "I need a browser" problems are a
 selector on a page that already had the data.*

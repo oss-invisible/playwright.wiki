@@ -1,6 +1,6 @@
 # speechSynthesis voices as a cross-platform fingerprint
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/speech-synthesis-voices-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/speech-synthesis-voices-fingerprint.png" width="1" height="1" alt="">
 
 The Web Speech API has a small method that turns out to be a large tell.
 [`speechSynthesis.getVoices()`](https://developer.mozilla.org/en-US/docs/Web/API/SpeechSynthesis/getVoices)
@@ -205,7 +205,7 @@ for the compare-against-stock method used above.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The voice list is
 one of the surfaces that is right for free when the OS is real, and impossible to
 keep right by hand when it is not.*

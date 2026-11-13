@@ -1,6 +1,6 @@
 # How to scrape package tracking status with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-package-tracking-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-package-tracking-playwright.png" width="1" height="1" alt="">
 
 To scrape tracking, capture the **event timeline**, not the headline status. A
 tracking page shows one summary word at the top, and that word is a carrier's

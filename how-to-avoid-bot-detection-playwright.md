@@ -1,6 +1,6 @@
 # Playwright bot detection: how to avoid it in Python
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-avoid-bot-detection-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-avoid-bot-detection-playwright.png" width="1" height="1" alt="">
 
 **Avoiding bot detection in Playwright means fixing the right layer before you launch
 a session, not patching properties after a site has already blocked you.** Detection
@@ -259,7 +259,7 @@ for the method to run before you trust any of the above.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level and driven by stock Playwright. The Widevine check
 above is one we run against our own binary before every release, not just a claim
 about someone else's.*

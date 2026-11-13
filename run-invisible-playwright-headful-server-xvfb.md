@@ -1,6 +1,6 @@
 # Run invisible_playwright headful on a server with Xvfb
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-headful-server-xvfb.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/run-invisible-playwright-headful-server-xvfb.png" width="1" height="1" alt="">
 
 Search for "headless gets detected" and the top answer is almost always the same:
 install Xvfb, run a real headful window, and the giveaway disappears. It is a folk fix
@@ -214,7 +214,7 @@ That single package covers both the automatic virtual display and manual `xvfb-r
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Xvfb is plumbing; the
 stealth is in the engine, and the session is still won by a clean IP and human pacing.*
 

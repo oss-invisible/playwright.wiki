@@ -1,6 +1,6 @@
 # ERR_TUNNEL_CONNECTION_FAILED in Playwright: what it means and how to fix it
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-tunnel-connection-failed-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/err-tunnel-connection-failed-playwright.png" width="1" height="1" alt="">
 
 `net::ERR_TUNNEL_CONNECTION_FAILED` means the browser tried to open an HTTP CONNECT
 tunnel through your proxy for an HTTPS destination, and the proxy would not complete
@@ -165,7 +165,7 @@ for what a working proxy still does not fix.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The proxy is passed straight through; a failed
 CONNECT tunnel is the network answering, not the browser.*
 

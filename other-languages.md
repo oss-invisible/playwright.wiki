@@ -1,6 +1,6 @@
 # Using the engine from Go, Java, C#, Ruby and Rust
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/other-languages.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/other-languages.png" width="1" height="1" alt="">
 
 The package is Python. The engine is not, and you can drive this patched Firefox from
 Go, Java, C#, Ruby or Rust, because every
@@ -24,7 +24,7 @@ Verified 2026-07-27 by reading each binding's own launch options.
 
 ## Step one: get the two values
 
-Run the commands below in a uv project; [the README's install steps](https://github.com/feder-cr/invisible_playwright#install) create one.
+Run the commands below in a uv project; [the README's install steps](https://github.com/oss-invisible/playwright#install) create one.
 
 The binary has a CLI:
 

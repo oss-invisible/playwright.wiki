@@ -1,6 +1,6 @@
 # Playwright detected as a bot: the checklist to fix it
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-detected-as-bot.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-detected-as-bot.png" width="1" height="1" alt="">
 
 A troubleshooting order for when automation gets a different page than a human does.
 It is written for Playwright but almost none of it is Playwright-specific.
@@ -204,7 +204,7 @@ rather than hiding anything.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Steps 1, 2, 3 and 5
 above are all mistakes I have made.*
 

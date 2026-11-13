@@ -1,6 +1,6 @@
 # invisible_playwright vs hrequests
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-hrequests.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-hrequests.png" width="1" height="1" alt="">
 
 hrequests pairs a TLS-impersonating HTTP client with a browser mode that launches
 someone else's anti-detect browser instead of driving one of its own; invisible_playwright
@@ -228,7 +228,7 @@ measured.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The comparison is with a
 working project; the durable difference is the layer the fingerprint lives in, not who
 shipped last.*

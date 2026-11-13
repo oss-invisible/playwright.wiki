@@ -1,6 +1,6 @@
 # Run invisible_playwright in a Jupyter notebook
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/run-invisible-playwright-in-a-jupyter-notebook.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/run-invisible-playwright-in-a-jupyter-notebook.png" width="1" height="1" alt="">
 
 Run invisible_playwright in a notebook by importing from
 `invisible_playwright.async_api` instead of the top-level package and awaiting each
@@ -199,7 +199,7 @@ capturing more than the viewport.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The event-loop error is
 the first thing every notebook user hits, and the fix is one import line.*
 

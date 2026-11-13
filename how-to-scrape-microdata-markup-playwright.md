@@ -1,6 +1,6 @@
 # How to scrape microdata and RDFa markup with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-microdata-markup-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-microdata-markup-playwright.png" width="1" height="1" alt="">
 
 To scrape microdata and RDFa markup with Playwright, walk the DOM yourself: select
 every element carrying `itemscope` that does not also carry `itemprop`, gather its
@@ -395,7 +395,7 @@ where the price and image cases bite hardest.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of this
 extractor read `textContent` off every `[itemprop]` and produced rows where each price
 was an empty string and each date was a human label. Nothing errored and the row count

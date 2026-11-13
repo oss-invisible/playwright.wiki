@@ -1,6 +1,6 @@
 # playwright-extra stealth plugins vs a patched browser
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-playwright-extra-stealth.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-playwright-extra-stealth.png" width="1" height="1" alt="">
 
 `playwright-extra` and a patched browser both aim to make automation look human, from
 two different layers: `playwright-extra` injects JavaScript into the page to override
@@ -190,7 +190,7 @@ for the check that reads injected overrides back.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It handles the
 fingerprint, TLS and driver layer; the proxy, the account and the pacing are still
 yours to get right.*

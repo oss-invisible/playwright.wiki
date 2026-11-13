@@ -1,6 +1,6 @@
 # How to scrape stock and financial data with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-stock-and-financial-data-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-stock-and-financial-data-playwright.png" width="1" height="1" alt="">
 
 A financial quote page is three different data sources wearing one layout, and the
 mistake almost everyone makes is scraping all three the same way. The fundamentals sit
@@ -276,7 +276,7 @@ for the order to debug a session that starts failing mid-capture.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The three-layers-in-one-page
 mistake is one I made before I learned to watch the network tab instead of the DOM.*
 

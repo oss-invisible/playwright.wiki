@@ -1,6 +1,6 @@
 # How to scrape deals and coupon codes with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-deals-and-coupon-codes-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-deals-and-coupon-codes-playwright.png" width="1" height="1" alt="">
 
 To scrape deals and coupon codes with Playwright, drive a real browser that fires a trusted
 click on each card's reveal button, then capture the code from wherever the click sends it
@@ -293,7 +293,7 @@ assume the click is the problem.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The reveal-path handling
 above is the part every generic coupon-scraper tutorial skips, and it is the part that
 actually returns a code.*

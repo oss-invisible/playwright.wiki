@@ -1,6 +1,6 @@
 # zendriver vs invisible_playwright: Chrome CDP vs Firefox
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-zendriver.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-zendriver.png" width="1" height="1" alt="">
 
 These two tools solve overlapping problems from opposite ends, so "which is
 better" is the wrong question. One removes the signals that announce
@@ -194,7 +194,7 @@ blocking you.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The comparison is
 architectural, not a put-down: zendriver does its layer well, and the honest
 caveat about IP, quotas and behaviour applies to both.*

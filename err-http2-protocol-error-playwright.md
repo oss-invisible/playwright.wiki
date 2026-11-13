@@ -1,6 +1,6 @@
 # ERR_HTTP2_PROTOCOL_ERROR in Playwright: causes and how to diagnose it
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-http2-protocol-error-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/err-http2-protocol-error-playwright.png" width="1" height="1" alt="">
 
 `ERR_HTTP2_PROTOCOL_ERROR` means the client detected a violation of the HTTP/2 framing
 rules and killed the connection itself, usually with an `RST_STREAM` or `GOAWAY` frame
@@ -165,7 +165,7 @@ this one.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The HTTP/2 stack is one
 of the parts left deliberately untouched, so an error at this layer is a proxy or
 server problem to solve, not a spoof to add.*

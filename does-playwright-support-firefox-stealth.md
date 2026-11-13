@@ -1,6 +1,6 @@
 # Does Playwright Support Firefox Stealth?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-support-firefox-stealth.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-playwright-support-firefox-stealth.png" width="1" height="1" alt="">
 
 Short answer: Playwright drives Firefox well, but it does not make Firefox
 stealthy. The bundled Firefox it launches is an ordinary build, and it exposes
@@ -195,7 +195,7 @@ documented upstream.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The split it is built
 on is the whole point of this page: keep the driver ordinary, put the disguise in
 the browser.*

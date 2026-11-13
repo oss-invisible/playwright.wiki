@@ -1,6 +1,6 @@
 # Notification.permission as a bot-detection signal
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/notification-permission-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/notification-permission-detection.png" width="1" height="1" alt="">
 
 There is a cheap, quiet check that a lot of detection scripts run and almost nobody
 talks about. It asks the browser the same question twice, through two different APIs,
@@ -227,7 +227,7 @@ site](playwright-detected-as-bot) for where the browser layer sits.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The consistency this page
 describes is a byproduct of the browser being real, not a trick layered on top of it.*
 

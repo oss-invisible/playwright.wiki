@@ -1,6 +1,6 @@
 # How to scrape paginated pages with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-paginated-pages-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-paginated-pages-playwright.png" width="1" height="1" alt="">
 
 To scrape paginated pages with Playwright without the `Execution context was destroyed`
 crash, re-query your element handles after every page turn and never reuse a handle you
@@ -245,7 +245,7 @@ you carried across a page turn, which is the actual bug here.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The re-query-after-every-turn
 rule is one I relearned the hard way, one page turn at a time.*
 

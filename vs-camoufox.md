@@ -1,6 +1,6 @@
 # Playwright stealth vs Camoufox: two patched Firefoxes
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-camoufox.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-camoufox.png" width="1" height="1" alt="">
 
 invisible_playwright and Camoufox both compile Firefox from source and set the fingerprint
 in C++, so neither is stealthier in the abstract. The real difference is how each produces
@@ -221,7 +221,7 @@ for how to settle this yourself.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. Camoufox got here first and the section where it
 covers more is the one we would want a comparison of ours to include.*
 

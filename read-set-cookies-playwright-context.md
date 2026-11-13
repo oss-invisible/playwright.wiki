@@ -1,6 +1,6 @@
 # Read and set cookies in a Playwright context
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/read-set-cookies-playwright-context.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/read-set-cookies-playwright-context.png" width="1" height="1" alt="">
 
 Cookies in Playwright do not belong to a page. They belong to the browser context,
 which is the isolated session a page runs inside. That single fact is why you can
@@ -207,7 +207,7 @@ fingerprint; the proxy and the timing are yours.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The cookie API is stock
 Playwright; the part worth stating twice is that state has to be consistent with the
 identity carrying it.*

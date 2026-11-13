@@ -1,6 +1,6 @@
 # Splash is unmaintained, and it was never a real browser
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/splash-unmaintained-qtwebkit.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/splash-unmaintained-qtwebkit.png" width="1" height="1" alt="">
 
 Splash is a QtWebKit render service whose default branch was last pushed in August 2024,
 and QtWebKit is an engine no consumer browser ships. Both facts matter, but the second is
@@ -235,7 +235,7 @@ for the machine-level tells that survive every header change.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The engine underneath is
 the one thing a header cannot rewrite, which is the whole argument of this page.*
 

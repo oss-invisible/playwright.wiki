@@ -1,6 +1,6 @@
 # Schedule invisible_playwright scrapes with cron
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/schedule-invisible-playwright-scrapes-with-cron.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/schedule-invisible-playwright-scrapes-with-cron.png" width="1" height="1" alt="">
 
 Putting a scraper on a timer is the easy part. The scheduler you reach for - cron,
 a systemd timer, APScheduler inside a long-running process - triggers the run, and
@@ -261,7 +261,7 @@ for the axes a schedule does not touch.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The engine makes a
 session look real; making the schedule look real is a separate job, and it is yours.*
 

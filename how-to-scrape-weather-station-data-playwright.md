@@ -1,6 +1,6 @@
 # How to scrape weather station data with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-weather-station-data-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-weather-station-data-playwright.png" width="1" height="1" alt="">
 
 To scrape weather station data with Playwright, capture the underlying observation
 feed instead of parsing the rendered table, convert every timestamp to UTC once using
@@ -349,7 +349,7 @@ discipline a period-by-period archive pull also depends on.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A wind speed column
 stayed in mph in the feed while a signed-in session displayed km/h on the page, and two
 exports of the same day disagreed until the unit was read from the payload instead of

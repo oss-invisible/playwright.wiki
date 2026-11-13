@@ -1,6 +1,6 @@
 # AWS WAF Bot Control, Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/aws-waf-bot-control-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/aws-waf-bot-control-explained.png" width="1" height="1" alt="">
 
 AWS WAF Bot Control is a managed rule group, not a separate product with its own dashboard and SDK ecosystem the way Akamai or DataDome ship one. You add it to a Web ACL (AWS's term for a firewall policy) the same way you'd add any other managed rule group, and unlike most of the vendors in this corpus, AWS documents its rules by name, in public, with what each one inspects and what action it takes by default. That is unusually specific for this category, and this page leans on it: almost everything below is quoted or closely paraphrased from AWS's own developer guide, not reconstructed from outside reverse engineering.
 
@@ -82,7 +82,7 @@ Several rule families sit entirely outside what any browser engine can affect. `
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright), a Firefox
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright), a Firefox
 patched at the C++ level. AWS documents its Bot Control rules more specifically, by name and by
 default action, than almost any other vendor in this corpus, which is why this page quotes rule
 names directly rather than reconstructing them from outside reverse engineering.*

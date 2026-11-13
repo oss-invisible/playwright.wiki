@@ -1,6 +1,6 @@
 # Use BeautifulSoup with invisible_playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/use-beautifulsoup-with-invisible-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/use-beautifulsoup-with-invisible-playwright.png" width="1" height="1" alt="">
 
 There is a common assumption worth correcting up front: BeautifulSoup does not help
 you get past a detection wall. It is a pure HTML parser. It never opens a socket,
@@ -202,7 +202,7 @@ you supply; neither tool provides them.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The browser earns the
 page; BeautifulSoup just reads it.*
 

@@ -1,6 +1,6 @@
 # How to scrape public tender notices with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-tender-notices-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-tender-notices-playwright.png" width="1" height="1" alt="">
 
 **To scrape public tender notices with Playwright, key every row on the notice
 identifier plus the lot identifier, not on the buyer and the title, take each
@@ -436,7 +436,7 @@ driving the faceted query that produces the notice list in the first place.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Keying rows on buyer plus
 title is a mistake that shipped here: it merged a contract notice with its award notice,
 overwrote the deadline with an award date, and the loss was only spotted because a count

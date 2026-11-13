@@ -1,6 +1,6 @@
 # How to scrape star ratings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-reviews-and-ratings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-reviews-and-ratings-playwright.png" width="1" height="1" alt="">
 
 To scrape star ratings with Playwright, read the rating from its
 `aria-label` or CSS fill-width instead of its text, click each per-review "Read more"
@@ -274,7 +274,7 @@ loop, and the [Quickstart](quickstart) for the two-line switch from plain Playwr
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The rating parser and the
 expand loop are both mistakes I shipped the naive version of first.*
 

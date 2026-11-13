@@ -1,6 +1,6 @@
 # Does clearing cookies stop fingerprint tracking?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-clearing-cookies-stop-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-clearing-cookies-stop-fingerprinting.png" width="1" height="1" alt="">
 
 Short version: no. Clearing cookies deletes something the site handed you and asked
 you to hold. Fingerprinting never handed you anything to delete. It reads what your
@@ -198,7 +198,7 @@ the layer that no amount of cookie clearing or JavaScript ever reaches.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Every session gets a
 distinct, self-consistent fingerprint from its seed, which is the thing a cookie clear
 was always trying and failing to be.*

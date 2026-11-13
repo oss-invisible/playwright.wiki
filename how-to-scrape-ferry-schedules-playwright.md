@@ -1,6 +1,6 @@
 # How to scrape ferry schedules with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-ferry-schedules-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-ferry-schedules-playwright.png" width="1" height="1" alt="">
 
 To scrape a ferry timetable, query it **date by date** instead of pulling a published
 schedule page, keep the direction in the key, and treat a sailing that disappears as an

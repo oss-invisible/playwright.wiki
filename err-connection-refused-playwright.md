@@ -1,6 +1,6 @@
 # net::ERR_CONNECTION_REFUSED in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-connection-refused-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/err-connection-refused-playwright.png" width="1" height="1" alt="">
 
 `net::ERR_CONNECTION_REFUSED` means the machine at the other end of the address and port
 actively refused the connection: it answered with a TCP reset instead of staying silent.
@@ -166,7 +166,7 @@ about running this project inside a container.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. A refused connection is the operating system's TCP
 stack answering; the browser's identity layer never gets a say in it.*
 

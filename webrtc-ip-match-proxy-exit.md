@@ -1,6 +1,6 @@
 # WebRTC IP that matches the proxy exit, by design
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webrtc-ip-match-proxy-exit.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/webrtc-ip-match-proxy-exit.png" width="1" height="1" alt="">
 
 WebRTC is kept matching the proxy exit by discovering the exit address once, then
 swapping it into the real [server-reflexive](https://developer.mozilla.org/en-US/docs/Web/API/RTCIceCandidate/type) (`srflx`) candidate in place while preserving
@@ -228,7 +228,7 @@ passes the negative check while looking nothing like a real browser behind NAT.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The exit is measured once,
 on the path the traffic takes, and everything else is kept honest around it.*
 

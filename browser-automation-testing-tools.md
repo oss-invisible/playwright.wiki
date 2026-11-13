@@ -1,6 +1,6 @@
 # Browser automation testing tools, and where each one actually fits
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browser-automation-testing-tools.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/browser-automation-testing-tools.png" width="1" height="1" alt="">
 
 Four names come up constantly and get compared as if they were interchangeable:
 Playwright, Selenium, Cypress and Puppeteer. They overlap enough to confuse
@@ -62,7 +62,7 @@ tool you picked.
 
 ## Where this project sits
 
-[invisible_playwright](https://github.com/feder-cr/invisible_playwright) is
+[invisible_playwright](https://github.com/oss-invisible/playwright) is
 not a fifth entry on the list above competing for the same job. It answers a
 different question: given that you have already picked Playwright's API
 (unchanged, same code you would write against any Playwright browser), what
@@ -112,7 +112,7 @@ and [Firefox or Chromium for anti-detect automation](firefox-vs-chromium-antidet
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 which is not a competitor to any of the four tools above - it sits underneath
 one of them. The page is organized around picking the right testing tool
 first, because that decision is independent of the engine question it exists

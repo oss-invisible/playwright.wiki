@@ -1,6 +1,6 @@
 # Why humanized mouse movement can fail on hover()
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/hover-mouse-movement-bug.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/hover-mouse-movement-bug.png" width="1" height="1" alt="">
 
 Humanized mouse movement can fail on `hover()` because `hover()` runs a hit-target
 check that moves the pointer first, and when the humanized path is generated inside that
@@ -143,7 +143,7 @@ actual problem.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on the mouse-movement bug that had been passing
 its own tests by testing the wrong call.*
 

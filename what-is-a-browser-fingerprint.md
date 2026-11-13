@@ -1,6 +1,6 @@
 # What is a browser fingerprint?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/what-is-a-browser-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/what-is-a-browser-fingerprint.png" width="1" height="1" alt="">
 
 A browser fingerprint is not one value. It is the combination of dozens of small,
 individually unremarkable attributes that a page can read from JavaScript, joined
@@ -204,7 +204,7 @@ trust any verdict.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The join, not any single
 value, is the whole idea - and the fingerprint layer is where it stops.*
 

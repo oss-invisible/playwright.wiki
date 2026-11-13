@@ -1,6 +1,6 @@
 # ghost-cursor human mouse paths with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ghost-cursor-human-mouse.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/ghost-cursor-human-mouse.png" width="1" height="1" alt="">
 
 Two things get a session flagged, and they are not the same thing. One is what the
 browser reports about itself: the GPU, the fonts, the screen, the driver flags. The
@@ -205,7 +205,7 @@ why the driver itself is a surface.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It looks like a real
 browser and already arcs the pointer for its clicks; the rest of behaviour, and a
 clean exit, are still yours to supply.*

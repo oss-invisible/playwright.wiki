@@ -1,6 +1,6 @@
 # Does Playwright Trigger reCAPTCHA More Often?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-trigger-recaptcha.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-playwright-trigger-recaptcha.png" width="1" height="1" alt="">
 
 Often, yes, but not for the reason most people assume. There is no single "this is
 Playwright" flag that reCAPTCHA flips. What it does is build a risk score out of many
@@ -188,7 +188,7 @@ machine and network. If the manual visit is also challenged, it is the exit, and
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It moves the fingerprint
 input to a reCAPTCHA score; the clean exit and the human pacing are still yours to bring.*
 

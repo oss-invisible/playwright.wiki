@@ -1,6 +1,6 @@
 # undetected-chromedriver vs a patched Firefox browser
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-undetected-chromedriver.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-undetected-chromedriver.png" width="1" height="1" alt="">
 
 These two tools are often mentioned in the same breath, as if they were competing
 answers to one question. They are not. They fix problems at different layers, and once
@@ -190,7 +190,7 @@ datacenter IP still loses. The browser supplies the disguise; you supply the exi
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The layer distinction on
 this page is the one people most often get wrong, and it costs them a week of debugging
 the driver when the giveaway was the machine.*

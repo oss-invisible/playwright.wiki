@@ -1,6 +1,6 @@
 # net::ERR_INVALID_AUTH_CREDENTIALS in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-invalid-auth-credentials-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/err-invalid-auth-credentials-playwright.png" width="1" height="1" alt="">
 
 `net::ERR_INVALID_AUTH_CREDENTIALS` means Chromium's network stack attempted an HTTP
 authentication exchange and the credentials could not be established. Chromium's own
@@ -173,7 +173,7 @@ option this page distinguishes from proxy credentials.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. Both credential options pass straight to the engine;
 a rejected exchange is the challenger's answer, not a spoof this project could add.*
 

@@ -1,6 +1,6 @@
 # Does Playwright Leave Traces a Website Can See?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-playwright-leave-traces.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-playwright-leave-traces.png" width="1" height="1" alt="">
 
 Short version: Playwright leaves traces, but only some of them are readable by the
 page you are visiting. The distinction matters more than the list, because most of the
@@ -233,7 +233,7 @@ and [how to test whether your browser is detected](how-to-test-bot-detection).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The DOM check above is one
 I run against a real session before repeating any claim about what a page can see.*
 

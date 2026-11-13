@@ -1,6 +1,6 @@
 # What data does a website collect about your browser?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/what-data-websites-collect-about-your-browser.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/what-data-websites-collect-about-your-browser.png" width="1" height="1" alt="">
 
 Far more than most people expect, and most of it without asking. By the time a
 page has finished its first paint it has usually read a few hundred values off
@@ -236,7 +236,7 @@ the order to work in once a test tells you something.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The surfaces on
 this page are the ones our own gates diff against a stock browser, and the IP
 caveat is the one they cannot close.*

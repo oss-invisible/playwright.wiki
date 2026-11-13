@@ -1,6 +1,6 @@
 # How to scrape open data portals with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-open-data-portals-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-open-data-portals-playwright.png" width="1" height="1" alt="">
 
 **To scrape an open data portal with Playwright, identify which catalogue product it runs
 before writing a single selector: probe `/api/3/action/package_search`,
@@ -355,7 +355,7 @@ feed out one record at a time.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The count that stopped at
 exactly 10000 was read as a total before it was read as a ceiling, and a pager built on it
 reported a complete run that was nothing of the kind.*

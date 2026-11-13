@@ -1,6 +1,6 @@
 # WebGL parameters: the numbers are the same on every GPU
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webgl-parameters-are-identical.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/webgl-parameters-are-identical.png" width="1" height="1" alt="">
 
 On Windows, WebGL's numeric parameters are identical on almost every GPU, because
 Firefox and Chrome both render through ANGLE, which clamps every card to the same
@@ -180,7 +180,7 @@ for the part that no parameter can fix.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The randomised-parameters version described above was
 ours, and removing it was the fix.*
 

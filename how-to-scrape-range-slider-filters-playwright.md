@@ -1,6 +1,6 @@
 # How to scrape range slider filters with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-range-slider-filters-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-range-slider-filters-playwright.png" width="1" height="1" alt="">
 
 To scrape range slider filters with Playwright, do not move the handle: read the widget's
 `aria-valuemin`, `aria-valuemax` and `aria-valuenow` to learn the scale, push the range in
@@ -424,7 +424,7 @@ that decides how far a range has to be split.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Sweeping a range in fixed steps with
 both ends inclusive is the mistake this page corrects: the bucket counts summed to more than the
 unfiltered total, and the surplus was exactly the items sitting on a boundary, counted once in the

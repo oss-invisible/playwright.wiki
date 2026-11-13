@@ -1,11 +1,11 @@
 # Computer-use agents and browser fingerprint detection
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/computer-use-agents-browser-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/computer-use-agents-browser-detection.png" width="1" height="1" alt="">
 
 This page moved to the invisible_playwright_mcp wiki, retargeted at the question people
 actually search:
 
-**[Claude computer use detected as a bot](https://github.com/feder-cr/invisible_playwright_mcp/wiki/claude-computer-use-detected-as-bot)**
+**[Claude computer use detected as a bot](https://github.com/oss-invisible/playwright_mcp/wiki/claude-computer-use-detected-as-bot)**
 
 The core of it, kept here in brief: a coordinate-clicking agent never
 generates the DOM-automation tells, so `navigator.webdriver` advice mostly

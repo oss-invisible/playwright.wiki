@@ -1,6 +1,6 @@
 # hardwareConcurrency, deviceMemory and storage quota
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/hardware-concurrency-device-memory.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/hardware-concurrency-device-memory.png" width="1" height="1" alt="">
 
 Three numbers the browser reports about the machine, all readable in one line each, all
 routinely wrong on a server, and all checked against each other rather than on their
@@ -176,7 +176,7 @@ of these are components of it.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The three values are conditioned on each other here,
 which is the part that is easy to get wrong when they are sampled independently.*
 

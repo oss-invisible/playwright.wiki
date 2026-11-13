@@ -1,6 +1,6 @@
 # PerimeterX (now HUMAN Bot Defender): what the sensor actually checks
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/perimeterx-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/perimeterx-explained.png" width="1" height="1" alt="">
 
 PerimeterX is not a company anymore, not in the sense that mattered when people
 started writing about `_px3` cookies and press-and-hold challenges. HUMAN Security
@@ -212,7 +212,7 @@ that runs before the sensor script ever loads.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 The cookie names, header names and API paths above are quoted from PerimeterX's
 own SDK source, not paraphrased from a bypass forum, because a vendor's own
 constants file does not go stale the way a screenshot of a block page does.*

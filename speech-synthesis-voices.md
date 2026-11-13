@@ -1,6 +1,6 @@
 # speechSynthesis.getVoices() returns an empty array
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/speech-synthesis-voices.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/speech-synthesis-voices.png" width="1" height="1" alt="">
 
 There are two separate problems hiding behind the same symptom, and the fixes have
 nothing to do with each other.
@@ -198,7 +198,7 @@ surface, and [WebGL renderer strings](webgl-renderer-strings).
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The filtering approach described above is one we
 tried and abandoned for the reason given.*
 

@@ -1,6 +1,6 @@
 # crawl4ai stealth mode and custom browser engines
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/crawl4ai-stealth-custom-browser.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/crawl4ai-stealth-custom-browser.png" width="1" height="1" alt="">
 
 crawl4ai cannot launch a custom (patched) browser binary today, because its
 `BrowserConfig` has no `executable_path` field, so `browser_type="firefox"` always gets
@@ -181,7 +181,7 @@ seam looks like, and
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. We would rather document the missing field than
 publish an integration guide for a seam that is not there.*
 

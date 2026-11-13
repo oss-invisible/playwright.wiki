@@ -1,6 +1,6 @@
 # Can the Gamepad API fingerprint or detect a bot?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/gamepad-api-fingerprint-bot-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/gamepad-api-fingerprint-bot-detection.png" width="1" height="1" alt="">
 
 Short version: it helps a detector cross-check your user agent, and it cannot detect
 you on its own. The [Gamepad API](https://developer.mozilla.org/en-US/docs/Web/API/Gamepad_API) is a rarely-audited input surface, which is exactly
@@ -238,7 +238,7 @@ to work in when a single site flags you.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The surface that catches an
 automated browser is usually the one nobody thought to check.*
 

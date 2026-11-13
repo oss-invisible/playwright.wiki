@@ -1,6 +1,6 @@
 # Orphaned Firefox processes on Windows: the killed-runner leak
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/orphaned-browser-process-windows.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/orphaned-browser-process-windows.png" width="1" height="1" alt="">
 
 Orphaned Firefox processes on Windows almost always come from one specific failure:
 the parent process, usually a test runner, is killed from outside, so no in-process
@@ -162,7 +162,7 @@ the error your automation sees when the process it was driving disappears out fr
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on a leak whose real fix only showed up after the
 first, plausible-looking one was measured and found to be fixing nothing.*
 

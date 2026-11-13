@@ -1,6 +1,6 @@
 # WebDriver BiDi vs CDP: does the new protocol hide you
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/bidi-vs-cdp-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/bidi-vs-cdp-detection.png" width="1" height="1" alt="">
 
 There is a hope, repeated often enough that it is worth answering directly, that
 WebDriver BiDi is the fix for automation detection. The reasoning goes: the old
@@ -250,7 +250,7 @@ for the compare-against-stock method this page leans on.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The protocol under
 the driver is an implementation detail; the leaks were never on the wire.*
 

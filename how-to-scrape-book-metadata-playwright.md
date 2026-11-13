@@ -1,6 +1,6 @@
 # How to scrape book metadata with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-book-metadata-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-book-metadata-playwright.png" width="1" height="1" alt="">
 
 To scrape book metadata with Playwright, read the `Book` node the page already ships and
 treat its `workExample` entries as the rows: one row per edition, keyed on an ISBN
@@ -391,7 +391,7 @@ upsert.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of this
 keyed rows on the work and stored one publication year, so a paperback reprint overwrote the
 hardback it shared a title with, and the format column was the last thing anyone thought to

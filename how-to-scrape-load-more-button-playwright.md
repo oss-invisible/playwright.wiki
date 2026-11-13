@@ -1,6 +1,6 @@
 # Scrape load-more button pages with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-load-more-button-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-load-more-button-playwright.png" width="1" height="1" alt="">
 
 **To scrape a load-more list with Playwright, hold the button as a
 `page.locator()` instead of a captured element, click it in a loop, wait for the
@@ -267,7 +267,7 @@ sit relative to everything else.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The stale-element
 loop and the metronome click are both mistakes that shipped before they were fixed.*
 

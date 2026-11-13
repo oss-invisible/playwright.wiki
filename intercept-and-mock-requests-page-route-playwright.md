@@ -1,6 +1,6 @@
 # Intercept and mock network requests with page.route
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/intercept-and-mock-requests-page-route-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/intercept-and-mock-requests-page-route-playwright.png" width="1" height="1" alt="">
 
 `page.route` is the Playwright feature for catching requests before they leave the
 browser and deciding what happens to them: return a canned body, drop the request, or
@@ -211,7 +211,7 @@ for the compare-against-stock method to check any change like this.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. page.route is upstream
 Playwright; the caveat about forged responses is ours, learned from watching what a real
 browser's traffic actually looks like.*

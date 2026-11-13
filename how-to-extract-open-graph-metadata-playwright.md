@@ -1,6 +1,6 @@
 # How to extract Open Graph and meta tags with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-open-graph-metadata-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-extract-open-graph-metadata-playwright.png" width="1" height="1" alt="">
 
 To extract Open Graph and meta tags with Playwright, read the rendered `<head>` after
 JavaScript has run: query both `<meta property>` and `<meta name>` elements, take each
@@ -261,7 +261,7 @@ for the other metadata block that lives in the same head.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The placeholder-body caveat
 is here because a head that parses perfectly is the most convincing way to record a page
 you never actually loaded.*

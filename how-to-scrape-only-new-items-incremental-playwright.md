@@ -1,6 +1,6 @@
 # Incremental scraping: only new items since last run
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-only-new-items-incremental-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-only-new-items-incremental-playwright.png" width="1" height="1" alt="">
 
 **To scrape only the new items instead of the whole feed, keep the id of the newest item
 you already have as a high-water mark, walk the feed newest-first on each run, and stop the
@@ -315,7 +315,7 @@ for carrying cookies and storage across runs alongside the seed.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The high-water mark, the
 overlap window and the varied schedule are all things a full-feed re-scrape taught me to
 stop skipping.*

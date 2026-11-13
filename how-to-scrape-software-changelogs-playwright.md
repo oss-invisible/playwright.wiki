@@ -1,6 +1,6 @@
 # How to scrape software changelogs and release notes with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-software-changelogs-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-software-changelogs-playwright.png" width="1" height="1" alt="">
 
 To scrape software changelogs and release notes with Playwright, decide which of the
 three page shapes you are on before writing a walker, parse every version string into a
@@ -398,7 +398,7 @@ keyed on the version id.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The lexical version sort is
 not a hypothetical here: a version check that compared release strings directly read 1.10.0
 as older than 1.9.0, which is why the tuple parse is the first thing on this page.*

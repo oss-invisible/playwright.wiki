@@ -1,6 +1,6 @@
 # How to scrape public transport timetables with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-transport-timetables-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-transport-timetables-playwright.png" width="1" height="1" alt="">
 
 **To scrape a public transport timetable with Playwright, treat every departure as a
 function of route, direction, stop and service day rather than a cell in a grid: pin the
@@ -351,7 +351,7 @@ for re-running a sweep.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The 24-hour clock is the one
 that shipped wrong here: a night service parsed with `%H:%M` was written back as 00:15 on
 the same service day, so the last departure of Saturday night sorted ahead of the first one

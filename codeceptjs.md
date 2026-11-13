@@ -1,6 +1,6 @@
 # Using invisible_playwright with CodeceptJS
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/codeceptjs.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/codeceptjs.png" width="1" height="1" alt="">
 
 CodeceptJS spreads whatever you put under the browser's own key straight into
 Playwright's launch options, so a `firefox` block carries both halves: the patched
@@ -25,7 +25,7 @@ uv run invisible-playwright fetch    # downloads it if missing, prints the binar
 uv run python -c "import json;from invisible_playwright import get_default_stealth_prefs;print(json.dumps(get_default_stealth_prefs(seed=1, humanize=True)))" > prefs.json
 ```
 
-Run them in a uv project; [the README's install steps](https://github.com/feder-cr/invisible_playwright#install) create one.
+Run them in a uv project; [the README's install steps](https://github.com/oss-invisible/playwright#install) create one.
 
 Regenerate `prefs.json` when you upgrade the package: the pref set moves with the
 engine. Keep the seed written down next to it, because that number is the identity.

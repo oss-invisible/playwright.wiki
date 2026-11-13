@@ -1,6 +1,6 @@
 # Python web scraping blocked? The TLS fingerprint reason
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/web-scraping-tls-fingerprint-requests-blocked.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/web-scraping-tls-fingerprint-requests-blocked.png" width="1" height="1" alt="">
 
 A Python `requests` scraper often gets blocked at the TLS handshake, before it sends
 a single header, cookie, or user agent. The TLS library `requests` links against
@@ -127,7 +127,7 @@ for the general shape of a capability-based check versus a value-based one.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, where the TLS stack is untouched and real because
 the browser making the connection is real.*
 

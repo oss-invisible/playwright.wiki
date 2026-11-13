@@ -1,6 +1,6 @@
 # How to scrape data behind a login with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-behind-login-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-behind-login-playwright.png" width="1" height="1" alt="">
 
 To scrape a page behind a login with Playwright, log in once, save the session as
 `storage_state`, and reuse it on every later run instead of scripting the login form
@@ -223,7 +223,7 @@ for the layers this page does not cover.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, driven by stock Playwright. The login form is the
 one place on most sites where automating it at all is the expensive choice.*
 

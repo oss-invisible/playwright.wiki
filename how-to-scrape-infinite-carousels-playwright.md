@@ -1,6 +1,6 @@
 # How to scrape infinite carousels with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-infinite-carousels-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-infinite-carousels-playwright.png" width="1" height="1" alt="">
 
 **To scrape an infinite carousel with Playwright, treat it as a ring with duplicated ends
 instead of a list: pause the autoplay before reading anything, mark the cloned wrap slides
@@ -439,7 +439,7 @@ rail that fetches rather than wraps.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The clone read is the one
 that cost a run here: the first three slides landed in the output twice, a text dedupe went
 in to clean that up, and it quietly merged two different slides sharing a caption, so the

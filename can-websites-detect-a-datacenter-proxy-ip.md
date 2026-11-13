@@ -1,6 +1,6 @@
 # Can websites detect a datacenter or proxy IP?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-websites-detect-a-datacenter-proxy-ip.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/can-websites-detect-a-datacenter-proxy-ip.png" width="1" height="1" alt="">
 
 Yes, directly. The server sees the address your connection arrives on before a
 single line of your JavaScript runs, and it can look that address up: which
@@ -180,7 +180,7 @@ still on a distrusted IP.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The browser half is
 what the patch does; the IP half is the one honest thing it cannot do for you.*
 

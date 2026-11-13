@@ -1,6 +1,6 @@
 # net::ERR_PROXY_CONNECTION_FAILED in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-proxy-connection-failed-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/err-proxy-connection-failed-playwright.png" width="1" height="1" alt="">
 
 `net::ERR_PROXY_CONNECTION_FAILED` means the browser could not open a connection to
 the proxy server itself. Chromium's own network error list defines it precisely:
@@ -161,7 +161,7 @@ it is the destination's name, not the proxy's, that fails to resolve.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The proxy address is handed straight to the
 engine; failing to reach it is the network answering before the browser's identity
 layer is ever involved.*

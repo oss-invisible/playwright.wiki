@@ -1,6 +1,6 @@
 # pydoll vs invisible_playwright: CDP without a driver
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-pydoll.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-pydoll.png" width="1" height="1" alt="">
 
 pydoll is an actively developed async Python library that automates Chrome by
 speaking the Chrome DevTools Protocol directly, with no chromedriver or WebDriver
@@ -233,7 +233,7 @@ verdicts.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. pydoll solves the
 driver layer honestly and says what it does not cover; this project works the
 fingerprint layer, and neither of us touches your IP or your pacing.*

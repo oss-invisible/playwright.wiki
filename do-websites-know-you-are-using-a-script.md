@@ -1,6 +1,6 @@
 # Do websites know you are using a script?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/do-websites-know-you-are-using-a-script.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/do-websites-know-you-are-using-a-script.png" width="1" height="1" alt="">
 
 Often, yes, and usually not for the reason people assume. The fingerprint gets most
 of the attention, but a site can tell a script is driving the browser through a
@@ -201,7 +201,7 @@ and [testing detection without fooling yourself with a verdict](how-to-test-bot-
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It hides that a script is
 present; the pacing is still yours to get right.*
 

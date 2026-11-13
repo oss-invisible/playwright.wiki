@@ -1,6 +1,6 @@
 # Do accelerometer and gyroscope APIs leak on desktop?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/accelerometer-gyroscope-desktop-leak.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/accelerometer-gyroscope-desktop-leak.png" width="1" height="1" alt="">
 
 Short version: on a real desktop Firefox they do not leak, because there is
 nothing to leak. The generic Sensor APIs that expose an accelerometer or a
@@ -237,7 +237,7 @@ limits, or behaviour and timing, which you still have to supply.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The sensor surface
 is the easy kind of honest: the correct answer is to report nothing, and the only
 way to fail is to invent data a real desktop would never send.*

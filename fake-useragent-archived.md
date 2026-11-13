@@ -1,6 +1,6 @@
 # fake-useragent is archived: what changes and what doesn't
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/fake-useragent-archived.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/fake-useragent-archived.png" width="1" height="1" alt="">
 
 The `fake-useragent` Python package was archived by its own maintainer in 2026.
 Archived means read-only: no new releases, no merged fixes, and a bundled string
@@ -104,7 +104,7 @@ another popular package in this space whose real status is easy to miss.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, where the user agent string is the engine's own
 and never comes from a database at all.*
 

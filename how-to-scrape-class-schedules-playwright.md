@@ -1,6 +1,6 @@
 # How to scrape fitness class schedules with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-class-schedules-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-class-schedules-playwright.png" width="1" height="1" alt="">
 
 To scrape fitness class schedules with Playwright, read each row into a natural key
 of studio, class name, room and start time instead of trusting the row's own
@@ -370,7 +370,7 @@ for diffing a keyed dataset against its own prior state.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A week-over-week diff
 run against the occurrence id reported every class in the studio as newly created
 and every prior week's class as cancelled, when nothing had actually changed except

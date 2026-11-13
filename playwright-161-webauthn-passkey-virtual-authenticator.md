@@ -1,6 +1,6 @@
 # Playwright 1.61's WebAuthn Virtual Authenticator
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-161-webauthn-passkey-virtual-authenticator.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-161-webauthn-passkey-virtual-authenticator.png" width="1" height="1" alt="">
 
 Playwright 1.61, released 15 June 2026, added `browserContext.credentials`, a virtual
 WebAuthn authenticator that answers `navigator.credentials.create()` and
@@ -200,7 +200,7 @@ for the equivalent honest pattern applied to a different second-factor flow.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Whether a new Playwright
 capability reaches this engine on day one is a Juggler-sync question before it is
 anything else, and it is worth answering with a test run rather than an assumption.*

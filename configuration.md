@@ -1,6 +1,6 @@
 # Configuration
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/configuration.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/configuration.png" width="1" height="1" alt="">
 
 Configuration covers three independent surfaces: proxy schemes and credentials, how
 the browser's timezone is derived from the egress IP, and the environment variables

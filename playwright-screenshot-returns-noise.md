@@ -1,6 +1,6 @@
 # Playwright screenshot returns noise: readback fix
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-screenshot-returns-noise.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-screenshot-returns-noise.png" width="1" height="1" alt="">
 
 [`page.screenshot()`](https://playwright.dev/python/docs/api/class-page#page-screenshot)
 returned a full-frame PNG of colored static, tens of
@@ -241,7 +241,7 @@ when the problem is the page rather than the capture.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. This bug shipped,
 was caught by opening a PNG, and was closed by keying on a boundary the engine
 already draws.*

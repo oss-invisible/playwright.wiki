@@ -1,6 +1,6 @@
 # AudioContext fingerprinting, and why adding noise backfired
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/audiocontext-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/audiocontext-fingerprinting.png" width="1" height="1" alt="">
 
 Audio fingerprinting has a reputation for being hard to defeat. It deserves it, but
 not for the reason usually given.
@@ -215,7 +215,7 @@ surfaces, and [how CreepJS decides you are lying](creepjs-explained).
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The two scores above are our own A/B, on one
 machine and one identity, with the audio noise as the only variable. The feature they
 killed was one we wrote.*

@@ -1,6 +1,6 @@
 # How to scrape vehicle recall notices with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-vehicle-recalls-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-vehicle-recalls-playwright.png" width="1" height="1" alt="">
 
 **To scrape vehicle recall notices with Playwright, key every row to the campaign
 identifier plus the range it applies to, a VIN range or a build-date range and never a
@@ -435,7 +435,7 @@ revision history the upsert above produces.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of this keyed
 rows on the model name and the single date the page printed, so a widened VIN range came back
 as a second recall and the same defect was counted twice for a month before anyone noticed.*

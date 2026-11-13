@@ -1,6 +1,6 @@
 # How to scrape job postings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-job-postings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-job-postings-playwright.png" width="1" height="1" alt="">
 
 To scrape job postings with Playwright, drive the board's faceted search controls instead
 of walking URLs, wait for the specific results XHR, not for `networkidle`, and read
@@ -277,7 +277,7 @@ for pacing the sweep.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The facet-XHR and JSON-LD
 patterns are how the job-board sweeps in these notes were actually written.*
 

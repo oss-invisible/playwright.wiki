@@ -1,6 +1,6 @@
 # JA3 and JA4: why a TLS fingerprint cannot be patched
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ja3-ja4-tls-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/ja3-ja4-tls-fingerprint.png" width="1" height="1" alt="">
 
 A TLS fingerprint is decided before your code runs, before a single header is sent, and
 before any JavaScript exists to patch. That is the whole reason it works as a detection
@@ -209,7 +209,7 @@ the non-browser version of this same problem.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The TLS stack is one of the parts we deliberately do
 not touch, and this page is the reason why.*
 

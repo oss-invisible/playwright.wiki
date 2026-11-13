@@ -1,6 +1,6 @@
 # Wait for a specific API response in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/wait-for-specific-api-response-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/wait-for-specific-api-response-playwright.png" width="1" height="1" alt="">
 
 To wait for a specific API response in Playwright, wrap the action that triggers the
 call in `page.expect_response` with a URL predicate that matches the request you want,
@@ -211,7 +211,7 @@ confirming the request looks real before you blame the wait.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It makes the request look
 like a real browser; the clean exit and the human pacing are still yours to bring.*
 

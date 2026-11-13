@@ -1,6 +1,6 @@
 # Browser extensions are a fingerprint surface
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browser-extension-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/browser-extension-fingerprint.png" width="1" height="1" alt="">
 
 Yes, a website can detect an installed browser extension, and it can do so three
 separate ways: by probing the resources the extension exposes, by watching what it
@@ -172,7 +172,7 @@ layer an extension lives at has a ceiling.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. This page exists because someone asked in our
 discussions and got an answer about a different kind of extension entirely.*
 

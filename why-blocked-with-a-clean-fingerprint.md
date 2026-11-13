@@ -1,6 +1,6 @@
 # Why am I blocked with a clean fingerprint?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/why-blocked-with-a-clean-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/why-blocked-with-a-clean-fingerprint.png" width="1" height="1" alt="">
 
 You checked the thing everyone tells you to check. The fingerprint reads as a real
 Firefox: CreepJS finds nothing contradictory, BotD returns human, sannysoft is all
@@ -183,11 +183,11 @@ supply a clean IP, human pacing, and session reuse for the layers a browser cann
 [rate limiting your scraper so volume stops being the signal](how-to-rate-limit-your-scraper-playwright).
 If the traffic is produced by an AI agent rather than a script, the pacing and
 retry layers have their own failure modes, mapped on the invisible_playwright_mcp wiki:
-[why does my AI agent get blocked?](https://github.com/feder-cr/invisible_playwright_mcp/wiki/why-does-my-ai-agent-get-blocked)
+[why does my AI agent get blocked?](https://github.com/oss-invisible/playwright_mcp/wiki/why-does-my-ai-agent-get-blocked)
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The four-layer split is the
 model I reach for every time a clean browser still gets the wrong page.*
 

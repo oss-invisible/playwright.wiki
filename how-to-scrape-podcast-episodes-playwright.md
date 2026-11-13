@@ -1,6 +1,6 @@
 # How to scrape podcast episode listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-podcast-episodes-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-podcast-episodes-playwright.png" width="1" height="1" alt="">
 
 To scrape podcast episode listings with Playwright, find the show's RSS feed instead of
 reading the player: take it from the `<link rel="alternate" type="application/rss+xml">`
@@ -413,7 +413,7 @@ taking the served bytes instead of the serialized document.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Keying episodes on the audio
 URL is a mistake that shipped before it was fixed: a show changed host, every enclosure was
 rewritten in one publish, and that night's run reported the entire archive as new.*

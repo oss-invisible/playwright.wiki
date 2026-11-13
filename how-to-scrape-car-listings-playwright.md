@@ -1,6 +1,6 @@
 # How to scrape car listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-car-listings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-car-listings-playwright.png" width="1" height="1" alt="">
 
 To scrape car listings with Playwright, drive the faceted filter sidebar with real inputs,
 wait on the results XHR keyed to each filter state and read the typed JSON it returns,
@@ -293,7 +293,7 @@ for the behavioural tells a slider drag can create.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The dedupe count in the last
 section is from real sweeps: overlapping facets routinely produce two to three raw rows per
 distinct vehicle, and being a real browser does not change that.*

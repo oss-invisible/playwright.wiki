@@ -1,6 +1,6 @@
 # What is headless browser automation?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/what-is-headless-browser-automation.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/what-is-headless-browser-automation.png" width="1" height="1" alt="">
 
 Headless browser automation is running a real browser engine - the same layout,
 JavaScript and rendering code as the normal browser - with no window drawn to a
@@ -131,7 +131,7 @@ for what to check first when a site specifically challenges headless traffic.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. This page separates
 display mode from browser identity because conflating the two sends people
 switching a setting that was never the cause.*

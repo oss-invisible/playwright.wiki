@@ -1,6 +1,6 @@
 # How to scrape flight seat maps with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-seat-maps-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-seat-maps-playwright.png" width="1" height="1" alt="">
 
 To scrape flight seat maps with Playwright, capture the seat map response scoped to the
 exact flight number, date and cabin you selected, not to the route you searched,
@@ -290,7 +290,7 @@ for the fare search this map sits downstream of.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of this
 scraper read seat letters from column position instead of the data attribute, and every
 seat past the first skipped-letter exit row came out one letter short of the real one.*

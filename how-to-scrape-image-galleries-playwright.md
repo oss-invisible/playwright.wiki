@@ -1,6 +1,6 @@
 # How to scrape image galleries with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-image-galleries-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-image-galleries-playwright.png" width="1" height="1" alt="">
 
 To scrape an image gallery with Playwright, do four things in order: scroll so
 lazy-loaded tiles promote their real URLs, parse each `srcset` and take the widest
@@ -306,7 +306,7 @@ subresource request](client-hints-sec-fetch) for why the in-context fetch passes
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The 403-on-the-downloader
 mistake in the last section is one I made before I made the fetch stay in the tab.*
 

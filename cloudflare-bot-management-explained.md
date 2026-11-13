@@ -1,6 +1,6 @@
 # Cloudflare Bot Management, Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cloudflare-bot-management-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/cloudflare-bot-management-explained.png" width="1" height="1" alt="">
 
 Cloudflare Bot Management is not a widget anyone sees. It is the scoring system running in
 the background on almost every request to a Cloudflare-protected site, whether that site
@@ -226,7 +226,7 @@ each other.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level and driven by stock Playwright. Bot Management's actual
 score never reaches the client that earned it; what this page can speak to is the half of
 the pipeline a real browser engine touches, and it stops exactly where that half stops.*

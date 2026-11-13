@@ -1,6 +1,6 @@
 # Playwright "Element Is Not Attached to the DOM"
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-element-not-attached-to-dom.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-element-not-attached-to-dom.png" width="1" height="1" alt="">
 
 ```
 Error: locator.click: Element is not attached to the DOM
@@ -159,7 +159,7 @@ the check.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A framework's own render
 cycle produces this error identically underneath a patched engine or a stock one.*
 

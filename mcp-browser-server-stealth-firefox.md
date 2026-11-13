@@ -1,6 +1,6 @@
 # Give an MCP browser server a stealth Firefox engine
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/mcp-browser-server-stealth-firefox.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/mcp-browser-server-stealth-firefox.png" width="1" height="1" alt="">
 
 An MCP browser server lets a model drive a real browser through a small set of
 tools: navigate, click, type, snapshot. Microsoft's Playwright MCP is the common
@@ -224,7 +224,7 @@ for handing a launched browser to an agent framework, and the
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The executablePath seam
 is real and useful; the honest half of the page is that the seam is the engine, not
 the profile.*

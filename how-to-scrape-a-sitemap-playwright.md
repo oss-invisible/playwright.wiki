@@ -1,6 +1,6 @@
 # How to scrape a sitemap.xml with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-a-sitemap-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-a-sitemap-playwright.png" width="1" height="1" alt="">
 
 To scrape a `sitemap.xml` with Playwright, treat it as a tree instead of a flat list: read
 the root element to tell a `<sitemapindex>` from a `<urlset>`, recurse into the child
@@ -241,7 +241,7 @@ identity and exit choices that decide whether any of this reaches the XML at all
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The recrawl trick is only as
 good as the site's lastmod, and the browser-context fetch is what gets you the file to trick
 with in the first place.*

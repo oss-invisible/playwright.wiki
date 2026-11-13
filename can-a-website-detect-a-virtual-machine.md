@@ -1,6 +1,6 @@
 # Can a website detect a virtual machine?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-a-website-detect-a-virtual-machine.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/can-a-website-detect-a-virtual-machine.png" width="1" height="1" alt="">
 
 Short version: a website cannot see your hypervisor directly, but it can read a
 handful of browser-visible values that a virtual machine or a cloud instance tends to
@@ -225,7 +225,7 @@ for the compare-against-stock method that catches a VM tell a verdict hides.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It presents one coherent
 real-hardware persona to the browser-visible layer; the IP, the timing floor and the
 pacing are still yours to supply.*

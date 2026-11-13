@@ -1,6 +1,6 @@
 # How to test bot detection without a false pass
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-test-bot-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-test-bot-detection.png" width="1" height="1" alt="">
 
 Test bot detection by comparing your automated browser against a stock browser on the
 same machine, field by field, run at least ten times through the same proxy production
@@ -216,7 +216,7 @@ linked throughout.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. Every rule on this page exists because breaking it
 cost us something first.*
 

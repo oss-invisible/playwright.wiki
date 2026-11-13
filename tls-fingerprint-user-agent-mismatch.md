@@ -1,6 +1,6 @@
 # TLS fingerprint vs User-Agent: the contradiction
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/tls-fingerprint-user-agent-mismatch.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/tls-fingerprint-user-agent-mismatch.png" width="1" height="1" alt="">
 
 Most advice about TLS fingerprinting stops at "your handshake looks automated". That
 frames the problem as one value being wrong in isolation, which is not usually what
@@ -206,7 +206,7 @@ and JA4. If they are not byte-identical, that gap is what a detector sees.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The cipher-parity block
 above cost us real page loads before we found it, and the fix was making the engine
 match, not editing a header.*

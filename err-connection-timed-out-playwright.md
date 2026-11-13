@@ -1,6 +1,6 @@
 # net::ERR_CONNECTION_TIMED_OUT in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-connection-timed-out-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/err-connection-timed-out-playwright.png" width="1" height="1" alt="">
 
 `net::ERR_CONNECTION_TIMED_OUT` means the browser's own network stack attempted a
 connection and gave up waiting for anything to answer. Chromium's own network error
@@ -170,7 +170,7 @@ for a connection that was interrupted mid-flight rather than never answered at a
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The browser's own connect timeout is not a Playwright
 setting and this project does not extend or shorten it; a silent connection attempt is
 the network answering nothing, which no fingerprint work reaches.*

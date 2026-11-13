@@ -1,6 +1,6 @@
 # How to scrape salary and pay scale data with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-salary-data-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-salary-data-playwright.png" width="1" height="1" alt="">
 
 To scrape salary and pay scale data with Playwright, expand any tooltip or collapsed row
 before you read a figure, keep the period, currency, and base-versus-total flag attached
@@ -396,7 +396,7 @@ percentile table without losing rows.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of this
 pipeline stored a visitor-submitted figure, an employer-listed range, and a wage-survey
 percentile in the same unlabeled column, and a report built on top of it averaged all

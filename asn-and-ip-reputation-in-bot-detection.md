@@ -1,6 +1,6 @@
 # What is ASN and IP reputation in bot detection?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/asn-and-ip-reputation-in-bot-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/asn-and-ip-reputation-in-bot-detection.png" width="1" height="1" alt="">
 
 An ASN identifies which network operator an address belongs to, and IP reputation is the
 abuse history attached to that address; together they let a detector score a connection
@@ -199,7 +199,7 @@ when every browser check comes back green.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The browser layer is the
 part we can make perfect; the IP is the part only you can keep clean.*
 

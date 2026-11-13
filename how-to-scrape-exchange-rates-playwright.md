@@ -1,6 +1,6 @@
 # How to scrape currency exchange rates with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-exchange-rates-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-exchange-rates-playwright.png" width="1" height="1" alt="">
 
 **To scrape currency exchange rates with Playwright, capture the quote response the
 widget already fetches instead of reading the number it paints, and write a row
@@ -335,7 +335,7 @@ layers that each need a different reader.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The first version of this
 stored one number per poll with no side and no amount, and weeks later I could not tell
 which rows were bids, which were asks and which were a weekend repeating itself.*

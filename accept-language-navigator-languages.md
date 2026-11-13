@@ -1,6 +1,6 @@
 # Accept-Language header vs navigator.languages
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/accept-language-navigator-languages.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/accept-language-navigator-languages.png" width="1" height="1" alt="">
 
 A real browser reports its preferred languages in two completely separate places. It
 sends an `Accept-Language` header on every HTTP request, decided by the network stack
@@ -211,7 +211,7 @@ slightly unusual.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The header and the array
 come from one preference, which is exactly what an injection-only spoof gets wrong.*
 

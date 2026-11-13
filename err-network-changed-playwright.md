@@ -1,6 +1,6 @@
 # net::ERR_NETWORK_CHANGED in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/err-network-changed-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/err-network-changed-playwright.png" width="1" height="1" alt="">
 
 `net::ERR_NETWORK_CHANGED` means the operating system reported a change to the network
 while a connection was in progress, and the browser aborted that connection rather than
@@ -160,7 +160,7 @@ connection dying mid-request for a different reason.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. A network-change abort comes from the operating
 system's own signals to the network stack; no fingerprint work sits anywhere near that
 layer.*

@@ -1,6 +1,6 @@
 # Playwright proxy in Python: per-context, and what leaks
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-proxy-per-context.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-proxy-per-context.png" width="1" height="1" alt="">
 
 **A Playwright proxy per context rotates the exit IP but not the fingerprint.** Every
 context in one browser reports the same canvas, GPU, fonts, audio, screen and TLS
@@ -192,7 +192,7 @@ and [Playwright SOCKS5 proxy with authentication](playwright-socks5-proxy-authen
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The per-context pattern is fine and widely correct;
 this page exists because it is recommended without its consequence attached.*
 

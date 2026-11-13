@@ -1,6 +1,6 @@
 # Anubis: The Proof-of-Work Firewall, Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/anubis-proof-of-work-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/anubis-proof-of-work-explained.png" width="1" height="1" alt="">
 
 Every other vendor in [the survey of how websites detect bots](how-do-websites-detect-bots) is a commercial product whose internals have to be pieced together from reverse engineering, because the company that built it has no reason to publish them. Anubis is different: it is MIT-licensed, its full source is on GitHub, and its author writes publicly about why it exists and what it does not solve. This page is built almost entirely from primary material, its own repository, its own documentation, and a named security researcher's own published analysis, not practitioner reconstruction. Say that plainly, because it is the exception in this corpus, not the rule.
 
@@ -70,7 +70,7 @@ This is the one detector in this whole corpus where the honest answer is: engine
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright), a Firefox
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright), a Firefox
 patched at the C++ level. Anubis is the one detector here this project can actually read the source of, and
 the honest conclusion is that engine-level realness has almost nothing to do with passing it: the puzzle
 tests JavaScript execution speed, not fingerprint fidelity, and any real browser clears it the same way.*

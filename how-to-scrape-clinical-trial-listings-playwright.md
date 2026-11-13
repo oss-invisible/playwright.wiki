@@ -1,6 +1,6 @@
 # How to scrape clinical trial listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-clinical-trial-listings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-clinical-trial-listings-playwright.png" width="1" height="1" alt="">
 
 To scrape clinical trial listings with Playwright, timestamp every status read since the
 status field decays between visits, carry both the registry's own identifier and any
@@ -336,7 +336,7 @@ that gets safely overwritten on the next pass.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. An early version of this
 pipeline treated every completed trial with no results tab as abandoned and dropped it
 from the dataset, right up until one of those exact identifiers turned up eighteen months

@@ -1,6 +1,6 @@
 # How to scrape domain WHOIS records with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-domain-whois-records-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-domain-whois-records-playwright.png" width="1" height="1" alt="">
 
 To scrape domain WHOIS records with Playwright, read the record page as labeled
 key-value lines instead of fixed positions, treat REDACTED FOR PRIVACY as a real
@@ -339,7 +339,7 @@ what to do once a lookup source starts refusing requests.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A batch job once
 swapped the creation and updated dates for every registry that lists them in the
 opposite order, because the parser grabbed the second and third date-looking

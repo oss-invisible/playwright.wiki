@@ -1,6 +1,6 @@
 # HTTP/2 fingerprint: the layer above the TLS handshake
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/http2-fingerprint-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/http2-fingerprint-detection.png" width="1" height="1" alt="">
 
 The HTTP/2 fingerprint is the pattern a client reveals when it opens an HTTP/2 session,
 its SETTINGS frame, connection window update, priority tree and pseudo-header order,
@@ -240,7 +240,7 @@ site](playwright-detected-as-bot), where the network layer is step six.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The networking stack is one
 of the parts left deliberately untouched, so the HTTP/2 frames are the engine's own.*
 

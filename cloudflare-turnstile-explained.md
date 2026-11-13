@@ -1,6 +1,6 @@
 # How Cloudflare Turnstile actually works
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cloudflare-turnstile-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/cloudflare-turnstile-explained.png" width="1" height="1" alt="">
 
 Turnstile is not a captcha with the images swapped for a checkbox. Most of the time
 there is no checkbox at all: the widget runs a set of quiet JavaScript checks in the
@@ -241,7 +241,7 @@ detail.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level and driven by stock Playwright. This page describes
 a mechanism, not a workaround: the product does not solve captchas or click Turnstile's
 interactive tier for you, and any tool that claims to defeat Cloudflare wholesale is

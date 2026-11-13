@@ -1,6 +1,6 @@
 # curl_cffi vs invisible_playwright: TLS client vs browser
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-curl-cffi.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-curl-cffi.png" width="1" height="1" alt="">
 
 These two tools solve overlapping problems from opposite ends. `curl_cffi` is an
 HTTP client that makes its TLS handshake look like a browser's. `invisible_playwright`
@@ -177,7 +177,7 @@ and [the checklist for when one site detects you](playwright-detected-as-bot).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It looks like a real
 browser driven by a real person, which is most of the job; the clean proxy and the human
 pacing are the part you bring.*

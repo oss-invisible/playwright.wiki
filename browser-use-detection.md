@@ -1,11 +1,11 @@
 # browser-use gets detected: what you can and cannot change
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/browser-use-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/browser-use-detection.png" width="1" height="1" alt="">
 
 This page moved to the invisible_playwright_mcp wiki, where the agent-experience content now
 lives:
 
-**[browser-use getting blocked: what you can and cannot change](https://github.com/feder-cr/invisible_playwright_mcp/wiki/browser-use-getting-blocked)**
+**[browser-use getting blocked: what you can and cannot change](https://github.com/oss-invisible/playwright_mcp/wiki/browser-use-getting-blocked)**
 
 The unchanged short answer: browser-use exposes a real set of levers
 (`executable_path`, `user_data_dir`, `proxy`, `headless`, `args`), all of

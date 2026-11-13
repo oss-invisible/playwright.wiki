@@ -1,6 +1,6 @@
 # How to scrape breadcrumb hierarchies with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-breadcrumb-hierarchies-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-breadcrumb-hierarchies-playwright.png" width="1" height="1" alt="">
 
 **To scrape breadcrumb hierarchies with Playwright, pull the trail out of the markup with
 `text_content()` instead of the rendered text, keep each crumb's `href` because it usually
@@ -364,7 +364,7 @@ for the click-through shape that makes every trail contextual, and
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The contextual trail is the one
 that shipped wrong here: a tree built by clicking cards out of category listings, where every
 trail agreed with the listing it came from, and the same leaf sat under three parents before

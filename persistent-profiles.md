@@ -1,6 +1,6 @@
 # Playwright persistent profile: what it fixes and breaks
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/persistent-profiles.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/persistent-profiles.png" width="1" height="1" alt="">
 
 A persistent profile solves a real problem: logging in once instead of every run. It
 also carries three traps, one of which silently switches off protection you believe you
@@ -202,7 +202,7 @@ which is the one profile you should never reuse.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The permission trap is recorded in our own notes as a
 gap with no patch, which is why this page tells you to audit for it rather than promising
 it is handled.*

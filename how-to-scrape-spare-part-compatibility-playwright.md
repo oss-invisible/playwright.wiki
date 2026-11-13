@@ -1,6 +1,6 @@
 # How to scrape spare part compatibility with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-spare-part-compatibility-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-spare-part-compatibility-playwright.png" width="1" height="1" alt="">
 
 To scrape compatibility data, drive the **cascading dropdowns** in order and record the
 full combination with every result. These selectors are the classic make, model, year,

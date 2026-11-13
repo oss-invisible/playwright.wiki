@@ -1,6 +1,6 @@
 # How to scrape sports stats and box scores with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-sports-scores-and-stats-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-sports-scores-and-stats-playwright.png" width="1" height="1" alt="">
 
 **To scrape sports stats and box scores with Playwright, read the data feed instead of
 the rendered widget: subscribe to the WebSocket (or the polling XHR) that carries the
@@ -269,7 +269,7 @@ for shaping the poll that holds the session.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The velocity flag on our
 own poll was ours before it was advice.*
 

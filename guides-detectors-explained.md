@@ -1,6 +1,6 @@
 # Detectors, Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-detectors-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/guides-detectors-explained.png" width="1" height="1" alt="">
 
 Not "how to beat" any of these - how they actually work, read from the tool's own
 source rather than guessed at from its output. Understanding what a detector is

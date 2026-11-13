@@ -1,6 +1,6 @@
 # How to handle A/B test variants when scraping with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-ab-test-variants-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-handle-ab-test-variants-playwright.png" width="1" height="1" alt="">
 
 **To handle A/B test variants when scraping with Playwright, stop treating the
 difference as flakiness and pin the assignment: find the marker the site already
@@ -341,7 +341,7 @@ for the series that needs it.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A selector that broke
 every third run got blamed on the proxy for a day before the cookie turned out to be
 handing out a different arm on every clean context.*

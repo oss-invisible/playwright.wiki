@@ -1,6 +1,6 @@
 # Stagehand and stealth: why a Firefox engine won't drop in
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/stagehand-firefox-engine-fit.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/stagehand-firefox-engine-fit.png" width="1" height="1" alt="">
 
 **Short answer: no.** A Python-launched Firefox cannot serve as the engine under
 Stagehand's act/observe/extract loop, and the reason is not stealth quality - it is that
@@ -200,7 +200,7 @@ blocked despite a clean fingerprint.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seam this page says is
 absent is absent because two runtimes do not share a browser handle, not because we have
 not gotten to it yet.*

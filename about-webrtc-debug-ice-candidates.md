@@ -1,6 +1,6 @@
 # about:webrtc: read your real ICE candidates
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/about-webrtc-debug-ice-candidates.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/about-webrtc-debug-ice-candidates.png" width="1" height="1" alt="">
 
 A public leak site gives you a verdict and a couple of IP strings. Firefox ships a
 page that gives you the raw material behind that verdict: every
@@ -269,7 +269,7 @@ not neutral; it is a shape no ordinary browser has, so assert presence, not abse
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Every candidate line in
 this page is one I have read off about:webrtc while chasing a leak that a badge missed.*
 

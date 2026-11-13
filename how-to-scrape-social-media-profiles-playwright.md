@@ -1,6 +1,6 @@
 # How to scrape social media profiles with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-social-media-profiles-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-social-media-profiles-playwright.png" width="1" height="1" alt="">
 
 A profile page looks like a simple list of posts. It is one of the harder things to
 scrape correctly, for three reasons that are all invisible until you hit them: the feed
@@ -286,7 +286,7 @@ the behaviour these platforms score.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The virtualized-feed trap is
 one we hit reading our own measurements before we wrote it down here.*
 

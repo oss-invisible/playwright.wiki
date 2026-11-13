@@ -1,6 +1,6 @@
 # How to scrape court docket listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-court-dockets-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-court-dockets-playwright.png" width="1" height="1" alt="">
 
 To scrape a public docket, work from **case numbers you already have** and capture the
 docket entries as an ordered list. A docket is a chronological record of filings, and its

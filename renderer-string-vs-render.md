@@ -1,6 +1,6 @@
 # Your renderer string says NVIDIA. Your pixels say software.
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/renderer-string-vs-render.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/renderer-string-vs-render.png" width="1" height="1" alt="">
 
 A story about a detection flag we chased in the wrong direction for a while, and the
 general lesson underneath it, which is the most expensive one in this area:
@@ -149,7 +149,7 @@ same value-versus-output problem on a different surface.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 The measurements above are ours: ten seeds, two engine
 builds, and two host operating systems. The wrong first hypothesis is ours too.*
 

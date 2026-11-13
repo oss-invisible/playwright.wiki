@@ -1,6 +1,6 @@
 # Is navigator.connection a fingerprint in Firefox?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-connection-network-information-firefox.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/navigator-connection-network-information-firefox.png" width="1" height="1" alt="">
 
 Short version: yes, but not in the way people expect. [`navigator.connection`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/connection) is
 useless as a *value* on Firefox, because the value does not exist. It is useful as a
@@ -59,7 +59,7 @@ get caught by its mere presence.
 ![Two panels listing four values. navigator.connection, navigator.getBattery and
 navigator.userAgentData are all undefined in both the bundled Firefox and the patched
 engine. navigator.webdriver differs, true against
-false.](https://raw.githubusercontent.com/feder-cr/invisible_playwright/main/docs/img/navigator-connection-network-information-firefox-values.png)
+false.](https://raw.githubusercontent.com/oss-invisible/playwright/main/docs/img/navigator-connection-network-information-firefox-values.png)
 
 `navigator.connection` is `undefined` in both browsers, which is the answer this page
 gives, and the panel puts two more absences next to it: `navigator.getBattery` and
@@ -213,7 +213,7 @@ and [why navigator.webdriver is not the whole story](navigator-webdriver-explain
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The property is absent
 because the browser is really Firefox, which is a great deal harder to argue with than a
 deleted one.*

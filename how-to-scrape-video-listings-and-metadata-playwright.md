@@ -1,6 +1,6 @@
 # How to scrape video listings and metadata with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-video-listings-and-metadata-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-video-listings-and-metadata-playwright.png" width="1" height="1" alt="">
 
 To scrape video listings and metadata with Playwright, read each card's structured
 data first: the `VideoObject` in the page's JSON-LD carries the exact upload date,
@@ -273,7 +273,7 @@ and [codec fingerprinting](codec-fingerprinting).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The listing scrapes cleanly;
 the stream is a different problem, and this page says so on purpose.*
 

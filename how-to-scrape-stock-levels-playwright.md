@@ -1,6 +1,6 @@
 # How to scrape stock levels with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-stock-levels-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-stock-levels-playwright.png" width="1" height="1" alt="">
 
 To scrape stock levels with Playwright, read the variant endpoint rather than the
 availability badge: the badge is a bucket like "In stock" or "Low stock" that hides the
@@ -191,7 +191,7 @@ for what inventory polling earns you.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Treating an absent variant as a zero is the error that produced a week of
 sellouts that never happened.*
 

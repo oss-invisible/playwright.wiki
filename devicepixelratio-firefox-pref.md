@@ -1,6 +1,6 @@
 # window.devicePixelRatio: the pref that spoofs it
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/devicepixelratio-firefox-pref.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/devicepixelratio-firefox-pref.png" width="1" height="1" alt="">
 
 In Firefox, [`window.devicePixelRatio`](https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio) is spoofed by one about:config pref,
 `layout.css.devPixelsPerPx`, set as a string such as `"1.25"`. The keys that live in a
@@ -187,7 +187,7 @@ pass the number as text, `"1.25"`, not as a bare float.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The dead dpr write in this
 page is one we shipped ourselves, and only caught by reading the value back.*
 

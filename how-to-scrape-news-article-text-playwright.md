@@ -1,6 +1,6 @@
 # How to scrape news article text with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-news-article-text-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-news-article-text-playwright.png" width="1" height="1" alt="">
 
 To scrape a news article cleanly, work in order: read the headline, author and
 date from the page's JSON-LD, isolate the single node that holds the article
@@ -317,7 +317,7 @@ for forcing a single field while leaving the rest seed-derived.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The metadata-first
 order and the "continue reading" trap are both mistakes that shipped incomplete text
 before I fixed them.*

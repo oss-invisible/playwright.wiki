@@ -1,6 +1,6 @@
 # invisible_playwright vs fingerprint-suite: injection vs engine
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-fingerprint-suite.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-fingerprint-suite.png" width="1" height="1" alt="">
 
 **invisible_playwright and fingerprint-suite generate a browser fingerprint the
 same way - as one coherent statistical identity instead of a grab-bag of
@@ -141,7 +141,7 @@ the same injection layer sourcing its values from a remote service instead.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on a project that got the statistics right and
 put them one layer higher than where this one does.*
 

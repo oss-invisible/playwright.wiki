@@ -1,6 +1,6 @@
 # measureText and TextMetrics as a fingerprinting surface
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/measuretext-textmetrics-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/measuretext-textmetrics-fingerprinting.png" width="1" height="1" alt="">
 
 [`CanvasRenderingContext2D.measureText()`](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/measureText) is a fingerprinting surface: it returns a
 [`TextMetrics`](https://developer.mozilla.org/en-US/docs/Web/API/TextMetrics) object whose ten-plus numbers depend on the exact font file, shaping engine
@@ -164,7 +164,7 @@ same accumulation mistake made on pixels instead of text.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, including the text-shaping layer that fed us this one
 the hard way.*
 

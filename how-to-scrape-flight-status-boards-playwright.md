@@ -1,6 +1,6 @@
 # How to scrape flight status boards with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-flight-status-boards-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-flight-status-boards-playwright.png" width="1" height="1" alt="">
 
 To scrape an arrivals or departures board, capture the row while the board is **between
 refreshes**, and keep scheduled time and estimated time as two separate fields. These

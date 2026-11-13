@@ -1,6 +1,6 @@
 # How to scrape flexible-date fare calendars with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-fare-calendars-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-fare-calendars-playwright.png" width="1" height="1" alt="">
 
 To scrape a flexible-date fare calendar with Playwright, wait for each month's price XHR
 to land before you read the grid, wrap every month-turn's click in that same wait, and run
@@ -223,7 +223,7 @@ the prices straight from the wire.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seed that holds one
 machine steady across a twelve-month sweep is the same seed that makes a failed month
 replayable.*

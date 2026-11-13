@@ -1,6 +1,6 @@
 # How to handle popups and modals in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-popups-and-modals-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-handle-popups-and-modals-playwright.png" width="1" height="1" alt="">
 
 Handling popups in Playwright means matching one of three mechanisms to what the page is
 actually doing: an in-page modal is DOM you locate and click, a native dialog (`alert`,
@@ -251,7 +251,7 @@ seed-derived.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The rule that a popup should
 inherit its opener's identity is one you feel the day a detector flags two tabs as two
 machines.*

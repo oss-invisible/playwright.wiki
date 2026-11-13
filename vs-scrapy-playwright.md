@@ -1,6 +1,6 @@
 # scrapy-playwright vs a patched Firefox for stealth
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-scrapy-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-scrapy-playwright.png" width="1" height="1" alt="">
 
 This reads like a versus and it is not one. `scrapy-playwright` and a patched
 Firefox solve two different problems, and the useful setup uses both. Scrapy owns
@@ -222,7 +222,7 @@ site](playwright-detected-as-bot) when a real-looking crawl still fails.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It makes the browser look
 real; the clean proxy and the human pacing are still yours to bring.*
 

@@ -1,6 +1,6 @@
 # How to extract clean article text with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-extract-clean-article-text-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-extract-clean-article-text-playwright.png" width="1" height="1" alt="">
 
 Do not read the visible text off the page - read the fully rendered HTML and
 run a readability pass over it. That order is what stands between the
@@ -261,7 +261,7 @@ region.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The readability
 step is ordinary open-source tooling; the part that matters is running it over a
 DOM a real engine actually rendered.*

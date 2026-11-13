@@ -1,6 +1,6 @@
 # Firefox preferences that silently do nothing
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/firefox-prefs-not-applying.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/firefox-prefs-not-applying.png" width="1" height="1" alt="">
 
 You set a preference, the browser starts, and the value is not there. No error, no
 warning, nothing in the log. This page is the list of reasons, in the order they
@@ -191,6 +191,6 @@ script fight.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 Reason one is the one that cost us a real bug, so it is first rather than last.*
 

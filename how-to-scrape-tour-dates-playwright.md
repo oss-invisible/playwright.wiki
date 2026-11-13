@@ -1,6 +1,6 @@
 # How to scrape concert and tour dates with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-tour-dates-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-tour-dates-playwright.png" width="1" height="1" alt="">
 
 To scrape concert and tour dates with Playwright, key every row on the event page's
 URL instead of its date, stamp each status read with the time you read it, treat a
@@ -319,7 +319,7 @@ for running the re-check on a recurring cadence instead of by hand.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The first version
 of this scraper keyed rows on artist, venue and date; a postponed show swapped
 its date field on the same page and the row silently dropped out of a series

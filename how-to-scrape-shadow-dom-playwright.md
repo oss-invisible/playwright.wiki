@@ -1,6 +1,6 @@
 # How to scrape shadow DOM content with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-shadow-dom-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-shadow-dom-playwright.png" width="1" height="1" alt="">
 
 Playwright locators already cross open shadow roots, so you do not need a special
 traversal helper to scrape shadow DOM content. A `css=` or text selector reaches into a
@@ -226,7 +226,7 @@ and [how to test whether the browser itself is detected](how-to-test-bot-detecti
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The `seed=42` in every
 example is the same identity each run, which is how a component-loading failure gets
 debugged instead of guessed at.*

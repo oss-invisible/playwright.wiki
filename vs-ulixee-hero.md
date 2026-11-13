@@ -1,6 +1,6 @@
 # invisible_playwright vs Ulixee Hero
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-ulixee-hero.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-ulixee-hero.png" width="1" height="1" alt="">
 
 invisible_playwright and Ulixee Hero both automate a browser that reads as an ordinary
 one, but they differ in where the fingerprint is produced. Ulixee Hero replays real-browser
@@ -200,7 +200,7 @@ the engine gap underneath any Chromium-based tool.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The comparison here is the
 one that matters: a value decided in the engine has no injected seam, and a value replayed
 onto a stock engine does.*

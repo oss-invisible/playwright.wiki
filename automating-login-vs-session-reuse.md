@@ -1,6 +1,6 @@
 # Why automating login is riskier than reusing a session
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/automating-login-vs-session-reuse.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/automating-login-vs-session-reuse.png" width="1" height="1" alt="">
 
 **Automating a login form is riskier than reusing a session because the login form is
 the single most heavily monitored flow on most sites, and reusing a saved session avoids
@@ -136,7 +136,7 @@ checks when there is no way to avoid running it.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on why the safest login is usually the one that
 never runs as automation at all.*
 

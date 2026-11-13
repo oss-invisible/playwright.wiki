@@ -1,6 +1,6 @@
 # Running an AI browser agent headless on a server
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/headless-browser-agent-on-a-server.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/headless-browser-agent-on-a-server.png" width="1" height="1" alt="">
 
 Your agent worked. You ran it on your laptop, it clicked through the flow, it read the
 page it was supposed to read. Then you moved it to a server so it could run unattended,
@@ -207,7 +207,7 @@ what gets an agent caught; behaviour, rate limits and IP reputation are still yo
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The two-axis mistake in the
 first section is one I made moving my own jobs off a laptop.*
 

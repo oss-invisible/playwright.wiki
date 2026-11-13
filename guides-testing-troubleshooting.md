@@ -1,6 +1,6 @@
 # Testing and Troubleshooting
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides-testing-troubleshooting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/guides-testing-troubleshooting.png" width="1" height="1" alt="">
 
 The order you check things in matters more than most of the individual checks. A
 green result from a shallow test and a green result from real usage are not the same

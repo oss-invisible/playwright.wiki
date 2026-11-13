@@ -1,6 +1,6 @@
 # How to scrape size charts with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-size-charts-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-size-charts-playwright.png" width="1" height="1" alt="">
 
 To scrape a size chart with Playwright, click the trigger that opens the modal or tab
 holding it, wait for the table instead of the trigger, record which unit the toggle had
@@ -351,7 +351,7 @@ the parsers above depend on.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The unit toggle is the one
 I got wrong first: the numbers looked fine, and half of them were inches.*
 

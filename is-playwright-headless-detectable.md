@@ -1,6 +1,6 @@
 # Is Playwright headless detectable? What sites check
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/is-playwright-headless-detectable.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/is-playwright-headless-detectable.png" width="1" height="1" alt="">
 
 Historically, yes, and for a specific reason: headless mode used to answer several
 questions differently from a browser with a window on screen. The honest short version is
@@ -204,7 +204,7 @@ it twice and disagree.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The gates that back this page
 run headless, because headless is the mode that ships.*
 

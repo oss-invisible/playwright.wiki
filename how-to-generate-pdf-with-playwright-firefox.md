@@ -1,6 +1,6 @@
 # How to generate a PDF with Playwright and Firefox
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-generate-pdf-with-playwright-firefox.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-generate-pdf-with-playwright-firefox.png" width="1" height="1" alt="">
 
 To generate a PDF with Playwright on a Firefox engine you cannot use `page.pdf()`: it is
 Chromium-only and raises on Firefox. Use one of two routes that do run on Firefox - a
@@ -213,7 +213,7 @@ for the capture step this PDF route builds on.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The point is not that Firefox
 is missing something - it is that a capability you cannot fake is more honest to work with
 than a string you can.*

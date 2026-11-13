@@ -1,6 +1,6 @@
 # Block images to speed up scraping (and when not to)
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/block-images-speed-up-playwright-scraping-page-route.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/block-images-speed-up-playwright-scraping-page-route.png" width="1" height="1" alt="">
 
 Aborting image, font and media requests is one of the biggest speed wins available to a
 Playwright scraper, and it is two lines of code. It is also, on the wrong page, a clean
@@ -211,7 +211,7 @@ human is worth more than the seconds you save.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The speed is stock
 Playwright; the tell is the part the speed guides leave out.*
 

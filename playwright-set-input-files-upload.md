@@ -1,6 +1,6 @@
 # Playwright set_input_files uploads and the tell
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-set-input-files-upload.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-set-input-files-upload.png" width="1" height="1" alt="">
 
 To upload a file with Playwright in this Firefox, call
 `page.set_input_files(selector, path)`. It attaches the file straight to the
@@ -272,7 +272,7 @@ for where the trusted-event check first shows up.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The upload works like stock
 Playwright; the honest note about which half of it the page can actually see is the part
 worth keeping.*

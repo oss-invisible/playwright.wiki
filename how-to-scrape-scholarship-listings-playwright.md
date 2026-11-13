@@ -1,6 +1,6 @@
 # How to scrape scholarship listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-scholarship-listings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-scholarship-listings-playwright.png" width="1" height="1" alt="">
 
 To scrape scholarship listings, treat the **deadline** as a field that is frequently not a
 date and the **eligibility** as text you must not compress. Those two fields carry all the

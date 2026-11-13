@@ -1,6 +1,6 @@
 # Comparisons
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/comparisons.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/comparisons.png" width="1" height="1" alt="">
 
 Most comparisons in this space put tools side by side that are not actually
 comparable: a page-level script against a patched binary, a Chromium tool against a

@@ -1,6 +1,6 @@
 # WebRTC leak with a proxy in Playwright and Selenium
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webrtc-leak-proxy.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/webrtc-leak-proxy.png" width="1" height="1" alt="">
 
 A SOCKS5 or HTTP proxy does not stop a WebRTC leak: proxies carry TCP, but
 WebRTC's STUN step needs UDP, so the browser asks a STUN server directly and
@@ -281,7 +281,7 @@ another case where the protective setting is itself visible, and
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 The dead-gate story is ours, and the rule it produced now applies to every gate we
 run.*
 

@@ -1,6 +1,6 @@
 # Record a video of a Playwright browser session
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/record-video-of-playwright-session.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/record-video-of-playwright-session.png" width="1" height="1" alt="">
 
 When an automated run fails on a page you cannot watch, the fastest way to find out
 what actually happened is to record it. Playwright can write a video of the whole
@@ -185,7 +185,7 @@ for the still-image cousin of this problem.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The recording is an
 honest mirror of what the automation saw; it is not a disguise, and it does not pretend
 to be one.*

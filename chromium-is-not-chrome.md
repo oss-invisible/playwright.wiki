@@ -1,6 +1,6 @@
 # Chromium is not Chrome, and detectors know the difference
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/chromium-is-not-chrome.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/chromium-is-not-chrome.png" width="1" height="1" alt="">
 
 **Short answer:** no, they are not the same, and the gap moved in 2026 instead of closing.
 Playwright's default Chromium - Chrome for Testing since v1.57 - now plays the same
@@ -248,7 +248,7 @@ in both directions.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. This is the argument for the engine choice that we
 find most convincing, and it is the one most comparisons leave out.*
 

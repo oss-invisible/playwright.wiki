@@ -1,6 +1,6 @@
 # How to take full-page screenshots with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-take-full-page-screenshots-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-take-full-page-screenshots-playwright.png" width="1" height="1" alt="">
 
 To take a full-page screenshot in Playwright, call `page.screenshot(path="page.png",
 full_page=True)`: it captures the entire scrollable document as a single PNG, not just the
@@ -258,7 +258,7 @@ a real render.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The privileged-readback
 gate on this page exists because losing that patch once corrupted every screenshot we
 took.*

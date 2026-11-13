@@ -1,6 +1,6 @@
 # How to scrape infinite scroll pages with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-infinite-scroll-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-infinite-scroll-playwright.png" width="1" height="1" alt="">
 
 Most infinite-scroll code looks the same: scroll down, sleep a couple of seconds, scroll
 again, repeat a fixed number of times. It works on the page you tested it on and breaks
@@ -291,7 +291,7 @@ as a passing one.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The scroll loop in this
 project's own test suites started as a fixed-sleep version and got rewritten after it
 silently under-collected on a slower connection.*

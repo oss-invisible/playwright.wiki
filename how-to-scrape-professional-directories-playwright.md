@@ -1,6 +1,6 @@
 # How to scrape professional directories with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-professional-directories-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-professional-directories-playwright.png" width="1" height="1" alt="">
 
 To scrape a professional directory with Playwright, make the row a person-at-location pair
 keyed on the registration number instead of the name, read the credential badges out of
@@ -347,7 +347,7 @@ incremental run the reconcile step sits inside.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The first version keyed rows on
 name plus city, and it merged two registrants who shared a surname in one town. Nobody caught
 it until a single letter partition returned more cards than the whole table had rows.*

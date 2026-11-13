@@ -1,6 +1,6 @@
 # undetected-playwright vs a patched Firefox binary
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-undetected-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-undetected-playwright.png" width="1" height="1" alt="">
 
 Three projects get mentioned in the same breath and treated as interchangeable:
 undetected-playwright, patchright, and a browser that is patched at the build level.
@@ -182,7 +182,7 @@ real-looking browser on a known-bad address is still on a known-bad address.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The three-layer confusion
 on this page is one I have watched cost people a week on the wrong fix.*
 

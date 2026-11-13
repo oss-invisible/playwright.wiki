@@ -1,6 +1,6 @@
 # Scrape lazy-loaded images with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-lazy-loaded-images-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-lazy-loaded-images-playwright.png" width="1" height="1" alt="">
 
 To scrape lazy-loaded images with Playwright, read the deferred `data-src` attribute
 (or `data-srcset`) straight off the DOM with `get_attribute` instead of scrolling every
@@ -229,7 +229,7 @@ images come from a background request rather than the initial HTML.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The direct-attribute read is
 faster, quieter, and the one I reach for first; the scroll-and-decode fallback is for the
 pages that leave me no choice.*

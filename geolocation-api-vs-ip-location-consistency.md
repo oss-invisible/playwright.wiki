@@ -1,6 +1,6 @@
 # Geolocation API vs IP location: keep them consistent
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/geolocation-api-vs-ip-location-consistency.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/geolocation-api-vs-ip-location-consistency.png" width="1" height="1" alt="">
 
 A site that cares where you are does not read one location. It reads three, from three
 different mechanisms, and then checks whether they agree. Grant a page precise
@@ -233,7 +233,7 @@ network can contradict the browser.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The wrapper aligns the
 timezone with your exit for you; the granted coordinates are the one location signal you
 still have to place on purpose.*

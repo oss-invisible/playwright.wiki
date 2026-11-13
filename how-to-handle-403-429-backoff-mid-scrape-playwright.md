@@ -1,6 +1,6 @@
 # Handle 403 and 429 backoff mid-scrape in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-handle-403-429-backoff-mid-scrape-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-handle-403-429-backoff-mid-scrape-playwright.png" width="1" height="1" alt="">
 
 To handle a 403 or 429 mid-scrape in Playwright, read the status off the `response`
 event, honor any `Retry-After` header, exponentially back off a 429 and pause-then-slow
@@ -249,7 +249,7 @@ and [the broader checklist for scraping without getting blocked](how-to-scrape-w
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The habit of reading the
 status off the response event instead of only the goto() return value is one that cost a
 crawl a full afternoon of silent partial data first.*

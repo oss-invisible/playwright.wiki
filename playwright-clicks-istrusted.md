@@ -1,6 +1,6 @@
 # Playwright isTrusted: are automated clicks real?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-clicks-istrusted.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-clicks-istrusted.png" width="1" height="1" alt="">
 
 There is a lot of advice about mouse curves, dwell times and typing rhythm, and most of
 it matters less than one boolean the page can read for free. Before a detector measures
@@ -213,7 +213,7 @@ for the other automation-origin tell in the same family.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The trust bit is the one
 input signal that is cheap to check and impossible to fake from the page.*
 

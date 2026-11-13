@@ -1,6 +1,6 @@
 # Playwright stealth vs Patchright: driver vs engine
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-patchright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-patchright.png" width="1" height="1" alt="">
 
 Patchright and invisible_playwright do not compete: Patchright patches the Playwright
 **driver** and runs only on Chromium, while this project patches the Firefox **engine**
@@ -160,7 +160,7 @@ project that independently converged on close to the same `Runtime.enable` fix.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. Patchright solves a real problem on Chromium that this
 project does not have on Firefox, and does not try to solve a problem it never claimed to.*
 

@@ -1,6 +1,6 @@
 # Can a website detect typing by keystroke timing?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/keystroke-timing-detection-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/keystroke-timing-detection-playwright.png" width="1" height="1" alt="">
 
 Yes, and it is worth being precise about what "detect" means here, because it is not
 the thing most people worry about. A keystroke-timing detector does not read the
@@ -241,7 +241,7 @@ for the event-integrity layer, and [the behavioural pacing an AI agent has to ad
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The engine gives you a
 real keyboard; the rhythm is still yours to type.*
 

@@ -1,6 +1,6 @@
 # Playwright timezone does not match the proxy IP
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/timezone-proxy-mismatch.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/timezone-proxy-mismatch.png" width="1" height="1" alt="">
 
 You set `timezone_id`. You are still flagged for a timezone mismatch. This page is why
 that happens, and it is usually not the setting being ignored.
@@ -180,7 +180,7 @@ the tool-agnostic version of this same argument.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 The Windows `TZ` behaviour above is something we found the slow way, after concluding
 several times that the setting was being ignored.*
 

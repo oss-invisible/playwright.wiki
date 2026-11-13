@@ -1,6 +1,6 @@
 # Handle HTTP basic auth in Playwright (http_credentials)
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/http-basic-auth-playwright-http-credentials.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/http-basic-auth-playwright-http-credentials.png" width="1" height="1" alt="">
 
 A staging environment or an internal page behind HTTP basic auth answers the very
 first request with `401` and a `WWW-Authenticate: Basic` header. In a headed browser
@@ -195,7 +195,7 @@ for what actually decides whether a protected site trusts the session.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. http_credentials is
 plain Playwright; the realness is the engine underneath, and neither one is a substitute
 for a clean exit.*

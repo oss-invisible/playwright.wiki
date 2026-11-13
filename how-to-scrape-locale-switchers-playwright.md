@@ -1,6 +1,6 @@
 # How to scrape currency and locale switchers with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-locale-switchers-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-locale-switchers-playwright.png" width="1" height="1" alt="">
 
 **To scrape currency and locale switchers with Playwright, work out which signal the site
 actually obeys before changing anything: move one signal per run (the cookie, the URL, the
@@ -333,7 +333,7 @@ the switcher's request instead of the repainted DOM.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The final-URL column exists
 because a price series once switched region halfway through a two-week run, and nothing in
 the dataset recorded that the geo-redirect had moved it.*

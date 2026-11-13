@@ -1,6 +1,6 @@
 # Run parallel browser agents with distinct fingerprints
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/parallel-browser-agents-distinct-fingerprints.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/parallel-browser-agents-distinct-fingerprints.png" width="1" height="1" alt="">
 
 You want to run several browser agents at once, each looking like a different person
 on a different machine. The direct answer: give every agent its own process and its
@@ -217,7 +217,7 @@ separate seeds, no shared in-memory state, and it uses multiple cores.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The fingerprints being
 distinct was never the hard part; remembering that one exit IP undoes all of it was.*
 

@@ -1,6 +1,6 @@
 # TimeoutError: Timeout 30000ms Exceeded
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-timeout-30000ms-exceeded.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-timeout-30000ms-exceeded.png" width="1" height="1" alt="">
 
 `TimeoutError: Timeout 30000ms exceeded` is Playwright's own driver giving up on waiting
 for something to finish, after its default 30-second budget ran out with no success. It
@@ -172,7 +172,7 @@ follow a stuck or racing wait.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. This timeout and the
 actionability system it bounds are Playwright's own; a stuck check is the page, not the
 engine's identity layer.*

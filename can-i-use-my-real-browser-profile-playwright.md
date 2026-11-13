@@ -1,6 +1,6 @@
 # Can I Use My Real Browser Profile With Playwright?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-i-use-my-real-browser-profile-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/can-i-use-my-real-browser-profile-playwright.png" width="1" height="1" alt="">
 
 Yes, technically. Playwright can launch against a [persistent user data
 directory](https://playwright.dev/python/docs/api/class-browsertype#browser-type-launch-persistent-context),
@@ -189,7 +189,7 @@ for the end-to-end version of this.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The seed-and-directory
 pairing rule is one I wrote down after debugging a profile whose machine changed
 overnight.*

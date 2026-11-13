@@ -1,6 +1,6 @@
 # Drag and drop elements in Playwright with drag_to
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/drag-and-drop-playwright-firefox-drag-to.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/drag-and-drop-playwright-firefox-drag-to.png" width="1" height="1" alt="">
 
 Dragging one element onto another is one of those interactions that looks trivial
 and then quietly fails. A hand-dispatched `dragstart` event runs the site's handler,
@@ -213,7 +213,7 @@ separate, and you supply the clean proxy and human pacing.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The trusted-events half
 is solved; the straight-line-motion half is honestly not, and this page says which is
 which.*

@@ -1,6 +1,6 @@
 # How to scrape into a SQLite database with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-into-a-database-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-into-a-database-playwright.png" width="1" height="1" alt="">
 
 To scrape into a SQLite database with Playwright without accumulating duplicates,
 give each entity a natural key drawn from stable page content, declare that key
@@ -259,7 +259,7 @@ switch and the seed round-trip.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The duplicate-row problem
 here is one I shipped before I fixed it, which is why the natural key comes first.*
 

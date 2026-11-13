@@ -1,6 +1,6 @@
 # How to Scrape a Sandboxed Iframe with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-sandboxed-iframe-content-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-sandboxed-iframe-content-playwright.png" width="1" height="1" alt="">
 
 Not every broken iframe is a cross-origin problem. [The usual iframe failure this site
 covers](cross-origin-iframe-unreachable) is about process isolation: a frame served
@@ -190,7 +190,7 @@ both cross-origin and sandboxed.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A sandboxed frame without
 `allow-scripts` is not a detection to engineer around; it is HTML doing exactly what its
 author asked it to do.*

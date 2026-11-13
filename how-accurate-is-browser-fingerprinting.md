@@ -1,6 +1,6 @@
 # How accurate is browser fingerprinting?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-accurate-is-browser-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-accurate-is-browser-fingerprinting.png" width="1" height="1" alt="">
 
 Accurate at what, exactly. Fingerprinting is not one measurement, and "how accurate is
 it" collapses two different questions that pull in opposite directions: can this browser
@@ -199,7 +199,7 @@ and [how a site turns all of this into one trust score](browser-trust-score-expl
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. Seed-determinism is the
 feature this page is really about: the same seed gives the same self-consistent device, run
 after run.*

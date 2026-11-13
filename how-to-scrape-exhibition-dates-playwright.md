@@ -1,6 +1,6 @@
 # How to scrape museum and gallery exhibition dates with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-exhibition-dates-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-exhibition-dates-playwright.png" width="1" height="1" alt="">
 
 To scrape museum and gallery exhibition dates with Playwright, read the run as a range
 instead of a point: pull `startDate` and `endDate` from the page's own Event node instead
@@ -320,7 +320,7 @@ for reading a page's own structured node in general.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A touring show once read as
 closed everywhere the day its first city's run ended, because the row was keyed on the
 exhibition's name alone and the second venue's dates had silently overwritten the first.*

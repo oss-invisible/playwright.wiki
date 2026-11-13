@@ -1,6 +1,6 @@
 # puppeteer-extra-plugin-stealth: unmaintained since 2023
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/puppeteer-extra-stealth-unmaintained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/puppeteer-extra-stealth-unmaintained.png" width="1" height="1" alt="">
 
 puppeteer-extra-plugin-stealth has not shipped a substantive update since early 2023.
 Its existing JavaScript patches still do their job, but the list of checks it covers
@@ -140,7 +140,7 @@ places this whole category at one specific level rather than the top of it, and
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level, on why a three-year-old patch list and a same-day
 patch list share the exact same structural gap.*
 

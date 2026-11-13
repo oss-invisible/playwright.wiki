@@ -1,6 +1,6 @@
 # Playwright 1.62: Headless No Longer Shares the OS Clipboard
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-162-clipboard-isolation-headless.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-162-clipboard-isolation-headless.png" width="1" height="1" alt="">
 
 Playwright 1.62, released 24 July 2026, changed a detail easy to overlook and
 occasionally expensive to hit: a headless browser calling `navigator.clipboard` used
@@ -174,7 +174,7 @@ confirmed change in the same release.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A real fix, worth
 knowing about if you run sessions in parallel on shared machines, and worth not
 overselling as a stealth feature it was never built to be.*

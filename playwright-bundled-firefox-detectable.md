@@ -1,6 +1,6 @@
 # Why Playwright's bundled Firefox is easy to detect
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-bundled-firefox-detectable.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-bundled-firefox-detectable.png" width="1" height="1" alt="">
 
 Playwright does not drive the Firefox you download from mozilla.org. It ships and
 downloads its own Firefox, patched to speak the automation protocol Playwright needs.
@@ -207,7 +207,7 @@ order to work the rest in.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The bundled build is
 correct for testing your own pages; it is only a tell when the page in front of it is
 trying to notice.*

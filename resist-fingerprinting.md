@@ -1,6 +1,6 @@
 # What privacy.resistFingerprinting actually does
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/resist-fingerprinting.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/resist-fingerprinting.png" width="1" height="1" alt="">
 
 Firefox ships an anti-fingerprinting mode, and turning it on is one preference away.
 This is what `privacy.resistFingerprinting` actually changes, what it breaks, and why
@@ -152,7 +152,7 @@ machine derived from a seed, and leaves the mode off.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 The preference values quoted are the ones it actually writes, which you can print
 yourself with `get_default_stealth_prefs`.*
 

@@ -1,6 +1,6 @@
 # Why the same canvas draws differently on Windows and Linux
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/canvas-differs-across-operating-systems.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/canvas-differs-across-operating-systems.png" width="1" height="1" alt="">
 
 Two machines running the exact same `fillText()` and `toDataURL()` calls can return
 different bytes. A canvas hash never measures the drawing code alone: it measures the
@@ -134,7 +134,7 @@ fingerprinting surface](measuretext-textmetrics-fingerprinting).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A canvas hash was never
 really about the canvas; it was always about everything underneath it.*
 

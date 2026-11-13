@@ -1,6 +1,6 @@
 # How to scrape energy tariff comparisons with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-energy-tariffs-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-energy-tariffs-playwright.png" width="1" height="1" alt="">
 
 To scrape energy tariffs, drive the **consumption form** and record what you entered.
 These sites do not have prices, they have quotes, and a quote is a function of postcode,

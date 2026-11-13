@@ -1,6 +1,6 @@
 # How to scrape real estate listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-real-estate-listings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-real-estate-listings-playwright.png" width="1" height="1" alt="">
 
 To scrape real estate listings with Playwright, drive the map-bounds XHR that repaints the
 results as the viewport pans, then read price, beds and baths from each detail page's
@@ -245,7 +245,7 @@ back in several viewports. Key results by listing ID as you collect them.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The map-bounds loop is the
 part every first crawler of a property site gets wrong, mine included.*
 

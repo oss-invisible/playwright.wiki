@@ -1,6 +1,6 @@
 # How to scrape product reviews with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-product-reviews-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-product-reviews-playwright.png" width="1" height="1" alt="">
 
 To scrape product reviews with Playwright, open the reviews widget, confirm a real row
 rendered, drive its own sort and pagination, and read each review into plain Python
@@ -249,7 +249,7 @@ row you want to write out.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The duplicate-on-a-live-list
 problem above is one I shipped a scraper without handling first.*
 

@@ -1,6 +1,6 @@
 # hCaptcha, Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/hcaptcha-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/hcaptcha-explained.png" width="1" height="1" alt="">
 
 hCaptcha is a real captcha, not a background score wearing a captcha's name. Most of the
 time a visitor never sees it: an invisible pass runs first and only escalates to a
@@ -230,7 +230,7 @@ non-interactive counterpart of the same fingerprint-versus-human-gate split.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level and driven by stock Playwright. This page explains a
 mechanism and a business model, not a workaround: the product does not solve captchas,
 and a claim that any tool defeats hCaptcha's puzzle step is a different promise than

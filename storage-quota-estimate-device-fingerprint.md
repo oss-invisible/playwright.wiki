@@ -1,6 +1,6 @@
 # Does storage quota estimate reveal disk size?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/storage-quota-estimate-device-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/storage-quota-estimate-device-fingerprint.png" width="1" height="1" alt="">
 
 Partly, and it is one of the surfaces almost no stealth tool audits. When a page calls
 [`navigator.storage.estimate()`](https://developer.mozilla.org/en-US/docs/Web/API/StorageManager/estimate),
@@ -232,7 +232,7 @@ a storage quota does not.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The storage quota is a
 surface almost nobody audits, which is exactly why it is worth keeping in a plausible
 bucket.*

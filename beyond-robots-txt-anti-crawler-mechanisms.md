@@ -1,6 +1,6 @@
 # Beyond robots.txt: How Sites Actually Block AI Crawlers Now
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/beyond-robots-txt-anti-crawler-mechanisms.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/beyond-robots-txt-anti-crawler-mechanisms.png" width="1" height="1" alt="">
 
 `robots.txt` is a text file a crawler can read and ignore. Nothing about HTTP forces
 a client to fetch it, parse it, or honor a single line inside it. It has worked as
@@ -197,7 +197,7 @@ challenge layer that sits beside, not instead of, everything on this page.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It answers the
 browser-identity layer honestly; it does not touch a rate limit, an IP block, a
 honeypot your own code walks into, or a site's decision to block a traffic category

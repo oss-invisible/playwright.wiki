@@ -1,6 +1,6 @@
 # BFCache and pageshow.persisted under browser automation
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/bfcache-pageshow-persisted.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/bfcache-pageshow-persisted.png" width="1" height="1" alt="">
 
 **Under browser automation, `pageshow.persisted` is almost always `false`, because the
 drivers switch the
@@ -177,7 +177,7 @@ for where behavioural signals sit in the wider picture.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The preference exists because the timeout described
 above is real, and a test suite that hits it deserves a way back to the old behaviour.*
 

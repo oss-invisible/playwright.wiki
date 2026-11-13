@@ -1,6 +1,6 @@
 # How CreepJS decides you are lying
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/creepjs-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/creepjs-explained.png" width="1" height="1" alt="">
 
 Most fingerprinting tests ask what your browser reports. CreepJS mostly asks whether
 your browser is *telling the truth*, which is a different question and a much harder
@@ -161,7 +161,7 @@ JavaScript layer there is no override to find and no seam to detect.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 CreepJS is a release gate here. The lie names above are quoted from its source and
 not paraphrased, because the exact strings are what you will see in a report.*
 

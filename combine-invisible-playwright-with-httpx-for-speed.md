@@ -1,6 +1,6 @@
 # Combine invisible_playwright with httpx for speed
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/combine-invisible-playwright-with-httpx-for-speed.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/combine-invisible-playwright-with-httpx-for-speed.png" width="1" height="1" alt="">
 
 A browser is expensive. It starts a process, renders a page, runs the site's
 JavaScript, and holds memory the whole time. If you need one page a minute that is fine.
@@ -198,7 +198,7 @@ for reading the JSON the page already fetches.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The browser is for the
 fingerprint-gated fetches, httpx is for the unguarded bulk, and telling them apart is the
 whole job.*

@@ -1,6 +1,6 @@
 # Can websites detect Playwright? What is actually visible
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/can-websites-detect-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/can-websites-detect-playwright.png" width="1" height="1" alt="">
 
 Yes, in principle. Stock Playwright leaves signals in the page that a script can read,
 and any one of them is enough to tell "this is automated" from "this is a person". But
@@ -194,7 +194,7 @@ rather than reading the score.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The honest boundary in the
 last section is the one I most wish more of these pages drew.*
 

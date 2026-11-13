@@ -1,6 +1,6 @@
 # Firefox launches but Playwright can't drive it: packaging gap
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/juggler-missing-packaged-build.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/juggler-missing-packaged-build.png" width="1" height="1" alt="">
 
 A Firefox build that launches, renders a page, and takes a screenshot from the command
 line looks like a working build. Handing that same binary to Playwright can still fail
@@ -136,7 +136,7 @@ somewhere the existing gates never looked.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 on a build that passed every gate it had and still couldn't be driven, because none
 of those gates had ever actually tried.*
 

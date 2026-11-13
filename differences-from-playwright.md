@@ -1,6 +1,6 @@
 # Differences from Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/differences-from-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/differences-from-playwright.png" width="1" height="1" alt="">
 
 invisible-playwright adds nothing to Playwright's API: every method, option and
 argument is Playwright's own. Where it cannot do what Playwright does without leaving

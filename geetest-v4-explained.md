@@ -1,6 +1,6 @@
 # GeeTest v4 (Slide/Click Captcha), Explained
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/geetest-v4-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/geetest-v4-explained.png" width="1" height="1" alt="">
 
 GeeTest is a commercial captcha vendor, widely deployed on sites outside the United
 States, especially across e-commerce, gaming and finance in Asia. Version 4 of its
@@ -150,7 +150,7 @@ selection like GeeTest's is actually scoring.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. This page explains a
 puzzle captcha's mechanism, not a way around it: the product does not solve captchas,
 and a claim that any tool defeats GeeTest's puzzle step is a different promise than

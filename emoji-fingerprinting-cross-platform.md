@@ -1,6 +1,6 @@
 # Emoji fingerprinting: why emoji look the same on any OS
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/emoji-fingerprinting-cross-platform.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/emoji-fingerprinting-cross-platform.png" width="1" height="1" alt="">
 
 Emoji look the same on any OS in Firefox because Firefox draws colour emoji from
 its own bundled font instead of the platform's, so the render is host-independent.
@@ -233,7 +233,7 @@ deploy on. A blank or changing emoji is a failure, not a pass.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The emoji came back
 identical on a Linux server with no Windows fonts, which is the whole reason this
 page exists.*

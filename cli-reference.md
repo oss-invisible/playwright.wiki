@@ -1,6 +1,6 @@
 # CLI reference
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/cli-reference.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/cli-reference.png" width="1" height="1" alt="">
 
 The installed command is `invisible-playwright`, with a hyphen. `python -m
 invisible_playwright` works identically and needs nothing on `PATH`.

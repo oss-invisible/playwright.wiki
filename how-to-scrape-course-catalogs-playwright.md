@@ -1,6 +1,6 @@
 # How to scrape course catalogs with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-course-catalogs-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-course-catalogs-playwright.png" width="1" height="1" alt="">
 
 To scrape a course catalog with Playwright, treat it as a four-level tree instead of a
 list of courses: walk department to course to section to meeting time, pin the term in
@@ -235,7 +235,7 @@ for picking a long term back up.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The generic wait on `[data-section-id]` is a mistake that shipped here first: it
 passes on the previous course's sections and doubles them under a new code.*
 

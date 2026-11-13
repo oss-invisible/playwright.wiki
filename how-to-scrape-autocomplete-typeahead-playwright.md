@@ -1,6 +1,6 @@
 # Scrape autocomplete and typeahead inputs with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-autocomplete-typeahead-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-autocomplete-typeahead-playwright.png" width="1" height="1" alt="">
 
 An autocomplete or typeahead field looks like an ordinary text input and behaves
 nothing like one. It does not read what the box contains. It reacts to the act of
@@ -205,7 +205,7 @@ and [the checklist for being detected on one site](playwright-detected-as-bot).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The empty-dropdown
 mistake and the zero-delay-burst mistake are both ones I made before writing them down.*
 

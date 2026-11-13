@@ -1,6 +1,6 @@
 # Give a browser agent a persistent logged-in session
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/persistent-logged-in-session-browser-agent.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/persistent-logged-in-session-browser-agent.png" width="1" height="1" alt="">
 
 An agent that authenticates at the start of every task is doing the one thing most
 likely to get an account flagged: logging in, over and over, from a session that
@@ -181,7 +181,7 @@ to supply.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The engine makes the browser
 genuine; the login friction and the network are still yours to handle.*
 

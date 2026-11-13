@@ -1,6 +1,6 @@
 # Why a FingerprintJS visitor ID changes
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/fingerprintjs-visitor-id.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/fingerprintjs-visitor-id.png" width="1" height="1" alt="">
 
 A FingerprintJS visitor ID changes because it is a single hash of roughly forty-one
 browser and device components. If any one of those components reads differently, the
@@ -166,7 +166,7 @@ since `fonts` and `font_preferences` are two of the forty-one.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright).
 Both the open-source library and the commercial one are release gates for this
 project, and the difference between them cost us enough time to be worth spelling
 out.*

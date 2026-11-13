@@ -1,6 +1,6 @@
 # Firefox or Chromium for anti-detect automation
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/firefox-vs-chromium-antidetect.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/firefox-vs-chromium-antidetect.png" width="1" height="1" alt="">
 
 Firefox is the stronger engine for anti-detect automation when the target's detection is
 Chromium-tuned, which most of it is: it exposes no CDP automation protocol, keeps one copy
@@ -227,7 +227,7 @@ is the same either way.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. We chose Firefox and the section arguing against it is
 the one worth reading twice.*
 

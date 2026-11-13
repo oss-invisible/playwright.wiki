@@ -1,6 +1,6 @@
 # Run stealth Playwright tests with pytest fixtures
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/stealth-playwright-tests-with-pytest-fixtures.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/stealth-playwright-tests-with-pytest-fixtures.png" width="1" height="1" alt="">
 
 If you drive a stealth browser from a Python test suite, you want two things that pull
 in opposite directions: launch the browser as few times as possible, because launching
@@ -254,7 +254,7 @@ IP-and-behaviour half a fixture cannot reach.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The fixtures prove the
 browser looks real; the clean exit and the human pacing are still yours to supply.*
 

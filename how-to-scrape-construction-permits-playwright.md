@@ -1,6 +1,6 @@
 # How to scrape construction permit records with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-construction-permits-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-construction-permits-playwright.png" width="1" height="1" alt="">
 
 To scrape a permit portal, drive its **search form** and stay in the session it gives you.
 These systems are almost always server-rendered enterprise software, where the results

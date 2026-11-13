@@ -1,6 +1,6 @@
 # How to scrape recipe data with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-recipe-data-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-recipe-data-playwright.png" width="1" height="1" alt="">
 
 To scrape recipe data with Playwright, read the JSON-LD `Recipe` node rather than the
 rendered article: pull every `script[type="application/ld+json"]` block, keep the nodes
@@ -405,7 +405,7 @@ prose around the recipe when you do want it.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The yield bug is the one
 that actually shipped here: a scaler took the first integer it found, read "1 loaf, 12
 slices" as one serving, and wrote per-serving quantities twelve times too large across a

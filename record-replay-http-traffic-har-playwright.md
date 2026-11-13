@@ -1,6 +1,6 @@
 # Record and replay HTTP traffic with HAR in Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/record-replay-http-traffic-har-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/record-replay-http-traffic-har-playwright.png" width="1" height="1" alt="">
 
 A HAR file is a plain JSON log of every request and response a page made: URLs,
 headers, status codes and, if you ask for it, the response bodies. Playwright can
@@ -175,7 +175,7 @@ the absence of a wrong one.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. A HAR makes a test
 honest; it does not make a session real.*
 

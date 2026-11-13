@@ -1,6 +1,6 @@
 # How to scrape event and ticket listings with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-event-and-ticket-listings-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-event-and-ticket-listings-playwright.png" width="1" height="1" alt="">
 
 To scrape event and ticket listings with Playwright, wait for the availability request
 instead of the initial HTML, attach each event's declared source timezone and store UTC
@@ -280,7 +280,7 @@ that most often flags a listing scraper.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The empty price table and
 the off-by-hours timestamp are both mistakes I made before writing them down.*
 

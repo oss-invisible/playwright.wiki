@@ -1,6 +1,6 @@
 # How to scrape server-sent events with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-server-sent-events-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-server-sent-events-playwright.png" width="1" height="1" alt="">
 
 **To scrape server-sent events with Playwright, do not reach for a network event at all:
 install a `page.add_init_script` that replaces `window.EventSource` and wraps `fetch`
@@ -463,7 +463,7 @@ picking up from the last id you held.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The CDP event was the first
 answer tried here and it is the one every thread recommends, and it reported nothing on a
 page that read its stream with fetch: not a broken hook, just a hook waiting for an

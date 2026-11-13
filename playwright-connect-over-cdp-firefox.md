@@ -1,6 +1,6 @@
 # Playwright connect_over_cdp does not work with Firefox
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-connect-over-cdp-firefox.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-connect-over-cdp-firefox.png" width="1" height="1" alt="">
 
 You reached for `browser_type.connect_over_cdp(...)`, pointed it at a Firefox
 instance, and got nothing to connect to. Most pages that answer this bury the
@@ -208,7 +208,7 @@ for the in-process launch.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. connect_over_cdp is the
 question we get most from people porting Chromium code, and the answer is that Firefox
 never had the endpoint to begin with.*

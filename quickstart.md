@@ -1,6 +1,6 @@
 # Quickstart
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/quickstart.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/quickstart.png" width="1" height="1" alt="">
 
 **100% Playwright-compatible** - sync and async, every method, zero API changes
 beyond how the browser is launched. If you already have Playwright code, switching is

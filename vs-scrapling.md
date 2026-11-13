@@ -1,6 +1,6 @@
 # invisible_playwright vs Scrapling
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/vs-scrapling.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/vs-scrapling.png" width="1" height="1" alt="">
 
 invisible_playwright and Scrapling are not really competitors: invisible_playwright is
 a stealth browser engine, while Scrapling is an adaptive HTML parser whose stealth is
@@ -199,7 +199,7 @@ the fetch, the parser handles the extraction.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The parser-versus-engine
 line is the whole point: they solve different problems, and only one of them decides
 whether the fetch looked human.*

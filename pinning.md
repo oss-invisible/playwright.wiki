@@ -1,6 +1,6 @@
 # Pinning fingerprint fields
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/pinning.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/pinning.png" width="1" height="1" alt="">
 
 `pin` lets you **force specific fingerprint fields** to a fixed value while everything else stays seed-derived. Use it to replicate a known device (e.g. an NVIDIA 1080p laptop), test a specific GPU/screen combo, or hold down just one noisy signal that a target site weighs heavily.
 

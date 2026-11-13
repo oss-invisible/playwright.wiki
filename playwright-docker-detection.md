@@ -1,6 +1,6 @@
 # Playwright in Docker: it runs, and still gets blocked
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-docker-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-docker-detection.png" width="1" height="1" alt="">
 
 **A Playwright container that starts and renders perfectly can still get blocked,
 because it describes a machine no real person owns.** WebGL reports no GPU, the font
@@ -156,7 +156,7 @@ which is this same gap on a bigger host.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The font set travels with the engine here, which is
 the only reason a container and a desktop can agree.*
 

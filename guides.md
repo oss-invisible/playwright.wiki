@@ -1,6 +1,6 @@
 # Guides
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/guides.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/guides.png" width="1" height="1" alt="">
 
 Written to be useful whether or not you use this project. If a page only made sense
 as an advert for it, it would not be worth reading. Each one is checked against the

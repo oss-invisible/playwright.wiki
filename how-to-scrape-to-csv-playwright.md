@@ -1,6 +1,6 @@
 # How to scrape to CSV with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-to-csv-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-to-csv-playwright.png" width="1" height="1" alt="">
 
 To scrape to CSV with Playwright, drive the page in a real browser, extract each row with
 `page.evaluate`, and write it with Python's `csv.DictWriter` using `encoding="utf-8-sig"`
@@ -290,7 +290,7 @@ two-line switch from stock Playwright.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The empty-cell bug in the
 first section is one I shipped before adding the wait.*
 

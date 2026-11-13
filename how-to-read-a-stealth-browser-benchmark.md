@@ -1,6 +1,6 @@
 # How to Read a Stealth-Browser Benchmark Without Being Misled
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-read-a-stealth-browser-benchmark.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-read-a-stealth-browser-benchmark.png" width="1" height="1" alt="">
 
 Say the conflict of interest first, because every comparison in this space has one and
 most don't say so: this project publishes comparison pages too, and they are written by
@@ -188,7 +188,7 @@ specific comparison that names what it could and could not verify.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. This page names its own conflict of interest in the
 first paragraph because that's the discipline it's asking of everyone else's benchmark,
 including any that would have made this project look good.*

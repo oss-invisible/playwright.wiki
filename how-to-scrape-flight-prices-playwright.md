@@ -1,6 +1,6 @@
 # How to scrape flight prices with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-flight-prices-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-flight-prices-playwright.png" width="1" height="1" alt="">
 
 To scrape flight prices with Playwright, wait for the search to report itself complete,
 not for the page to load or the network to go idle, then read the settled fare
@@ -264,7 +264,7 @@ for reading the stream directly instead of the rendered grid.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The empty-table-on-load
 mistake, and the networkidle capture that looked complete and was not, are both ones made
 here first.*

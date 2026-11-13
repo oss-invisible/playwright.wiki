@@ -1,6 +1,6 @@
 # prefers-reduced-motion and other OS-setting tells
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/prefers-reduced-motion-os-setting-tells.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/prefers-reduced-motion-os-setting-tells.png" width="1" height="1" alt="">
 
 Everyone spends their fingerprinting effort on the JavaScript surface: `navigator`,
 canvas, WebGL, audio. Meanwhile a stylesheet can read a cluster of your operating
@@ -204,7 +204,7 @@ and [why a clean fingerprint is only one of four layers](why-blocked-with-a-clea
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The accessibility cluster
 is easy to forget precisely because its right value is the boring one.*
 

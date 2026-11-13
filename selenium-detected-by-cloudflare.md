@@ -1,6 +1,6 @@
 # Selenium detected by Cloudflare
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/selenium-detected-by-cloudflare.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/selenium-detected-by-cloudflare.png" width="1" height="1" alt="">
 
 A Selenium session hitting a Cloudflare-managed challenge - the interstitial,
 or a Turnstile widget that never resolves - is one of the most common reports
@@ -123,7 +123,7 @@ for the flag's full mechanism.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright, not Selenium. The
 architectural argument here - fix it at the engine, not with a JavaScript patch
 - is the same rule this project follows for its own patches.*

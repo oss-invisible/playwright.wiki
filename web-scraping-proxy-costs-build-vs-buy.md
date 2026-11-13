@@ -1,6 +1,6 @@
 # Web Scraping Proxy Costs: Build vs. Buy Your Stealth Stack
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/web-scraping-proxy-costs-build-vs-buy.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/web-scraping-proxy-costs-build-vs-buy.png" width="1" height="1" alt="">
 
 Almost every published "build vs. buy" comparison in this space is written by a company
 selling the buy side, and it shows in the numbers: a precise, large multi-year total for
@@ -210,7 +210,7 @@ pacing.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. It's the automation and
 stealth-engine layer on the build side of this question, not a proxy source and not a
 managed API, and this page has tried not to pretend otherwise about what it changes.*

@@ -1,6 +1,6 @@
 # How to check a proxy's status before you rely on it
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/check-proxy-status.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/check-proxy-status.png" width="1" height="1" alt="">
 
 "Is my proxy working" is actually four separate questions, and treating it as
 one is how people spend an hour debugging a browser fingerprint when the
@@ -104,7 +104,7 @@ and [WebRTC leak with a proxy](webrtc-leak-proxy).
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The table above
 exists because "the proxy isn't working" and "the site is blocking me" get
 treated as the same sentence far more often than they are the same problem.*

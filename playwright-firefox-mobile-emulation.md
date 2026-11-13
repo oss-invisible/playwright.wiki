@@ -1,6 +1,6 @@
 # Playwright mobile emulation on Firefox and isMobile
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/playwright-firefox-mobile-emulation.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/playwright-firefox-mobile-emulation.png" width="1" height="1" alt="">
 
 Playwright mobile emulation does not work on Firefox the way it does on Chromium. The
 `isMobile` option is unsupported by Playwright on Firefox, so an iPhone-class device
@@ -95,7 +95,7 @@ Firefox one dressed up as a phone.
 
 ![Two panels listing two values. The bundled Firefox reports a 1366 by 768 screen, the
 patched engine reports 1920 by 1080. The device pixel ratio is 1 in
-both.](https://raw.githubusercontent.com/feder-cr/invisible_playwright/main/docs/img/playwright-firefox-mobile-emulation-values.png)
+both.](https://raw.githubusercontent.com/oss-invisible/playwright/main/docs/img/playwright-firefox-mobile-emulation-values.png)
 
 Two values, one page served from `127.0.0.1`. The screen differs and the device pixel
 ratio does not: both report `1`.
@@ -224,7 +224,7 @@ deliberate choice, so the fingerprint cannot be broken by a client-side viewport
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The screen-ownership rule
 here exists because the alternative, a client that can overwrite one fingerprint field,
 is how a coherent identity comes apart.*

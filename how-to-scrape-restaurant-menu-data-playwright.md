@@ -1,6 +1,6 @@
 # How to scrape restaurant menu data with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/how-to-scrape-restaurant-menu-data-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/how-to-scrape-restaurant-menu-data-playwright.png" width="1" height="1" alt="">
 
 To scrape restaurant menu data with Playwright, read the structured tree the page
 already ships rather than the rendered cards: parse the JSON-LD `Restaurant` node and
@@ -292,7 +292,7 @@ when you do have to read the rendered version.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The geo-gating caveat is
 the one that costs people a day: they debug the parser when the exit was in the wrong
 city the whole time.*

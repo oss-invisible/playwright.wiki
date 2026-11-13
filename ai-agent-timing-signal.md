@@ -1,11 +1,11 @@
 # Why AI browser agents have their own timing signal
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/ai-agent-timing-signal.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/ai-agent-timing-signal.png" width="1" height="1" alt="">
 
 This page moved to the invisible_playwright_mcp wiki, where the agent-experience content now
 lives:
 
-**[The timing signal AI agents give off](https://github.com/feder-cr/invisible_playwright_mcp/wiki/ai-agent-timing-signal)**
+**[The timing signal AI agents give off](https://github.com/oss-invisible/playwright_mcp/wiki/ai-agent-timing-signal)**
 
 The short version it still owes you here: a think-act loop pauses for model
 latency, and that pause repeats with a regularity no human produces. The

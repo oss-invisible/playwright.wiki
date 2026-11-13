@@ -1,6 +1,6 @@
 # Firefox WebGL renderer strings: what ANGLE reports
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/webgl-renderer-strings.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/webgl-renderer-strings.png" width="1" height="1" alt="">
 
 [`UNMASKED_VENDOR_WEBGL` and `UNMASKED_RENDERER_WEBGL`](https://developer.mozilla.org/en-US/docs/Web/API/WEBGL_debug_renderer_info) name your graphics hardware in
 plain text, and they decide more than people expect. This is what Firefox reports on
@@ -182,7 +182,7 @@ shader model plausible for its generation, and consistent with the platform you 
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. The share above is our own measurement, of our own
 mistake.*
 

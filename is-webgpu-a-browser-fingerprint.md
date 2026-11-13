@@ -1,6 +1,6 @@
 # Is WebGPU a browser fingerprint?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/is-webgpu-a-browser-fingerprint.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/is-webgpu-a-browser-fingerprint.png" width="1" height="1" alt="">
 
 Yes, and it is one that most stealth guides were written before it existed. WebGL has
 been a fingerprinting surface for a decade and everyone patches it. WebGPU is the newer
@@ -215,7 +215,7 @@ and [reading the canvas and WebGL hashes on BrowserLeaks](browserleaks-canvas-we
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. WebGPU got its own page the
 week a consistency check read one surface we had covered and one we had not.*
 

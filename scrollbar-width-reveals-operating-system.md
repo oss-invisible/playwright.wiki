@@ -1,6 +1,6 @@
 # Can scrollbar width reveal my operating system?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/scrollbar-width-reveals-operating-system.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/scrollbar-width-reveals-operating-system.png" width="1" height="1" alt="">
 
 Short version: yes, it can, and it does it without touching a single `navigator`
 property. A classic Windows scrollbar is about seventeen pixels wide. An overlay
@@ -201,7 +201,7 @@ claimed platform.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The scrollbar is real
 because the build is; the exit and the pacing are still yours to get right.*
 

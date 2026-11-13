@@ -1,6 +1,6 @@
 # Does chaining two proxies help avoid detection?
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/does-chaining-two-proxies-help-detection.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/does-chaining-two-proxies-help-detection.png" width="1" height="1" alt="">
 
 Chaining proxies is one of those ideas that sounds like it should stack: if one hop
 hides you, two hops must hide you more, and a site scoring your traffic should see
@@ -197,7 +197,7 @@ pacing and quotas you respect.
 
 ---
 
-*Written while maintaining [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*Written while maintaining [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level driven by stock Playwright. The browser is built to
 look real; the exit IP is still yours to choose, and a chain changes who can trace it,
 not what the site scores.*

@@ -1,6 +1,6 @@
 # navigator.webdriver is not the tell you think it is
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/navigator-webdriver-explained.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/navigator-webdriver-explained.png" width="1" height="1" alt="">
 
 [`navigator.webdriver`](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/webdriver) is a real, specified browser property: the WebIDL declares it a
 plain `boolean`, `true` while under automation control and `false` otherwise, in
@@ -99,7 +99,7 @@ which it was something else.
 ![Two panels listing three values. The bundled Firefox reports navigator.webdriver
 true, the patched engine reports false. Function.prototype.toString called on a native
 function returns the identical native-code string in both, and navigator.platform is
-Win32 in both.](https://raw.githubusercontent.com/feder-cr/invisible_playwright/main/docs/img/navigator-webdriver-explained-values.png)
+Win32 in both.](https://raw.githubusercontent.com/oss-invisible/playwright/main/docs/img/navigator-webdriver-explained-values.png)
 
 Three values, one page served from `127.0.0.1`, two browsers.
 

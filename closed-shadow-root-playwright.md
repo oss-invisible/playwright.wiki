@@ -1,6 +1,6 @@
 # Closed shadow roots: what Playwright cannot see
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/closed-shadow-root-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/closed-shadow-root-playwright.png" width="1" height="1" alt="">
 
 A closed shadow root makes `element.shadowRoot` return `null`, and stock
 Playwright locators stop at that boundary: measured on 5 September 2026
@@ -176,7 +176,7 @@ and [waiting for a specific API response](wait-for-specific-api-response-playwri
 
 ---
 
-*From [invisible_playwright](https://github.com/feder-cr/invisible_playwright).
+*From [invisible_playwright](https://github.com/oss-invisible/playwright).
 The three-arm table is our own run and the test page is printed above so you
 can reproduce it rather than take our word for it.*
 

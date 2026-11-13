@@ -1,6 +1,6 @@
 # Automating TOTP-Based 2FA Login with Playwright
 
-<img src="https://github.com/feder-cr/invisible_playwright/releases/download/article-views/automating-totp-2fa-login-playwright.png" width="1" height="1" alt="">
+<img src="https://github.com/oss-invisible/playwright/releases/download/article-views/automating-totp-2fa-login-playwright.png" width="1" height="1" alt="">
 
 This page is about a specific, ordinary testing need: your own application, or an
 account you control, has authenticator-app two-factor authentication turned on,
@@ -259,7 +259,7 @@ session-reuse pattern this flow feeds into once the 2FA step is past.
 
 ---
 
-*From the notes of [invisible_playwright](https://github.com/feder-cr/invisible_playwright),
+*From the notes of [invisible_playwright](https://github.com/oss-invisible/playwright),
 a Firefox patched at the C++ level. Generating a code from a secret you already
 hold is arithmetic, not automation trickery; the browser's realness has nothing to
 do with whether the math is correct, and the whole flow is worthless without a
