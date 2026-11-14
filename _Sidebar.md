@@ -54,7 +54,7 @@
   - [How to make Linux and macOS report real Windows fonts](bundled-fonts-cross-platform)
   - [measureText and TextMetrics as a fingerprinting surface](measuretext-textmetrics-fingerprinting)
   - [AudioContext fingerprinting, and why adding noise backfired](audiocontext-fingerprinting)
-  - [Canvas and WebGL fingerprints, identical across OSes](canvas-webgl-cross-platform-consistency)
+  - [Canvas and WebGL fingerprints across OSes](canvas-webgl-cross-platform-consistency)
   - [Emoji fingerprinting: why emoji look the same on any OS](emoji-fingerprinting-cross-platform)
   - [Detecting installed fonts in JavaScript by width](detect-installed-fonts-javascript)
   - [WebGL shader precision as a fingerprint surface](webgl-shader-precision-fingerprint)
