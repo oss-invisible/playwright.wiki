@@ -158,7 +158,7 @@ see.
   release and read which detectors fired rather than only the verdict.
 
 **See also:** [what sannysoft checks](sannysoft-explained), which is the older
-list of the same kind, and [how CreepJS detects tampering](creepjs-explained),
+list of the same kind, and [how a consistency checker detects tampering](consistency-checker-explained),
 which takes the consistency idea considerably further.
 
 ---

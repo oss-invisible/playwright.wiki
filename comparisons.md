@@ -23,7 +23,6 @@ browser. An engine-level patch changed the binary, so there is no lie left to re
 | Tool | Browser | Patch layer | Language |
 |---|---|---|---|
 | invisible_playwright | Firefox | engine (C++) | Python |
-| [Camoufox](vs-camoufox) | Firefox | engine (C++) | Python |
 | [Patchright](vs-patchright) | Chromium | driver | Python, Node |
 | [rebrowser-patches](vs-rebrowser-patches) | Chromium | driver (CDP `Runtime.enable`) | Node |
 | [undetected-playwright](vs-undetected-playwright) | Chromium | driver | Python |
@@ -60,7 +59,6 @@ need rendering. Each page below states where the other tool covers more.
 
 ## Patched-engine, driver-patch and stealth-plugin tools
 
-- [invisible_playwright vs Camoufox: two patched Firefoxes](vs-camoufox) - Both patch Firefox in C++; how each builds its fingerprint and whether a run replays.
 - [invisible_playwright vs Patchright: driver vs engine](vs-patchright) - Patchright patches the Playwright driver on Chromium; this patches Firefox itself. Often you need both.
 - [invisible_playwright vs rebrowser-patches: the same CDP fix](vs-rebrowser-patches) - Fixes the Runtime.enable CDP leak on Chromium; reaches neither Firefox nor fonts, GPU, canvas, audio.
 - [undetected-playwright vs a patched Firefox binary](vs-undetected-playwright) - Hides Playwright's init-script and bindings tells; a patched Firefox closes the fingerprint layer.
