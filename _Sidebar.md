@@ -75,7 +75,7 @@
   - [WebRTC IPv6 leak: why a proxy does not stop it](webrtc-ipv6-leak-proxy)
   - [HTTP/2 fingerprint: the layer above the TLS handshake](http2-fingerprint-detection)
   - [TLS fingerprint vs User-Agent: the contradiction](tls-fingerprint-user-agent-mismatch)
-  - [WebRTC has no ICE candidates behind a proxy](webrtc-no-candidates-behind-proxy)
+  - [No public ICE candidate behind a proxy](webrtc-no-candidates-behind-proxy)
   - [WebRTC IP that matches the proxy exit, by design](webrtc-ip-match-proxy-exit)
   - [How to check if a proxy leaks your real IP](how-to-check-proxy-ip-leak)
   - [about:webrtc: read your real ICE candidates](about-webrtc-debug-ice-candidates)
