@@ -477,3 +477,37 @@
 
 **docs/ source folder**
 
+**decisions**
+
+**wrapper-01-playwright-surface-and-named-refusals**
+
+**wrapper-02-vendored-playwright-client**
+
+**wrapper-03-every-engine-goes-through-the-seal**
+
+**wrapper-04-one-in-process-transport**
+
+**wrapper-05-live-objects-and-one-event-registry**
+
+**wrapper-06-one-server-operation-per-api-name**
+
+**wrapper-07-identity-before-the-first-launch**
+
+**wrapper-08-caller-proxy-routed-or-refused**
+
+**wrapper-09-route-stays-in-the-perimeter**
+
+**wrapper-10-cursor-path-drawn-in-python**
+
+**wrapper-11-variability-and-rhythm-from-the-seed**
+
+**wrapper-12-pointer-visible-in-the-window-only**
+
+**wrapper-13-hidden-session-is-a-real-window-and-live-screencast**
+
+**wrapper-14-no-timed-wait-the-tab-waits-for-the-event**
+
+**wrapper-15-cli-with-two-commands**
+
+**wrapper-16-narrow-public-surface-core-is-the-one-implementation**
+
