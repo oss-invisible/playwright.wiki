@@ -511,3 +511,5 @@
 
 **wrapper-16-narrow-public-surface-core-is-the-one-implementation**
 
+**wrapper-17-a-difference-from-retail-cites-its-stock-test**
+
