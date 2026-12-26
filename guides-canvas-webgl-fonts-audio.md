@@ -12,7 +12,7 @@ platform the browser claims to be, not just look plausible in isolation.
 ## Canvas and WebGL rendering
 
 - [Canvas fingerprint noise: why per-call randomising fails](canvas-fingerprint-noise) - Per-call noise is flagged as masking when a detector reads twice.
-- [Canvas and WebGL fingerprints, identical across OSes](canvas-webgl-cross-platform-consistency) - Intercept readback, not the render, so one seed hashes identically on every OS.
+- [Canvas and WebGL fingerprints across OSes](canvas-webgl-cross-platform-consistency) - 2D canvas has no noise; the only noise is in the WebGL shaders, from the seed.
 - [Your renderer string says NVIDIA. Your pixels say software.](renderer-string-vs-render) - You can spoof the GPU renderer string, but not the pixels a rasterizer draws.
 - [WebGL parameters: the numbers are the same on every GPU](webgl-parameters-are-identical) - ANGLE clamps every card to the same limits, so raising them gets you caught.
 - [Firefox WebGL renderer strings: what ANGLE reports](webgl-renderer-strings) - What renderer strings report per platform, and why a software renderer is hardest to explain.
@@ -27,10 +27,10 @@ platform the browser claims to be, not just look plausible in isolation.
 - [Detecting installed fonts in JavaScript by width](detect-installed-fonts-javascript) - A width-comparison probe tells present from absent, and headless browsers fail it.
 - [Emoji fingerprinting: why emoji look the same on any OS](emoji-fingerprinting-cross-platform) - Firefox draws colour emoji from a bundled font, so they look identical everywhere.
 - [Why headless browsers render different fonts](headless-fonts-differ) - Headless and headful render differently because of OS font configuration and rasterising.
-- [measureText and TextMetrics as a fingerprinting surface](measuretext-textmetrics-fingerprinting) - These leak font and platform data with no prompt; per-glyph noise backfires, so we fixed it differently.
+- [measureText and TextMetrics as a fingerprinting surface](measuretext-textmetrics-fingerprinting) - These leak font and platform data with no prompt; per-glyph noise backfires, so this package adds none.
 
 ## Audio
 
-- [AudioContext fingerprinting, and why adding noise backfired](audiocontext-fingerprinting) - We shipped the noise defence, measured it, and it made sessions easier to detect.
+- [AudioContext fingerprinting, and why adding noise backfired](audiocontext-fingerprinting) - Measured on and off, the noise defence makes sessions easier to detect.
 - [AudioContext sampleRate and latency as a fingerprint](audiocontext-samplerate-latency-fingerprint) - sampleRate, outputLatency and maxChannelCount come from the driver, so a headless server leaks.
 

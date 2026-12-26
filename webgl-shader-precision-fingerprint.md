@@ -84,7 +84,7 @@ The fix is to make the twelve triples the fixed canonical Windows ANGLE block re
 of host OS, at the engine level, so the third hash agrees with the first two. On a real
 Windows host that override is unnecessary and stays inert, because native ANGLE is already
 the canonical block. This is the same principle behind
-[keeping canvas and WebGL byte-identical across operating systems](canvas-webgl-cross-platform-consistency):
+[canvas and WebGL across operating systems](canvas-webgl-cross-platform-consistency):
 the value a page can read is made a property of the claimed identity, not of the box the
 browser happens to run on.
 
@@ -233,7 +233,7 @@ enabling it.
 
 **See also:** [why the WebGL numbers are identical on every GPU](webgl-parameters-are-identical),
 [what a renderer string can and cannot hide](renderer-string-vs-render), and
-[canvas and WebGL fingerprints that stay identical across operating systems](canvas-webgl-cross-platform-consistency).
+[canvas and WebGL across operating systems](canvas-webgl-cross-platform-consistency).
 
 ---
 
